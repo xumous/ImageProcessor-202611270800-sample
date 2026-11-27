@@ -1,0 +1,48 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"core-graphics\", \"default\", \"image\", \"image-data\", \"windows-sys\"]",
+  "declared_features": "[\"core-graphics\", \"default\", \"image\", \"image-data\", \"wayland-data-control\", \"windows-sys\", \"wl-clipboard-rs\"]",
+  "target": 1337616771932055151,
+  "profile": 9807709284459815652,
+  "path": 9631448601986897205,
+  "deps": [
+    [
+      2987262961022079395,
+      "image",
+      false,
+      15989833326052349776
+    ],
+    [
+      6568467691589961976,
+      "windows_sys",
+      false,
+      8648536252849842535
+    ],
+    [
+      7264839661287455353,
+      "log",
+      false,
+      2085984711863119385
+    ],
+    [
+      14874608764825777631,
+      "clipboard_win",
+      false,
+      16725233801754919543
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\arboard/f286bd404f9bb6aa\\fingerprint\\dep-lib-arboard",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

@@ -1,0 +1,7 @@
+C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v14_rust\target\x86_64-pc-windows-msvc\debug\build\gpu-descriptor-types/9001a0030761abbf\out\gpu_descriptor_types-9001a0030761abbf.d: C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gpu-descriptor-types-0.2.0\src\lib.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gpu-descriptor-types-0.2.0\src\device.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gpu-descriptor-types-0.2.0\src\types.rs
+
+C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v14_rust\target\x86_64-pc-windows-msvc\debug\build\gpu-descriptor-types/9001a0030761abbf\out\libgpu_descriptor_types-9001a0030761abbf.rmeta: C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gpu-descriptor-types-0.2.0\src\lib.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gpu-descriptor-types-0.2.0\src\device.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gpu-descriptor-types-0.2.0\src\types.rs
+
+C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gpu-descriptor-types-0.2.0\src\lib.rs:
+C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gpu-descriptor-types-0.2.0\src\device.rs:
+C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gpu-descriptor-types-0.2.0\src\types.rs:

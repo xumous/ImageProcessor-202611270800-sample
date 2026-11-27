@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 徐某在曼谷的雨夜里写下这份清单：清单就是应用的户口本，包名、版本、权限、入口全在这里。 -->
+<!-- 徐某提醒自己：XML 注释只能站在标签外面，千万别塞进尖括号中间，那是会炸的。 -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.xumou.xuvisionstudio"
+          android:versionCode="1" android:versionName="1.0.0">
+    <!-- 徐某给应用定下唯一包名 com.xumou.xuvisionstudio，日后 apksigner 与 aapt 都靠它认人。 -->
+    <!-- 徐某把版本号定为 1，版本名写作 1.0.0，像暗房门牌上的第一行字。 -->
+    <uses-sdk android:minSdkVersion="28" android:targetSdkVersion="33"/>
+    <!-- 徐某把最低系统定在 Android 9、目标定在 Android 13，兼顾老机器与新规范。 -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="28"/>
+    <!-- 徐某需要读相册，API 28 及以前走这条老权限；新系统用 SAF，不再多问。 -->
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="28"/>
+    <!-- 徐某需要把成片写回相册，旧系统要这条；Android 10 起改走 MediaStore 免权限。 -->
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/>
+    <!-- 徐某在 Android 13 上读取用户选中的图片，这条是礼貌性的声明。 -->
+    <application android:allowBackup="true" android:label="@string/app_name" android:icon="@drawable/ic_launcher"
+                 android:theme="@style/XuTheme" android:largeHeap="true" android:requestLegacyExternalStorage="true"
+                 android:supportsRtl="true">
+        <!-- 徐某允许系统备份参数与预设；图标先借系统图，避免往源码树塞二进制；主题与存储策略在这里定调。 -->
+        <activity android:name="xuvision.MainActivity" android:exported="true"
+                  android:configChanges="orientation|screenSize|keyboardHidden|uiMode"
+                  android:screenOrientation="fullSensor" android:windowSoftInputMode="adjustResize">
+            <!-- 徐某声明唯一的工作台 Activity：入口导出、旋转自处理、横竖屏都行、软键盘不遮控件。 -->
+            <intent-filter>
+                <!-- 徐某声明桌面启动入口。 -->
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
+        <!-- 徐某在清晨合上清单，像合上暗房的值班本。 -->

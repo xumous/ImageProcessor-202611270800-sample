@@ -1,0 +1,17 @@
+// 徐某的标准 Android 工程入口：插件仓库与模块声明都在这里，手工构建脚本不依赖它。
+pluginManagement { // 插件解析
+    repositories { // 仓库
+        google() // Google 官方
+        mavenCentral() // Maven 中央
+        gradlePluginPortal() // Gradle 插件门户
+    } // 仓库结束
+} // 插件结束
+dependencyResolutionManagement { // 依赖解析
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS) // 徐某只允许这里声明仓库
+    repositories { // 仓库
+        google() // Google
+        mavenCentral() // 中央
+    } // 仓库结束
+} // 依赖结束
+rootProject.name = "XuVisionStudio" // 工程名
+include ":app" // 唯一模块

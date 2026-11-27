@@ -1,0 +1,20 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[]",
+  "declared_features": "[]",
+  "target": 12318548087768197662,
+  "profile": 11926785003450549200,
+  "path": 11059300334332896550,
+  "deps": [],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "debug\\build\\khronos_api/91a62b63f6b686f4\\fingerprint\\dep-build-script-build-script-build",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [],
+  "config": 9396254390672932401,
+  "compile_kind": 0
+}

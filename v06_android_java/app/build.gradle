@@ -1,0 +1,29 @@
+// 徐某的模块构建脚本：Java、minSdk 28、target/compile 33，不引入任何第三方库。
+plugins { // 插件块
+    id 'com.android.application' // Android 应用
+} // 结束
+android { // Android 配置
+    namespace 'com.xumou.xuvisionstudio' // 包名
+    compileSdk 33 // 编译 SDK
+    defaultConfig { // 默认配置
+        applicationId 'com.xumou.xuvisionstudio' // 应用 ID
+        minSdk 28 // 最低 Android 9
+        targetSdk 33 // 目标 Android 13
+        versionCode 1 // 版本号
+        versionName '1.0.0' // 版本名
+    } // 默认配置结束
+    buildTypes { // 构建类型
+        debug { // 调试
+            minifyEnabled false // 不混淆
+        } // 调试结束
+        release { // 发行
+            minifyEnabled false // 手写注释不能被混淆掉
+            signingConfig signingConfigs.debug // 默认用调试签名，正式发行请用 build_apk.ps1 的 apksigner
+        } // 发行结束
+    } // 构建类型结束
+    compileOptions { // Java 选项
+        sourceCompatibility JavaVersion.VERSION_1_8 // 源 1.8
+        targetCompatibility JavaVersion.VERSION_1_8 // 目标 1.8
+    } // 选项结束
+} // 配置结束
+dependencies {} // 徐某故意零依赖

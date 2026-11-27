@@ -1,0 +1,23 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"alloc\"]",
+  "declared_features": "[\"alloc\", \"default\", \"fresh-rust\", \"nightly\", \"serde\", \"std\"]",
+  "target": 5388200169723499962,
+  "profile": 17633285812500075077,
+  "path": 7903940496908198257,
+  "deps": [],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\release\\build\\allocator-api2/80913b690773d751\\fingerprint\\dep-lib-allocator_api2",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

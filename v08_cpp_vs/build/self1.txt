@@ -1,0 +1,1 @@
+SELF_TEST_OK .\build\selftest_out.bmp 1065x801

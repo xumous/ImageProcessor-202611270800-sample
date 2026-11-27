@@ -1,0 +1,5 @@
+C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v14_rust\target\x86_64-pc-windows-msvc\debug\build\mutate_once/cd22d068cba18250\out\mutate_once-cd22d068cba18250.d: C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\mutate_once-0.1.2\src\lib.rs
+
+C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v14_rust\target\x86_64-pc-windows-msvc\debug\build\mutate_once/cd22d068cba18250\out\libmutate_once-cd22d068cba18250.rmeta: C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\mutate_once-0.1.2\src\lib.rs
+
+C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\mutate_once-0.1.2\src\lib.rs:

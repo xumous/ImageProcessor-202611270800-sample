@@ -1,0 +1,32 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "",
+  "declared_features": "",
+  "target": 0,
+  "profile": 0,
+  "path": 0,
+  "deps": [
+    [
+      7478509218540386589,
+      "build_script_build",
+      false,
+      15837437995682996471
+    ]
+  ],
+  "local": [
+    {
+      "RerunIfChanged": {
+        "output": "x86_64-pc-windows-msvc\\debug\\build\\glutin_wgl_sys/6b327f5cfa1691ea\\run\\stdout",
+        "paths": [
+          "build.rs"
+        ]
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 0,
+  "compile_kind": 0
+}

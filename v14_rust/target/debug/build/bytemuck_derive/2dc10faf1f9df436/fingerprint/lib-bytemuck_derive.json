@@ -1,0 +1,39 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[]",
+  "declared_features": "[]",
+  "target": 11496395835559002815,
+  "profile": 11926785003450549200,
+  "path": 16283664931455033216,
+  "deps": [
+    [
+      6130475437818347358,
+      "syn",
+      false,
+      17620426351514994657
+    ],
+    [
+      8949245912927223590,
+      "quote",
+      false,
+      11989974473538521734
+    ],
+    [
+      16346726298725429545,
+      "proc_macro2",
+      false,
+      3273297363344457763
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "debug\\build\\bytemuck_derive/2dc10faf1f9df436\\fingerprint\\dep-lib-bytemuck_derive",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [],
+  "config": 9396254390672932401,
+  "compile_kind": 0
+}

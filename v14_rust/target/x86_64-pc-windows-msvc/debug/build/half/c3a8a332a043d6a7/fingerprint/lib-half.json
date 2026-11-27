@@ -1,0 +1,36 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"alloc\", \"default\", \"std\"]",
+  "declared_features": "[\"alloc\", \"arbitrary\", \"bytemuck\", \"default\", \"nightly\", \"num-traits\", \"rand_distr\", \"rkyv\", \"serde\", \"std\", \"use-intrinsics\", \"zerocopy\"]",
+  "target": 5584728948347947946,
+  "profile": 12717590301794316402,
+  "path": 1582883662392771713,
+  "deps": [
+    [
+      9537991286360038893,
+      "zerocopy",
+      false,
+      15738398884521866671
+    ],
+    [
+      15482175856213997617,
+      "cfg_if",
+      false,
+      16240704975575074202
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\half/c3a8a332a043d6a7\\fingerprint\\dep-lib-half",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

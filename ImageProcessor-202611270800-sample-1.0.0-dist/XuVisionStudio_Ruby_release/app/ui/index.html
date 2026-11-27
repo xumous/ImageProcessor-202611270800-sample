@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<!-- 徐某写下这一行：光影工坊 Ruby 版本地网页界面；这是桌面窗口的唯一页面 -->
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <!-- 徐某写下这一行：高 DPI 视口 -->
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <!-- 徐某写下这一行：标题栏文字 -->
+    <title>光影工坊 XuVision Studio · Ruby 版 · 徐某</title>
+    <!-- 徐某写下这一行：样式表 -->
+    <link href="/style.css" rel="stylesheet">
+</head>
+<body>
+<!-- 徐某写下这一行：整个应用容器 -->
+<div id="app">
+    <!-- 徐某写下这一行：自绘标题栏 -->
+    <header id="titlebar">
+        <!-- 徐某写下这一行：品牌 -->
+        <div class="brand"><span class="logo">◐</span><span>光影工坊 XuVision Studio</span><span
+                class="badge">Ruby</span></div>
+        <!-- 徐某写下这一行：菜单 -->
+        <nav id="menubar">
+            <div class="menu" data-menu="file">文件</div>
+            <div class="menu" data-menu="edit">编辑</div>
+            <div class="menu" data-menu="view">视图</div>
+            <div class="menu" data-menu="tools">工具</div>
+            <div class="menu" data-menu="help">帮助</div>
+        </nav>
+        <!-- 徐某写下这一行：窗口标题/作者 -->
+        <div class="win-title">作者：徐某</div>
+    </header>
+
+    <!-- 徐某写下这一行：工具栏 -->
+    <div id="toolbar">
+        <button data-act="open_files">打开</button>
+        <button data-act="save">保存</button>
+        <button data-act="export">导出</button>
+        <button data-act="batch">批处理</button>
+        <span class="sep"></span>
+        <button data-act="undo">撤销</button>
+        <button data-act="redo">重做</button>
+        <span class="sep"></span>
+        <button data-act="compare">对比</button>
+        <button data-act="fit">适应</button>
+        <button data-act="actual">100%</button>
+        <button data-act="pick">吸管</button>
+        <button data-act="face">人脸</button>
+        <span class="spacer"></span>
+        <label class="theme-label">主题</label>
+        <select id="theme-select"></select>
+        <button data-act="about">关于</button>
+    </div>
+
+    <!-- 徐某写下这一行：主体三栏 -->
+    <div id="main">
+        <!-- 徐某写下这一行：左侧参数页签 -->
+        <aside id="left">
+            <div id="tabbar"></div>
+            <div id="controls"></div>
+        </aside>
+        <!-- 徐某写下这一行：中央查看器与胶片条 -->
+        <section id="center">
+            <div id="viewer-wrap">
+                <canvas id="viewer"></canvas>
+                <div id="viewer-hint">打开照片开始编辑</div>
+                <div class="hidden" id="spinner">渲染中…</div>
+                <div id="viewer-tools">
+                    <button data-act="zoom-in">＋</button>
+                    <button data-act="zoom-out">－</button>
+                    <button data-act="fit">适应</button>
+                    <span id="zoom-label">100%</span>
+                </div>
+            </div>
+            <div id="filmstrip"></div>
+        </section>
+        <!-- 徐某写下这一行：右侧直方图/曲线/信息 -->
+        <aside id="right">
+            <div class="panel-title">直方图</div>
+            <canvas id="histogram"></canvas>
+            <div id="channel-bar">
+                <button class="active" data-channel="rgb">RGB</button>
+                <button data-channel="red">R</button>
+                <button data-channel="green">G</button>
+                <button data-channel="blue">B</button>
+            </div>
+            <div class="panel-title">曲线</div>
+            <canvas id="curve"></canvas>
+            <div id="info"></div>
+        </aside>
+    </div>
+
+    <!-- 徐某写下这一行：状态栏 -->
+    <footer id="statusbar">
+        <span id="status-text">就绪 · 打开照片或把文件拖进窗口</span>
+        <span id="status-right">Ruby 3.3 · 本地 Web UI</span>
+    </footer>
+</div>
+
+<!-- 徐某写下这一行：模态层 -->
+<div class="hidden" id="modal-root"></div>
+<!-- 徐某写下这一行：脚本 -->
+<script src="/app.js"></script>
+</body>
+</html>

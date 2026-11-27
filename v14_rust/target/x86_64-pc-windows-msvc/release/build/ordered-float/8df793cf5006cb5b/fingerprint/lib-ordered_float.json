@@ -1,0 +1,30 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"default\", \"std\"]",
+  "declared_features": "[\"arbitrary\", \"borsh\", \"bytemuck\", \"default\", \"derive-visitor\", \"libm\", \"num-cmp\", \"proptest\", \"rand\", \"randtest\", \"rkyv\", \"rkyv_16\", \"rkyv_32\", \"rkyv_64\", \"rkyv_ck\", \"schemars\", \"serde\", \"speedy\", \"std\"]",
+  "target": 2591178880570513113,
+  "profile": 6746928394341769436,
+  "path": 7413858304951280127,
+  "deps": [
+    [
+      5157631553186200874,
+      "num_traits",
+      false,
+      17309082601813174861
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\release\\build\\ordered-float/8df793cf5006cb5b\\fingerprint\\dep-lib-ordered_float",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

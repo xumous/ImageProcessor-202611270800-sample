@@ -1,0 +1,51 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[]",
+  "declared_features": "[]",
+  "target": 14672843957833403715,
+  "profile": 11926785003450549200,
+  "path": 4453959061364685384,
+  "deps": [
+    [
+      8949245912927223590,
+      "quote",
+      false,
+      11989974473538521734
+    ],
+    [
+      10190449710562616856,
+      "syn",
+      false,
+      4721216560482736911
+    ],
+    [
+      13077543566650298139,
+      "heck",
+      false,
+      10468064866789163426
+    ],
+    [
+      16346726298725429545,
+      "proc_macro2",
+      false,
+      3273297363344457763
+    ],
+    [
+      16991438365634268121,
+      "rustversion",
+      false,
+      5686842096293536438
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "debug\\build\\strum_macros/07543ec780ce03f6\\fingerprint\\dep-lib-strum_macros",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [],
+  "config": 9396254390672932401,
+  "compile_kind": 0
+}

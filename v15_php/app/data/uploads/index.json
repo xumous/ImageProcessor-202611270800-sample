@@ -1,0 +1,28 @@
+{
+  "uploads": {
+    "d23a1f040f20288c": {
+      "id": "d23a1f040f20288c",
+      "file": "C:\\Users\\Happy\\Pictures\\watermark\\ImageProcessor-202611232146-rewrite\\versions\\v15_php\\app\/data\/uploads\/d23a1f040f20288c.jpg",
+      "name": "demo.jpg",
+      "ext": "jpg",
+      "w": 1800,
+      "h": 1200,
+      "size": 317052,
+      "format": "JPEG",
+      "exif": [],
+      "uploaded": "2026-11-24T01:39:06+08:00"
+    },
+    "20edaaee0df21b35": {
+      "id": "20edaaee0df21b35",
+      "file": "C:\\Users\\Happy\\Pictures\\watermark\\ImageProcessor-202611232146-rewrite\\versions\\v15_php\\app\/data\/uploads\/20edaaee0df21b35.jpg",
+      "name": "demo.jpg",
+      "ext": "jpg",
+      "w": 1800,
+      "h": 1200,
+      "size": 317052,
+      "format": "JPEG",
+      "exif": [],
+      "uploaded": "2026-11-24T01:39:51+08:00"
+    }
+  }
+}

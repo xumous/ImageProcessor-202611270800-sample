@@ -1,0 +1,23 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"default\", \"std\"]",
+  "declared_features": "[\"default\", \"std\"]",
+  "target": 13691508551864173732,
+  "profile": 9807709284459815652,
+  "path": 16600001894665285604,
+  "deps": [],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\byteorder-lite/6e2e76a86301ac20\\fingerprint\\dep-lib-byteorder_lite",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

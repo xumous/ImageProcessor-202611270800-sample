@@ -1,0 +1,42 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"1_0\", \"1_1\", \"1_2\", \"1_3\", \"1_4\", \"1_5\", \"default\", \"dynamic\", \"libloading\"]",
+  "declared_features": "[\"1_0\", \"1_1\", \"1_2\", \"1_3\", \"1_4\", \"1_5\", \"default\", \"dynamic\", \"libloading\", \"no-pkg-config\", \"pkg-config\", \"static\"]",
+  "target": 6246049374918660560,
+  "profile": 12717590301794316402,
+  "path": 17138151759991047872,
+  "deps": [
+    [
+      3166632993662831230,
+      "build_script_build",
+      false,
+      15908571456559028723
+    ],
+    [
+      7883780462905440460,
+      "libloading",
+      false,
+      4253353946860954032
+    ],
+    [
+      18070707816531966863,
+      "libc",
+      false,
+      4818572891592765419
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\khronos-egl/5fa754d26288eded\\fingerprint\\dep-lib-khronos_egl",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

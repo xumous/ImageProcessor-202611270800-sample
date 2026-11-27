@@ -1,0 +1,28 @@
+24-Nov-2026 08:01:22.399 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log Server.服务器版本: Apache Tomcat/10.1.62
+24-Nov-2026 08:01:22.430 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 服务器构建:        Nov 10 2026 14:07:24 UTC
+24-Nov-2026 08:01:22.432 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 服务器版本号:      10.1.62.0
+24-Nov-2026 08:01:22.433 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 操作系统名称:      Windows 10
+24-Nov-2026 08:01:22.436 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log OS.版本:           10.0
+24-Nov-2026 08:01:22.437 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 架构:              amd64
+24-Nov-2026 08:01:22.438 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log Java 环境变量:     C:\jdk17-tmp\jdk-17.0.21+9
+24-Nov-2026 08:01:22.439 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log Java虚拟机版本:    17.0.21+9
+24-Nov-2026 08:01:22.440 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log JVM.供应商:        Eclipse Adoptium
+24-Nov-2026 08:01:22.442 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:     C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v11_javaee_mvc\tools\tomcat10
+24-Nov-2026 08:01:22.443 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:     C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v11_javaee_mvc\tools\tomcat10
+24-Nov-2026 08:01:22.490 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Dcatalina.home=C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v11_javaee_mvc\tools\tomcat10
+24-Nov-2026 08:01:22.493 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Dcatalina.base=C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v11_javaee_mvc\tools\tomcat10
+24-Nov-2026 08:01:22.494 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Djava.io.tmpdir=C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v11_javaee_mvc\tools\tomcat10\temp
+24-Nov-2026 08:01:22.498 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Dfile.encoding=UTF-8
+24-Nov-2026 08:01:22.499 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Djava.util.logging.config.file=C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v11_javaee_mvc\tools\tomcat10\conf\logging.properties
+24-Nov-2026 08:01:22.500 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+24-Nov-2026 08:01:22.508 信息 [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent 使用APR版本[1.7.6]加载了基于APR的Apache Tomcat本机库[2.0.17]。
+24-Nov-2026 08:01:22.522 信息 [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL成功初始化 [OpenSSL 3.5.9 29 Sep 2026]
+24-Nov-2026 08:01:24.153 信息 [main] org.apache.coyote.AbstractProtocol.init 初始化协议处理器 ["http-nio-18080"]
+24-Nov-2026 08:01:24.282 信息 [main] org.apache.catalina.startup.Catalina.load 服务器在[3355]毫秒内初始化
+24-Nov-2026 08:01:24.567 信息 [main] org.apache.catalina.core.StandardService.startInternal 正在启动服务[Catalina]
+24-Nov-2026 08:01:24.591 信息 [main] org.apache.catalina.core.StandardEngine.startInternal 正在启动 Servlet 引擎：[Apache Tomcat/10.1.62]
+24-Nov-2026 08:01:24.805 信息 [main] org.apache.catalina.startup.HostConfig.deployWAR 正在部署web应用程序存档文件[C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v11_javaee_mvc\tools\tomcat10\webapps\XuVisionStudio.war]
+24-Nov-2026 08:01:28.205 警告 [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom 使用[SHA1PRNG]创建会话ID生成的SecureRandom实例花费了[167]毫秒。
+24-Nov-2026 08:01:28.416 信息 [main] org.apache.catalina.startup.HostConfig.deployWAR web应用程序存档文件[C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v11_javaee_mvc\tools\tomcat10\webapps\XuVisionStudio.war]的部署已在[3,611]ms内完成
+24-Nov-2026 08:01:28.446 信息 [main] org.apache.coyote.AbstractProtocol.start 开始协议处理句柄["http-nio-18080"]
+24-Nov-2026 08:01:31.958 信息 [main] org.apache.catalina.startup.Catalina.start [7673]毫秒后服务器启动

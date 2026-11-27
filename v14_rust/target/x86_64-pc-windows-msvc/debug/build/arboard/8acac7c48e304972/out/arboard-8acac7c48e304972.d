@@ -1,0 +1,10 @@
+C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v14_rust\target\x86_64-pc-windows-msvc\debug\build\arboard/8acac7c48e304972\out\arboard-8acac7c48e304972.d: C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\lib.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\common.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\platform\mod.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\platform\windows.rs
+
+C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v14_rust\target\x86_64-pc-windows-msvc\debug\build\arboard/8acac7c48e304972\out\libarboard-8acac7c48e304972.rlib: C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\lib.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\common.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\platform\mod.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\platform\windows.rs
+
+C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v14_rust\target\x86_64-pc-windows-msvc\debug\build\arboard/8acac7c48e304972\out\libarboard-8acac7c48e304972.rmeta: C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\lib.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\common.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\platform\mod.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\platform\windows.rs
+
+C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\lib.rs:
+C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\common.rs:
+C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\platform\mod.rs:
+C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\platform\windows.rs:

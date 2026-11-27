@@ -1,0 +1,60 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[]",
+  "declared_features": "[\"alloc\", \"databake\", \"serde\"]",
+  "target": 14034987384370266605,
+  "profile": 3415050813312701828,
+  "path": 17706779567564446447,
+  "deps": [
+    [
+      7165959572538889038,
+      "zerovec",
+      false,
+      15242584851709992793
+    ],
+    [
+      7664967068156160197,
+      "displaydoc",
+      false,
+      10129919164577092106
+    ],
+    [
+      9300050984335437028,
+      "utf8_iter",
+      false,
+      404846016868429750
+    ],
+    [
+      9967924475131658895,
+      "yoke",
+      false,
+      3299056041481380244
+    ],
+    [
+      12481580349051900383,
+      "zerofrom",
+      false,
+      14367208187929826110
+    ],
+    [
+      13773585947560742783,
+      "potential_utf",
+      false,
+      6695710157961025411
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\release\\build\\icu_collections/4d9f5513948d8fa2\\fingerprint\\dep-lib-icu_collections",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

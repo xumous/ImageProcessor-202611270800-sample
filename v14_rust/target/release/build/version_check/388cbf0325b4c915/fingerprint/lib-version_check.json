@@ -1,0 +1,20 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[]",
+  "declared_features": "[]",
+  "target": 18099224280402537651,
+  "profile": 16706159572256498396,
+  "path": 10557112061362664628,
+  "deps": [],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "release\\build\\version_check/388cbf0325b4c915\\fingerprint\\dep-lib-version_check",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [],
+  "config": 9396254390672932401,
+  "compile_kind": 0
+}

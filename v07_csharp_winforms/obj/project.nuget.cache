@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "syjNgpVOB28=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Happy\\Pictures\\watermark\\ImageProcessor-202611232146-rewrite\\versions\\v07_csharp_winforms\\XuVision.CSharp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Happy\\.nuget\\packages\\microsoft.net.illink.tasks\\10.0.6\\microsoft.net.illink.tasks.10.0.6.nupkg.sha512",
+    "C:\\Users\\Happy\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x64\\10.0.6\\microsoft.netcore.app.runtime.win-x64.10.0.6.nupkg.sha512",
+    "C:\\Users\\Happy\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\10.0.6\\microsoft.windowsdesktop.app.runtime.win-x64.10.0.6.nupkg.sha512",
+    "C:\\Users\\Happy\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\10.0.6\\microsoft.aspnetcore.app.runtime.win-x64.10.0.6.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,1811 @@
+ XuVisionStudio_ASM
+
+ Timestamp is 6b04d3df (Tue Nov 24 08:01:35 2026)
+
+ Preferred load address is 0000000140000000
+
+ Start         Length     Name                   Class
+ 0001:00000000 000156a2H .text$mn                CODE
+ 0002:00000000 000003d0H .idata$5                DATA
+ 0002:000003d0 00001034H .rdata                  DATA
+ 0002:00001404 00000000H .edata                  DATA
+ 0002:00001404 00000018H .rdata$voltmd           DATA
+ 0002:0000141c 00000184H .rdata$zzzdbg           DATA
+ 0002:000015a0 0000008cH .idata$2                DATA
+ 0002:0000162c 00000014H .idata$3                DATA
+ 0002:00001640 000003c8H .idata$4                DATA
+ 0002:00001a08 000008a6H .idata$6                DATA
+ 0003:00000000 00097847H .data                   DATA
+ 0004:00000000 00000100H .rsrc$01                DATA
+ 0004:00000100 0004ac28H .rsrc$02                DATA
+
+  Address         Publics by Value              Rva+Base               Lib:Object
+
+ 0000:00000000       __AbsoluteZero             0000000000000000     <absolute>
+ 0000:00000000       ___safe_se_handler_count   0000000000000000     <absolute>
+ 0000:00000000       ___safe_se_handler_table   0000000000000000     <absolute>
+ 0000:00000000       __arm64x_extra_rfe_table   0000000000000000     <absolute>
+ 0000:00000000       __arm64x_extra_rfe_table_size 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_native_entrypoint 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_redirection_metadata 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_redirection_metadata_count 0000000000000000     <absolute>
+ 0000:00000000       __dynamic_value_reloc_table 0000000000000000     <absolute>
+ 0000:00000000       __enclave_config           0000000000000000     <absolute>
+ 0000:00000000       __guard_check_icall_a64n_fptr 0000000000000000     <absolute>
+ 0000:00000000       __guard_eh_cont_count      0000000000000000     <absolute>
+ 0000:00000000       __guard_eh_cont_table      0000000000000000     <absolute>
+ 0000:00000000       __guard_fids_count         0000000000000000     <absolute>
+ 0000:00000000       __guard_fids_table         0000000000000000     <absolute>
+ 0000:00000000       __guard_flags              0000000000000000     <absolute>
+ 0000:00000000       __guard_iat_count          0000000000000000     <absolute>
+ 0000:00000000       __guard_iat_table          0000000000000000     <absolute>
+ 0000:00000000       __guard_longjmp_count      0000000000000000     <absolute>
+ 0000:00000000       __guard_longjmp_table      0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_delayload_iat 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_delayload_iat_copy 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_iat     0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_iat_copy 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_code_map          0000000000000000     <absolute>
+ 0000:00000000       __hybrid_code_map_count    0000000000000000     <absolute>
+ 0000:00000000       __hybrid_image_info_bitfield 0000000000000000     <absolute>
+ 0000:00000000       __x64_code_ranges_to_entry_points 0000000000000000     <absolute>
+ 0000:00000000       __x64_code_ranges_to_entry_points_count 0000000000000000     <absolute>
+ 0001:00000000       xu_sqrt                    0000000140001000 f   xu_common.obj
+ 0001:00000005       xu_floor                   0000000140001005 f   xu_common.obj
+ 0001:00000020       xu_ceil                    0000000140001020 f   xu_common.obj
+ 0001:0000003b       xu_round_i                 000000014000103b f   xu_common.obj
+ 0001:0000005f       xu_clamp                   000000014000105f f   xu_common.obj
+ 0001:00000068       xu_clamp_i                 0000000140001068 f   xu_common.obj
+ 0001:00000079       xu_imin                    0000000140001079 f   xu_common.obj
+ 0001:00000082       xu_imax                    0000000140001082 f   xu_common.obj
+ 0001:0000008b       xu_unit_to_byte            000000014000108b f   xu_common.obj
+ 0001:000000b4       xu_luma                    00000001400010b4 f   xu_common.obj
+ 0001:000000e2       xu_luma_f                  00000001400010e2 f   xu_common.obj
+ 0001:00000103       xu_srgb_to_linear          0000000140001103 f   xu_common.obj
+ 0001:00000133       xu_linear_to_srgb          0000000140001133 f   xu_common.obj
+ 0001:0000016c       xu_exp                     000000014000116c f   xu_common.obj
+ 0001:00000215       xu_log                     0000000140001215 f   xu_common.obj
+ 0001:00000314       xu_pow                     0000000140001314 f   xu_common.obj
+ 0001:00000346       xu_sin                     0000000140001346 f   xu_common.obj
+ 0001:000003df       xu_cos                     00000001400013df f   xu_common.obj
+ 0001:00000474       xu_smoothstep              0000000140001474 f   xu_common.obj
+ 0001:000004b9       xu_lerp                    00000001400014b9 f   xu_common.obj
+ 0001:000004c6       xu_noise_hash              00000001400014c6 f   xu_common.obj
+ 0001:00000514       xu_kelvin_to_rgb           0000000140001514 f   xu_common.obj
+ 0001:000006b6       xu_rgb_to_hsv              00000001400016b6 f   xu_common.obj
+ 0001:0000077d       xu_hsv_to_rgb              000000014000177d f   xu_common.obj
+ 0001:000008f1       xu_malloc                  00000001400018f1 f   xu_common.obj
+ 0001:0000091d       xu_calloc                  000000014000191d f   xu_common.obj
+ 0001:0000094c       xu_free                    000000014000194c f   xu_common.obj
+ 0001:00000973       xu_wcslen                  0000000140001973 f   xu_common.obj
+ 0001:00000982       xu_wcscpy                  0000000140001982 f   xu_common.obj
+ 0001:000009ae       xu_wcscat                  00000001400019ae f   xu_common.obj
+ 0001:00000a1d       xu_wcscmp                  0000000140001a1d f   xu_common.obj
+ 0001:00000a43       xu_wcsicmp                 0000000140001a43 f   xu_common.obj
+ 0001:00000a89       xu_wcschr                  0000000140001a89 f   xu_common.obj
+ 0001:00000aa4       xu_wcsrchr                 0000000140001aa4 f   xu_common.obj
+ 0001:00000ac1       xu_strlen                  0000000140001ac1 f   xu_common.obj
+ 0001:00000acf       xu_strcpy                  0000000140001acf f   xu_common.obj
+ 0001:00000af6       xu_strcat                  0000000140001af6 f   xu_common.obj
+ 0001:00000b65       xu_memcpy                  0000000140001b65 f   xu_common.obj
+ 0001:00000b7d       xu_memset                  0000000140001b7d f   xu_common.obj
+ 0001:00000b90       xu_utf8_to_wide            0000000140001b90 f   xu_common.obj
+ 0001:00000bc2       xu_wide_to_utf8            0000000140001bc2 f   xu_common.obj
+ 0001:00000c06       xu_u64toa                  0000000140001c06 f   xu_common.obj
+ 0001:00000cb9       xu_ftoa                    0000000140001cb9 f   xu_common.obj
+ 0001:00000e8b       xu_atof_core               0000000140001e8b f   xu_common.obj
+ 0001:00000fee       xu_atof_utf8               0000000140001fee f   xu_common.obj
+ 0001:00000ff5       xu_atof_w                  0000000140001ff5 f   xu_common.obj
+ 0001:00001023       xu_atoi_w                  0000000140002023 f   xu_common.obj
+ 0001:00001035       xu_get_appdata             0000000140002035 f   xu_common.obj
+ 0001:00001050       xu_ensure_ini              0000000140002050 f   xu_common.obj
+ 0001:0000111d       xu_get_settings_path       000000014000211d f   xu_common.obj
+ 0001:00001181       xu_get_preset_dir          0000000140002181 f   xu_common.obj
+ 0001:00001204       xu_get_log_path            0000000140002204 f   xu_common.obj
+ 0001:00001290       xu_file_exists             0000000140002290 f   xu_common.obj
+ 0001:000012aa       xu_make_dirs               00000001400022aa f   xu_common.obj
+ 0001:00001361       xu_file_read               0000000140002361 f   xu_common.obj
+ 0001:0000147c       xu_file_write_all          000000014000247c f   xu_common.obj
+ 0001:00001543       xu_file_append             0000000140002543 f   xu_common.obj
+ 0001:0000161f       xu_now_ms                  000000014000261f f   xu_common.obj
+ 0001:00001624       xu_put2                    0000000140002624 f   xu_common.obj
+ 0001:0000163f       xu_log_utf8                000000014000263f f   xu_common.obj
+ 0001:0000181e       xu_log_path                000000014000281e f   xu_common.obj
+ 0001:000018a9       xu_path_dirname            00000001400028a9 f   xu_common.obj
+ 0001:0000192e       xu_path_basename           000000014000292e f   xu_common.obj
+ 0001:000019a0       xu_last_sep                00000001400029a0 f   xu_common.obj
+ 0001:000019c4       xu_path_stem               00000001400029c4 f   xu_common.obj
+ 0001:00001a37       xu_ini_get_int             0000000140002a37 f   xu_common.obj
+ 0001:00001aa2       xu_ini_get_str             0000000140002aa2 f   xu_common.obj
+ 0001:00001b20       xu_ini_set_int             0000000140002b20 f   xu_common.obj
+ 0001:00001ba9       xu_ini_set_str             0000000140002ba9 f   xu_common.obj
+ 0001:00001c14       xu_ini_get_double          0000000140002c14 f   xu_common.obj
+ 0001:00001cce       xu_ini_set_double          0000000140002cce f   xu_common.obj
+ 0001:00001d4e       xu_sb_init                 0000000140002d4e f   xu_common.obj
+ 0001:00001dc0       xu_sb_free                 0000000140002dc0 f   xu_common.obj
+ 0001:00001e10       xu_sb_ensure               0000000140002e10 f   xu_common.obj
+ 0001:00001ea3       xu_sb_append               0000000140002ea3 f   xu_common.obj
+ 0001:00001f34       xu_sb_append_w             0000000140002f34 f   xu_common.obj
+ 0001:00001fc8       xu_sb_append_escaped_w     0000000140002fc8 f   xu_common.obj
+ 0001:00002104       xu_sb_append_n             0000000140003104 f   xu_common.obj
+ 0001:00002190       xu_gdiplus_init            0000000140003190 f   xu_image.obj
+ 0001:00002257       xu_gdiplus_shutdown        0000000140003257 f   xu_image.obj
+ 0001:0000228f       xu_image_new               000000014000328f f   xu_image.obj
+ 0001:00002358       xu_image_clone             0000000140003358 f   xu_image.obj
+ 0001:000023fc       xu_image_ref               00000001400033fc f   xu_image.obj
+ 0001:00002406       xu_image_unref             0000000140003406 f   xu_image.obj
+ 0001:00002431       xu_image_get               0000000140003431 f   xu_image.obj
+ 0001:00002470       xu_image_set               0000000140003470 f   xu_image.obj
+ 0001:0000249b       xu_blend_ch                000000014000349b f   xu_image.obj
+ 0001:00002522       xu_image_sample            0000000140003522 f   xu_image.obj
+ 0001:000026b7       xu_image_avg_color         00000001400036b7 f   xu_image.obj
+ 0001:000027e4       xu_image_resample          00000001400037e4 f   xu_image.obj
+ 0001:00002908       xu_image_fit_preview       0000000140003908 f   xu_image.obj
+ 0001:00002a08       xu_image_rotate_quarter    0000000140003a08 f   xu_image.obj
+ 0001:00002b35       xu_image_flip              0000000140003b35 f   xu_image.obj
+ 0001:00002c11       xu_image_crop              0000000140003c11 f   xu_image.obj
+ 0001:00002d2f       xu_image_trim_transparent  0000000140003d2f f   xu_image.obj
+ 0001:00002e58       xu_image_rotate_free       0000000140003e58 f   xu_image.obj
+ 0001:000030eb       xu_image_blend             00000001400040eb f   xu_image.obj
+ 0001:000032fe       xu_image_from_gpbitmap     00000001400042fe f   xu_image.obj
+ 0001:000034e2       xu_image_from_file         00000001400044e2 f   xu_image.obj
+ 0001:000035a9       xu_image_from_hbitmap      00000001400045a9 f   xu_image.obj
+ 0001:00003630       xu_image_from_clipboard    0000000140004630 f   xu_image.obj
+ 0001:000036cb       xu_image_to_hbitmap        00000001400046cb f   xu_image.obj
+ 0001:000037c5       xu_image_codec_for         00000001400047c5 f   xu_image.obj
+ 0001:000038ee       xu_image_save              00000001400048ee f   xu_image.obj
+ 0001:00003a8c       xu_image_save_tiff16       0000000140004a8c f   xu_image.obj
+ 0001:00003e45       xu_image_save_ico          0000000140004e45 f   xu_image.obj
+ 0001:000041a9       xu_image_extract_embedded_preview 00000001400051a9 f   xu_image.obj
+ 0001:00004330       APPLY_LUT                  0000000140005330 f   xu_ops.obj
+ 0001:00004414       xu_ops_apply_channel_luts  0000000140005414 f   xu_ops.obj
+ 0001:0000451d       xu_pack_rgb                000000014000551d f   xu_ops.obj
+ 0001:000045ba       xu_ops_exposure            00000001400055ba f   xu_ops.obj
+ 0001:000046ce       xu_ops_brightness_contrast 00000001400056ce f   xu_ops.obj
+ 0001:000047c2       xu_ops_gamma               00000001400057c2 f   xu_ops.obj
+ 0001:000048c3       xu_ops_posterize           00000001400058c3 f   xu_ops.obj
+ 0001:000049b1       xu_ops_invert              00000001400059b1 f   xu_ops.obj
+ 0001:00004a4b       xu_ops_tone_log            0000000140005a4b f   xu_ops.obj
+ 0001:00004b5a       xu_ops_contrast_stretch    0000000140005b5a f   xu_ops.obj
+ 0001:00004c89       xu_ops_highlights_shadows  0000000140005c89 f   xu_ops.obj
+ 0001:00004e73       xu_luma_frac               0000000140005e73 f   xu_ops.obj
+ 0001:00004e94       xu_ops_white_balance       0000000140005e94 f   xu_ops.obj
+ 0001:000051b5       xu_ops_color_adjust        00000001400061b5 f   xu_ops.obj
+ 0001:000055a3       xu_ops_grayscale           00000001400065a3 f   xu_ops.obj
+ 0001:000056d7       xu_blur_plane              00000001400066d7 f   xu_ops.obj
+ 0001:00005903       xu_ops_box_blur            0000000140006903 f   xu_ops.obj
+ 0001:00005b1b       xu_ops_mean_filter         0000000140006b1b f   xu_ops.obj
+ 0001:00005b30       xu_ops_gaussian_blur       0000000140006b30 f   xu_ops.obj
+ 0001:00005c50       xu_ops_motion_blur         0000000140006c50 f   xu_ops.obj
+ 0001:00005ea0       xu_ops_radial_blur         0000000140006ea0 f   xu_ops.obj
+ 0001:00006139       xu_ops_unsharp_mask        0000000140007139 f   xu_ops.obj
+ 0001:00006445       xu_ops_clarity             0000000140007445 f   xu_ops.obj
+ 0001:000064a6       xu_ops_denoise             00000001400074a6 f   xu_ops.obj
+ 0001:00006ab1       xu_ops_dehaze              0000000140007ab1 f   xu_ops.obj
+ 0001:00006e78       xu_ops_convolve3x3         0000000140007e78 f   xu_ops.obj
+ 0001:000070c8       xu_ops_sobel               00000001400080c8 f   xu_ops.obj
+ 0001:00007284       xu_ops_sobel_overlay       0000000140008284 f   xu_ops.obj
+ 0001:0000743d       xu_ops_threshold_fixed     000000014000843d f   xu_ops.obj
+ 0001:0000751e       xu_ops_threshold_adaptive  000000014000851e f   xu_ops.obj
+ 0001:0000767b       xu_ops_pseudocolor         000000014000867b f   xu_ops.obj
+ 0001:000077fe       xu_ops_pixelate            00000001400087fe f   xu_ops.obj
+ 0001:000079fd       xu_ops_emboss              00000001400089fd f   xu_ops.obj
+ 0001:00007a1f       xu_ops_sketch              0000000140008a1f f   xu_ops.obj
+ 0001:00007b96       xu_ops_duotone             0000000140008b96 f   xu_ops.obj
+ 0001:00007d96       xu_ops_vignette            0000000140008d96 f   xu_ops.obj
+ 0001:00008060       xu_ops_soft_glow           0000000140009060 f   xu_ops.obj
+ 0001:000082ff       xu_ops_halation            00000001400092ff f   xu_ops.obj
+ 0001:000085cc       xu_ops_glare               00000001400095cc f   xu_ops.obj
+ 0001:00008840       xu_ops_diffusion           0000000140009840 f   xu_ops.obj
+ 0001:00008b0b       xu_ops_scene_latitude      0000000140009b0b f   xu_ops.obj
+ 0001:00008e5e       xu_ops_contrast_mask       0000000140009e5e f   xu_ops.obj
+ 0001:000090df       xu_ops_film_grain          000000014000a0df f   xu_ops.obj
+ 0001:00009520       xu_ops_hsl_bands           000000014000a520 f   xu_ops_color.obj
+ 0001:00009848       xu_pack3                   000000014000a848 f   xu_ops_color.obj
+ 0001:000098fa       xu_ops_split_tone          000000014000a8fa f   xu_ops_color.obj
+ 0001:00009cf3       xu_ops_color_balance       000000014000acf3 f   xu_ops_color.obj
+ 0001:00009f82       xu_ops_estimate_gray_world 000000014000af82 f   xu_ops_color.obj
+ 0001:0000a204       xu_ops_auto_exposure_ev    000000014000b204 f   xu_ops_color.obj
+ 0001:0000a40c       xu_ops_histogram           000000014000b40c f   xu_ops_color.obj
+ 0001:0000a58a       xu_invert3x3               000000014000b58a f   xu_ops_color.obj
+ 0001:0000a773       xu_ops_convert_color_space 000000014000b773 f   xu_ops_color.obj
+ 0001:0000ab9b       xu_ops_detect_face         000000014000bb9b f   xu_ops_color.obj
+ 0001:0000b172       xu_draw_text_wm            000000014000c172 f   xu_ops_color.obj
+ 0001:0000babb       xu_ops_watermark           000000014000cabb f   xu_ops_color.obj
+ 0001:0000bdb0       xu_film_count              000000014000cdb0 f   xu_film.obj
+ 0001:0000bdb6       xu_film_at                 000000014000cdb6 f   xu_film.obj
+ 0001:0000bdd5       xu_film_find               000000014000cdd5 f   xu_film.obj
+ 0001:0000be7b       xu_print_count             000000014000ce7b f   xu_film.obj
+ 0001:0000be81       xu_print_at                000000014000ce81 f   xu_film.obj
+ 0001:0000be9d       xu_print_find              000000014000ce9d f   xu_film.obj
+ 0001:0000bf3d       xu_film_auto_ev            000000014000cf3d f   xu_film.obj
+ 0001:0000c021       xu_film_tone               000000014000d021 f   xu_film.obj
+ 0001:0000c078       xu_film_apply              000000014000d078 f   xu_film.obj
+ 0001:0000d090       xu_params_default          000000014000e090 f   xu_params.obj
+ 0001:0000d9b8       xu_params_copy             000000014000e9b8 f   xu_params.obj
+ 0001:0000da15       xu_params_equal            000000014000ea15 f   xu_params.obj
+ 0001:0000da49       xu_curve_reset             000000014000ea49 f   xu_params.obj
+ 0001:0000da7f       xu_curve_set_reset         000000014000ea7f f   xu_params.obj
+ 0001:0000daff       xu_curve_normalize         000000014000eaff f   xu_params.obj
+ 0001:0000dc95       xu_curve_sample            000000014000ec95 f   xu_params.obj
+ 0001:0000dfee       xu_curve_lut               000000014000efee f   xu_params.obj
+ 0001:0000e092       p_putc                     000000014000f092 f   xu_params.obj
+ 0001:0000e0ae       p_putnum                   000000014000f0ae f   xu_params.obj
+ 0001:0000e0d5       p_putcurve                 000000014000f0d5 f   xu_params.obj
+ 0001:0000e1e0       xu_settings_default        000000014000f1e0 f   xu_engine.obj
+ 0001:0000e290       xu_settings_load           000000014000f290 f   xu_engine.obj
+ 0001:0000e49b       xu_settings_save           000000014000f49b f   xu_engine.obj
+ 0001:0000e63a       xu_settings_add_recent     000000014000f63a f   xu_engine.obj
+ 0001:0000e791       xu_preset_builtin          000000014000f791 f   xu_engine.obj
+ 0001:0000f084       eng_ensure_pdir            0000000140010084 f   xu_engine.obj
+ 0001:0000f0b1       xu_presets_count           00000001400100b1 f   xu_engine.obj
+ 0001:0000f18d       xu_presets_builtin_count   000000014001018d f   xu_engine.obj
+ 0001:0000f193       xu_presets_get             0000000140010193 f   xu_engine.obj
+ 0001:0000f37d       xu_presets_find            000000014001037d f   xu_engine.obj
+ 0001:0000f482       xu_presets_name_of         0000000140010482 f   xu_engine.obj
+ 0001:0000f63d       eng_safe_name              000000014001063d f   xu_engine.obj
+ 0001:0000f6df       xu_presets_save            00000001400106df f   xu_engine.obj
+ 0001:0000f873       xu_presets_delete          0000000140010873 f   xu_engine.obj
+ 0001:0000f998       xu_presets_export          0000000140010998 f   xu_engine.obj
+ 0001:0000fa9d       xu_presets_import          0000000140010a9d f   xu_engine.obj
+ 0001:0000fb94       eng_replace                0000000140010b94 f   xu_engine.obj
+ 0001:0000fbc6       eng_effects                0000000140010bc6 f   xu_engine.obj
+ 0001:0000ff93       eng_cv                     0000000140010f93 f   xu_engine.obj
+ 0001:00010307       xu_engine_render           0000000140011307 f   xu_engine.obj
+ 0001:00010e48       xu_now_ms2                 0000000140011e48 f   xu_engine.obj
+ 0001:00010e56       eng_lut                    0000000140011e56 f   xu_engine.obj
+ 0001:000111f8       xu_engine_export_cube      00000001400121f8 f   xu_engine.obj
+ 0001:0001163a       ecb_putnum                 000000014001263a f   xu_engine.obj
+ 0001:00011672       xu_engine_build_filename   0000000140012672 f   xu_engine.obj
+ 0001:000119e7       xu_engine_save_image       00000001400129e7 f   xu_engine.obj
+ 0001:00011b00       ui_rgb                     0000000140012b00 f   xu_ui.obj
+ 0001:00011b13       ui_theme_color             0000000140012b13 f   xu_ui.obj
+ 0001:00011b41       ui_fill                    0000000140012b41 f   xu_ui.obj
+ 0001:00011bcf       ui_label                   0000000140012bcf f   xu_ui.obj
+ 0001:00011cd2       ui_label_w                 0000000140012cd2 f   xu_ui.obj
+ 0001:00011dc1       ui_line                    0000000140012dc1 f   xu_ui.obj
+ 0001:00011e88       ui_set_hint                0000000140012e88 f   xu_ui.obj
+ 0001:00011ef8       ui_psetd                   0000000140012ef8 f   xu_ui.obj
+ 0001:00011f05       ui_pgetd                   0000000140012f05 f   xu_ui.obj
+ 0001:00011f12       ui_open_path               0000000140012f12 f   xu_ui.obj
+ 0001:00012062       ui_open_dialog             0000000140013062 f   xu_ui.obj
+ 0001:00012123       ui_request_render          0000000140013123 f   xu_ui.obj
+ 0001:0001214b       ui_render_now              000000014001314b f   xu_ui.obj
+ 0001:00012282       ui_push_undo               0000000140013282 f   xu_ui.obj
+ 0001:0001235b       ui_undo                    000000014001335b f   xu_ui.obj
+ 0001:0001243b       ui_redo                    000000014001343b f   xu_ui.obj
+ 0001:000124f5       ui_menu_item               00000001400134f5 f   xu_ui.obj
+ 0001:00012571       ui_menu_sep                0000000140013571 f   xu_ui.obj
+ 0001:0001258a       ui_build_menu              000000014001358a f   xu_ui.obj
+ 0001:0001287c       ui_button                  000000014001387c f   xu_ui.obj
+ 0001:00012970       ui_paint_page              0000000140013970 f   xu_ui.obj
+ 0001:00012dc8       ui_paint_hist              0000000140013dc8 f   xu_ui.obj
+ 0001:00012ede       ui_paint_curve             0000000140013ede f   xu_ui.obj
+ 0001:0001306b       ui_paint                   000000014001406b f   xu_ui.obj
+ 0001:000134ad       ui_draw_viewer             00000001400144ad f   xu_ui.obj
+ 0001:000137a0       ui_paint_info              00000001400147a0 f   xu_ui.obj
+ 0001:000139ec       ui_paint_strip             00000001400149ec f   xu_ui.obj
+ 0001:00013b7c       ui_export_auto             0000000140014b7c f   xu_ui.obj
+ 0001:00013cf9       ui_cycle_film              0000000140014cf9 f   xu_ui.obj
+ 0001:00013e17       ui_action                  0000000140014e17 f   xu_ui.obj
+ 0001:0001431a       ui_set_slider              000000014001531a f   xu_ui.obj
+ 0001:000143f3       ui_hit_slider              00000001400153f3 f   xu_ui.obj
+ 0001:000144b5       ui_wndproc                 00000001400154b5 f   xu_ui.obj
+ 0001:00014aa7       DestroyWindow2             0000000140015aa7 f   xu_ui.obj
+ 0001:00014aac       xu_ui_run                  0000000140015aac f   xu_ui.obj
+ 0001:00014d67       ui_make_font               0000000140015d67 f   xu_ui.obj
+ 0001:00014e16       ui_make_font_bold          0000000140015e16 f   xu_ui.obj
+ 0001:00014ed0       out_ascii                  0000000140015ed0 f   main.obj
+ 0001:00014f0a       out_wide                   0000000140015f0a f   main.obj
+ 0001:00014f4b       selftest_params            0000000140015f4b f   main.obj
+ 0001:00015097       XuMainEntry                0000000140016097 f   main.obj
+ 0001:000153f6       HeapAlloc                  00000001400163f6 f   kernel32:KERNEL32.dll
+ 0001:000153fc       HeapFree                   00000001400163fc f   kernel32:KERNEL32.dll
+ 0001:00015402       GetProcessHeap             0000000140016402 f   kernel32:KERNEL32.dll
+ 0001:00015408       GetTickCount64             0000000140016408 f   kernel32:KERNEL32.dll
+ 0001:0001540e       GetLocalTime               000000014001640e f   kernel32:KERNEL32.dll
+ 0001:00015414       GetEnvironmentVariableW    0000000140016414 f   kernel32:KERNEL32.dll
+ 0001:0001541a       MultiByteToWideChar        000000014001641a f   kernel32:KERNEL32.dll
+ 0001:00015420       WideCharToMultiByte        0000000140016420 f   kernel32:KERNEL32.dll
+ 0001:00015426       CreateFileW                0000000140016426 f   kernel32:KERNEL32.dll
+ 0001:0001542c       ReadFile                   000000014001642c f   kernel32:KERNEL32.dll
+ 0001:00015432       WriteFile                  0000000140016432 f   kernel32:KERNEL32.dll
+ 0001:00015438       SetFilePointerEx           0000000140016438 f   kernel32:KERNEL32.dll
+ 0001:0001543e       GetFileSizeEx              000000014001643e f   kernel32:KERNEL32.dll
+ 0001:00015444       CloseHandle                0000000140016444 f   kernel32:KERNEL32.dll
+ 0001:0001544a       CreateDirectoryW           000000014001644a f   kernel32:KERNEL32.dll
+ 0001:00015450       GetFileAttributesW         0000000140016450 f   kernel32:KERNEL32.dll
+ 0001:00015456       GetPrivateProfileIntW      0000000140016456 f   kernel32:KERNEL32.dll
+ 0001:0001545c       GetPrivateProfileStringW   000000014001645c f   kernel32:KERNEL32.dll
+ 0001:00015462       WritePrivateProfileStringW 0000000140016462 f   kernel32:KERNEL32.dll
+ 0001:00015468       GetTempPathW               0000000140016468 f   kernel32:KERNEL32.dll
+ 0001:0001546e       GetTempFileNameW           000000014001646e f   kernel32:KERNEL32.dll
+ 0001:00015474       DeleteFileW                0000000140016474 f   kernel32:KERNEL32.dll
+ 0001:0001547a       FindFirstFileW             000000014001647a f   kernel32:KERNEL32.dll
+ 0001:00015480       FindNextFileW              0000000140016480 f   kernel32:KERNEL32.dll
+ 0001:00015486       FindClose                  0000000140016486 f   kernel32:KERNEL32.dll
+ 0001:0001548c       GetModuleHandleW           000000014001648c f   kernel32:KERNEL32.dll
+ 0001:00015492       GetCommandLineW            0000000140016492 f   kernel32:KERNEL32.dll
+ 0001:00015498       LocalFree                  0000000140016498 f   kernel32:KERNEL32.dll
+ 0001:0001549e       ExitProcess                000000014001649e f   kernel32:KERNEL32.dll
+ 0001:000154a4       GetStdHandle               00000001400164a4 f   kernel32:KERNEL32.dll
+ 0001:000154aa       AttachConsole              00000001400164aa f   kernel32:KERNEL32.dll
+ 0001:000154b0       OpenClipboard              00000001400164b0 f   user32:USER32.dll
+ 0001:000154b6       GetClipboardData           00000001400164b6 f   user32:USER32.dll
+ 0001:000154bc       IsClipboardFormatAvailable 00000001400164bc f   user32:USER32.dll
+ 0001:000154c2       CloseClipboard             00000001400164c2 f   user32:USER32.dll
+ 0001:000154c8       wsprintfW                  00000001400164c8 f   user32:USER32.dll
+ 0001:000154ce       FillRect                   00000001400164ce f   user32:USER32.dll
+ 0001:000154d4       DrawTextW                  00000001400164d4 f   user32:USER32.dll
+ 0001:000154da       GetClientRect              00000001400164da f   user32:USER32.dll
+ 0001:000154e0       InvalidateRect             00000001400164e0 f   user32:USER32.dll
+ 0001:000154e6       BeginPaint                 00000001400164e6 f   user32:USER32.dll
+ 0001:000154ec       EndPaint                   00000001400164ec f   user32:USER32.dll
+ 0001:000154f2       SetTimer                   00000001400164f2 f   user32:USER32.dll
+ 0001:000154f8       KillTimer                  00000001400164f8 f   user32:USER32.dll
+ 0001:000154fe       PostQuitMessage            00000001400164fe f   user32:USER32.dll
+ 0001:00015504       DefWindowProcW             0000000140016504 f   user32:USER32.dll
+ 0001:0001550a       RegisterClassExW           000000014001650a f   user32:USER32.dll
+ 0001:00015510       CreateWindowExW            0000000140016510 f   user32:USER32.dll
+ 0001:00015516       ShowWindow                 0000000140016516 f   user32:USER32.dll
+ 0001:0001551c       UpdateWindow               000000014001651c f   user32:USER32.dll
+ 0001:00015522       GetMessageW                0000000140016522 f   user32:USER32.dll
+ 0001:00015528       TranslateMessage           0000000140016528 f   user32:USER32.dll
+ 0001:0001552e       DispatchMessageW           000000014001652e f   user32:USER32.dll
+ 0001:00015534       SendMessageW               0000000140016534 f   user32:USER32.dll
+ 0001:0001553a       LoadCursorW                000000014001653a f   user32:USER32.dll
+ 0001:00015540       LoadIconW                  0000000140016540 f   user32:USER32.dll
+ 0001:00015546       MessageBoxW                0000000140016546 f   user32:USER32.dll
+ 0001:0001554c       CreateMenu                 000000014001654c f   user32:USER32.dll
+ 0001:00015552       CreatePopupMenu            0000000140016552 f   user32:USER32.dll
+ 0001:00015558       AppendMenuW                0000000140016558 f   user32:USER32.dll
+ 0001:0001555e       DestroyWindow              000000014001655e f   user32:USER32.dll
+ 0001:00015564       SetProcessDPIAware         0000000140016564 f   user32:USER32.dll
+ 0001:0001556a       CreateDIBSection           000000014001656a f   gdi32:GDI32.dll
+ 0001:00015570       DeleteObject               0000000140016570 f   gdi32:GDI32.dll
+ 0001:00015576       CreateSolidBrush           0000000140016576 f   gdi32:GDI32.dll
+ 0001:0001557c       CreatePen                  000000014001657c f   gdi32:GDI32.dll
+ 0001:00015582       SelectObject               0000000140016582 f   gdi32:GDI32.dll
+ 0001:00015588       MoveToEx                   0000000140016588 f   gdi32:GDI32.dll
+ 0001:0001558e       LineTo                     000000014001658e f   gdi32:GDI32.dll
+ 0001:00015594       SetTextColor               0000000140016594 f   gdi32:GDI32.dll
+ 0001:0001559a       SetBkMode                  000000014001659a f   gdi32:GDI32.dll
+ 0001:000155a0       CreateFontW                00000001400165a0 f   gdi32:GDI32.dll
+ 0001:000155a6       StretchBlt                 00000001400165a6 f   gdi32:GDI32.dll
+ 0001:000155ac       SetStretchBltMode          00000001400165ac f   gdi32:GDI32.dll
+ 0001:000155b2       CreateCompatibleDC         00000001400165b2 f   gdi32:GDI32.dll
+ 0001:000155b8       DeleteDC                   00000001400165b8 f   gdi32:GDI32.dll
+ 0001:000155be       GdiplusStartup             00000001400165be f   gdiplus:gdiplus.dll
+ 0001:000155c4       GdiplusShutdown            00000001400165c4 f   gdiplus:gdiplus.dll
+ 0001:000155ca       GdipCreateBitmapFromFile   00000001400165ca f   gdiplus:gdiplus.dll
+ 0001:000155d0       GdipCreateBitmapFromScan0  00000001400165d0 f   gdiplus:gdiplus.dll
+ 0001:000155d6       GdipCreateBitmapFromHBITMAP 00000001400165d6 f   gdiplus:gdiplus.dll
+ 0001:000155dc       GdipGetImageWidth          00000001400165dc f   gdiplus:gdiplus.dll
+ 0001:000155e2       GdipGetImageHeight         00000001400165e2 f   gdiplus:gdiplus.dll
+ 0001:000155e8       GdipGetImageGraphicsContext 00000001400165e8 f   gdiplus:gdiplus.dll
+ 0001:000155ee       GdipDrawImageRectI         00000001400165ee f   gdiplus:gdiplus.dll
+ 0001:000155f4       GdipSetInterpolationMode   00000001400165f4 f   gdiplus:gdiplus.dll
+ 0001:000155fa       GdipSetPixelOffsetMode     00000001400165fa f   gdiplus:gdiplus.dll
+ 0001:00015600       GdipSetCompositingMode     0000000140016600 f   gdiplus:gdiplus.dll
+ 0001:00015606       GdipDeleteGraphics         0000000140016606 f   gdiplus:gdiplus.dll
+ 0001:0001560c       GdipDisposeImage           000000014001660c f   gdiplus:gdiplus.dll
+ 0001:00015612       GdipSaveImageToFile        0000000140016612 f   gdiplus:gdiplus.dll
+ 0001:00015618       GdipSetSmoothingMode       0000000140016618 f   gdiplus:gdiplus.dll
+ 0001:0001561e       GdipSetTextRenderingHint   000000014001661e f   gdiplus:gdiplus.dll
+ 0001:00015624       GdipCreateFontFamilyFromName 0000000140016624 f   gdiplus:gdiplus.dll
+ 0001:0001562a       GdipCreateFont             000000014001662a f   gdiplus:gdiplus.dll
+ 0001:00015630       GdipCreateSolidFill        0000000140016630 f   gdiplus:gdiplus.dll
+ 0001:00015636       GdipCreateStringFormat     0000000140016636 f   gdiplus:gdiplus.dll
+ 0001:0001563c       GdipMeasureString          000000014001663c f   gdiplus:gdiplus.dll
+ 0001:00015642       GdipDrawString             0000000140016642 f   gdiplus:gdiplus.dll
+ 0001:00015648       GdipSaveGraphics           0000000140016648 f   gdiplus:gdiplus.dll
+ 0001:0001564e       GdipRestoreGraphics        000000014001664e f   gdiplus:gdiplus.dll
+ 0001:00015654       GdipTranslateWorldTransform 0000000140016654 f   gdiplus:gdiplus.dll
+ 0001:0001565a       GdipRotateWorldTransform   000000014001665a f   gdiplus:gdiplus.dll
+ 0001:00015660       GdipDeleteStringFormat     0000000140016660 f   gdiplus:gdiplus.dll
+ 0001:00015666       GdipDeleteBrush            0000000140016666 f   gdiplus:gdiplus.dll
+ 0001:0001566c       GdipDeleteFont             000000014001666c f   gdiplus:gdiplus.dll
+ 0001:00015672       GdipDeleteFontFamily       0000000140016672 f   gdiplus:gdiplus.dll
+ 0001:00015678       GetOpenFileNameW           0000000140016678 f   comdlg32:COMDLG32.dll
+ 0001:0001567e       DragAcceptFiles            000000014001667e f   shell32:SHELL32.dll
+ 0001:00015684       DragQueryFileW             0000000140016684 f   shell32:SHELL32.dll
+ 0001:0001568a       DragFinish                 000000014001668a f   shell32:SHELL32.dll
+ 0001:00015690       CommandLineToArgvW         0000000140016690 f   shell32:SHELL32.dll
+ 0001:00015696       CoInitializeEx             0000000140016696 f   ole32:ole32.dll
+ 0001:0001569c       CoUninitialize             000000014001669c f   ole32:ole32.dll
+ 0002:00000000       __imp_GetOpenFileNameW     0000000140017000     comdlg32:COMDLG32.dll
+ 0002:00000008       \177COMDLG32_NULL_THUNK_DATA 0000000140017008     comdlg32:COMDLG32.dll
+ 0002:00000010       __imp_CreatePen            0000000140017010     gdi32:GDI32.dll
+ 0002:00000018       __imp_SelectObject         0000000140017018     gdi32:GDI32.dll
+ 0002:00000020       __imp_MoveToEx             0000000140017020     gdi32:GDI32.dll
+ 0002:00000028       __imp_LineTo               0000000140017028     gdi32:GDI32.dll
+ 0002:00000030       __imp_SetTextColor         0000000140017030     gdi32:GDI32.dll
+ 0002:00000038       __imp_SetBkMode            0000000140017038     gdi32:GDI32.dll
+ 0002:00000040       __imp_DeleteObject         0000000140017040     gdi32:GDI32.dll
+ 0002:00000048       __imp_CreateFontW          0000000140017048     gdi32:GDI32.dll
+ 0002:00000050       __imp_StretchBlt           0000000140017050     gdi32:GDI32.dll
+ 0002:00000058       __imp_SetStretchBltMode    0000000140017058     gdi32:GDI32.dll
+ 0002:00000060       __imp_CreateCompatibleDC   0000000140017060     gdi32:GDI32.dll
+ 0002:00000068       __imp_DeleteDC             0000000140017068     gdi32:GDI32.dll
+ 0002:00000070       __imp_CreateSolidBrush     0000000140017070     gdi32:GDI32.dll
+ 0002:00000078       __imp_CreateDIBSection     0000000140017078     gdi32:GDI32.dll
+ 0002:00000080       \177GDI32_NULL_THUNK_DATA  0000000140017080     gdi32:GDI32.dll
+ 0002:00000088       __imp_FindFirstFileW       0000000140017088     kernel32:KERNEL32.dll
+ 0002:00000090       __imp_FindNextFileW        0000000140017090     kernel32:KERNEL32.dll
+ 0002:00000098       __imp_FindClose            0000000140017098     kernel32:KERNEL32.dll
+ 0002:000000a0       __imp_GetTempFileNameW     00000001400170a0     kernel32:KERNEL32.dll
+ 0002:000000a8       __imp_GetCommandLineW      00000001400170a8     kernel32:KERNEL32.dll
+ 0002:000000b0       __imp_LocalFree            00000001400170b0     kernel32:KERNEL32.dll
+ 0002:000000b8       __imp_ExitProcess          00000001400170b8     kernel32:KERNEL32.dll
+ 0002:000000c0       __imp_GetStdHandle         00000001400170c0     kernel32:KERNEL32.dll
+ 0002:000000c8       __imp_AttachConsole        00000001400170c8     kernel32:KERNEL32.dll
+ 0002:000000d0       __imp_GetTempPathW         00000001400170d0     kernel32:KERNEL32.dll
+ 0002:000000d8       __imp_WritePrivateProfileStringW 00000001400170d8     kernel32:KERNEL32.dll
+ 0002:000000e0       __imp_DeleteFileW          00000001400170e0     kernel32:KERNEL32.dll
+ 0002:000000e8       __imp_GetPrivateProfileStringW 00000001400170e8     kernel32:KERNEL32.dll
+ 0002:000000f0       __imp_GetPrivateProfileIntW 00000001400170f0     kernel32:KERNEL32.dll
+ 0002:000000f8       __imp_GetFileAttributesW   00000001400170f8     kernel32:KERNEL32.dll
+ 0002:00000100       __imp_CreateDirectoryW     0000000140017100     kernel32:KERNEL32.dll
+ 0002:00000108       __imp_CloseHandle          0000000140017108     kernel32:KERNEL32.dll
+ 0002:00000110       __imp_GetFileSizeEx        0000000140017110     kernel32:KERNEL32.dll
+ 0002:00000118       __imp_SetFilePointerEx     0000000140017118     kernel32:KERNEL32.dll
+ 0002:00000120       __imp_WriteFile            0000000140017120     kernel32:KERNEL32.dll
+ 0002:00000128       __imp_ReadFile             0000000140017128     kernel32:KERNEL32.dll
+ 0002:00000130       __imp_CreateFileW          0000000140017130     kernel32:KERNEL32.dll
+ 0002:00000138       __imp_WideCharToMultiByte  0000000140017138     kernel32:KERNEL32.dll
+ 0002:00000140       __imp_MultiByteToWideChar  0000000140017140     kernel32:KERNEL32.dll
+ 0002:00000148       __imp_GetEnvironmentVariableW 0000000140017148     kernel32:KERNEL32.dll
+ 0002:00000150       __imp_HeapAlloc            0000000140017150     kernel32:KERNEL32.dll
+ 0002:00000158       __imp_GetLocalTime         0000000140017158     kernel32:KERNEL32.dll
+ 0002:00000160       __imp_GetTickCount64       0000000140017160     kernel32:KERNEL32.dll
+ 0002:00000168       __imp_GetProcessHeap       0000000140017168     kernel32:KERNEL32.dll
+ 0002:00000170       __imp_HeapFree             0000000140017170     kernel32:KERNEL32.dll
+ 0002:00000178       __imp_GetModuleHandleW     0000000140017178     kernel32:KERNEL32.dll
+ 0002:00000180       \177KERNEL32_NULL_THUNK_DATA 0000000140017180     kernel32:KERNEL32.dll
+ 0002:00000188       __imp_DragQueryFileW       0000000140017188     shell32:SHELL32.dll
+ 0002:00000190       __imp_DragFinish           0000000140017190     shell32:SHELL32.dll
+ 0002:00000198       __imp_CommandLineToArgvW   0000000140017198     shell32:SHELL32.dll
+ 0002:000001a0       __imp_DragAcceptFiles      00000001400171a0     shell32:SHELL32.dll
+ 0002:000001a8       \177SHELL32_NULL_THUNK_DATA 00000001400171a8     shell32:SHELL32.dll
+ 0002:000001b0       __imp_LoadIconW            00000001400171b0     user32:USER32.dll
+ 0002:000001b8       __imp_MessageBoxW          00000001400171b8     user32:USER32.dll
+ 0002:000001c0       __imp_CreateMenu           00000001400171c0     user32:USER32.dll
+ 0002:000001c8       __imp_CreatePopupMenu      00000001400171c8     user32:USER32.dll
+ 0002:000001d0       __imp_AppendMenuW          00000001400171d0     user32:USER32.dll
+ 0002:000001d8       __imp_DestroyWindow        00000001400171d8     user32:USER32.dll
+ 0002:000001e0       __imp_SetProcessDPIAware   00000001400171e0     user32:USER32.dll
+ 0002:000001e8       __imp_LoadCursorW          00000001400171e8     user32:USER32.dll
+ 0002:000001f0       __imp_UpdateWindow         00000001400171f0     user32:USER32.dll
+ 0002:000001f8       __imp_ShowWindow           00000001400171f8     user32:USER32.dll
+ 0002:00000200       __imp_SendMessageW         0000000140017200     user32:USER32.dll
+ 0002:00000208       __imp_RegisterClassExW     0000000140017208     user32:USER32.dll
+ 0002:00000210       __imp_DefWindowProcW       0000000140017210     user32:USER32.dll
+ 0002:00000218       __imp_KillTimer            0000000140017218     user32:USER32.dll
+ 0002:00000220       __imp_SetTimer             0000000140017220     user32:USER32.dll
+ 0002:00000228       __imp_EndPaint             0000000140017228     user32:USER32.dll
+ 0002:00000230       __imp_BeginPaint           0000000140017230     user32:USER32.dll
+ 0002:00000238       __imp_InvalidateRect       0000000140017238     user32:USER32.dll
+ 0002:00000240       __imp_GetClientRect        0000000140017240     user32:USER32.dll
+ 0002:00000248       __imp_DrawTextW            0000000140017248     user32:USER32.dll
+ 0002:00000250       __imp_FillRect             0000000140017250     user32:USER32.dll
+ 0002:00000258       __imp_wsprintfW            0000000140017258     user32:USER32.dll
+ 0002:00000260       __imp_CloseClipboard       0000000140017260     user32:USER32.dll
+ 0002:00000268       __imp_IsClipboardFormatAvailable 0000000140017268     user32:USER32.dll
+ 0002:00000270       __imp_GetClipboardData     0000000140017270     user32:USER32.dll
+ 0002:00000278       __imp_DispatchMessageW     0000000140017278     user32:USER32.dll
+ 0002:00000280       __imp_TranslateMessage     0000000140017280     user32:USER32.dll
+ 0002:00000288       __imp_CreateWindowExW      0000000140017288     user32:USER32.dll
+ 0002:00000290       __imp_OpenClipboard        0000000140017290     user32:USER32.dll
+ 0002:00000298       __imp_GetMessageW          0000000140017298     user32:USER32.dll
+ 0002:000002a0       __imp_PostQuitMessage      00000001400172a0     user32:USER32.dll
+ 0002:000002a8       \177USER32_NULL_THUNK_DATA 00000001400172a8     user32:USER32.dll
+ 0002:000002b0       __imp_GdipDrawImageRectI   00000001400172b0     gdiplus:gdiplus.dll
+ 0002:000002b8       __imp_GdipSetInterpolationMode 00000001400172b8     gdiplus:gdiplus.dll
+ 0002:000002c0       __imp_GdipSetPixelOffsetMode 00000001400172c0     gdiplus:gdiplus.dll
+ 0002:000002c8       __imp_GdipSetCompositingMode 00000001400172c8     gdiplus:gdiplus.dll
+ 0002:000002d0       __imp_GdipDeleteGraphics   00000001400172d0     gdiplus:gdiplus.dll
+ 0002:000002d8       __imp_GdipDisposeImage     00000001400172d8     gdiplus:gdiplus.dll
+ 0002:000002e0       __imp_GdipSaveImageToFile  00000001400172e0     gdiplus:gdiplus.dll
+ 0002:000002e8       __imp_GdipSetSmoothingMode 00000001400172e8     gdiplus:gdiplus.dll
+ 0002:000002f0       __imp_GdipSetTextRenderingHint 00000001400172f0     gdiplus:gdiplus.dll
+ 0002:000002f8       __imp_GdipCreateFontFamilyFromName 00000001400172f8     gdiplus:gdiplus.dll
+ 0002:00000300       __imp_GdipCreateFont       0000000140017300     gdiplus:gdiplus.dll
+ 0002:00000308       __imp_GdipCreateSolidFill  0000000140017308     gdiplus:gdiplus.dll
+ 0002:00000310       __imp_GdipCreateStringFormat 0000000140017310     gdiplus:gdiplus.dll
+ 0002:00000318       __imp_GdipMeasureString    0000000140017318     gdiplus:gdiplus.dll
+ 0002:00000320       __imp_GdipDrawString       0000000140017320     gdiplus:gdiplus.dll
+ 0002:00000328       __imp_GdipSaveGraphics     0000000140017328     gdiplus:gdiplus.dll
+ 0002:00000330       __imp_GdipRestoreGraphics  0000000140017330     gdiplus:gdiplus.dll
+ 0002:00000338       __imp_GdipTranslateWorldTransform 0000000140017338     gdiplus:gdiplus.dll
+ 0002:00000340       __imp_GdipRotateWorldTransform 0000000140017340     gdiplus:gdiplus.dll
+ 0002:00000348       __imp_GdipDeleteStringFormat 0000000140017348     gdiplus:gdiplus.dll
+ 0002:00000350       __imp_GdipDeleteBrush      0000000140017350     gdiplus:gdiplus.dll
+ 0002:00000358       __imp_GdipDeleteFont       0000000140017358     gdiplus:gdiplus.dll
+ 0002:00000360       __imp_GdipDeleteFontFamily 0000000140017360     gdiplus:gdiplus.dll
+ 0002:00000368       __imp_GdipGetImageGraphicsContext 0000000140017368     gdiplus:gdiplus.dll
+ 0002:00000370       __imp_GdipGetImageHeight   0000000140017370     gdiplus:gdiplus.dll
+ 0002:00000378       __imp_GdipGetImageWidth    0000000140017378     gdiplus:gdiplus.dll
+ 0002:00000380       __imp_GdipCreateBitmapFromHBITMAP 0000000140017380     gdiplus:gdiplus.dll
+ 0002:00000388       __imp_GdipCreateBitmapFromScan0 0000000140017388     gdiplus:gdiplus.dll
+ 0002:00000390       __imp_GdipCreateBitmapFromFile 0000000140017390     gdiplus:gdiplus.dll
+ 0002:00000398       __imp_GdiplusShutdown      0000000140017398     gdiplus:gdiplus.dll
+ 0002:000003a0       __imp_GdiplusStartup       00000001400173a0     gdiplus:gdiplus.dll
+ 0002:000003a8       \177gdiplus_NULL_THUNK_DATA 00000001400173a8     gdiplus:gdiplus.dll
+ 0002:000003b0       __imp_CoInitializeEx       00000001400173b0     ole32:ole32.dll
+ 0002:000003b8       __imp_CoUninitialize       00000001400173b8     ole32:ole32.dll
+ 0002:000003c0       \177ole32_NULL_THUNK_DATA  00000001400173c0     ole32:ole32.dll
+ 0002:00001404       __volatile_metadata        0000000140018404     <linker-defined>
+ 0002:000015a0       __IMPORT_DESCRIPTOR_KERNEL32 00000001400185a0     kernel32:KERNEL32.dll
+ 0002:000015b4       __IMPORT_DESCRIPTOR_USER32 00000001400185b4     user32:USER32.dll
+ 0002:000015c8       __IMPORT_DESCRIPTOR_GDI32  00000001400185c8     gdi32:GDI32.dll
+ 0002:000015dc       __IMPORT_DESCRIPTOR_gdiplus 00000001400185dc     gdiplus:gdiplus.dll
+ 0002:000015f0       __IMPORT_DESCRIPTOR_COMDLG32 00000001400185f0     comdlg32:COMDLG32.dll
+ 0002:00001604       __IMPORT_DESCRIPTOR_SHELL32 0000000140018604     shell32:SHELL32.dll
+ 0002:00001618       __IMPORT_DESCRIPTOR_ole32  0000000140018618     ole32:ole32.dll
+ 0002:0000162c       __NULL_IMPORT_DESCRIPTOR   000000014001862c     kernel32:KERNEL32.dll
+ 0003:000020ff       xu_jp_new                  000000014001c0ff f   xu_common.obj
+ 0003:0000215c       xu_jp_skip                 000000014001c15c f   xu_common.obj
+ 0003:00002187       xu_jp_string               000000014001c187 f   xu_common.obj
+ 0003:0000236d       xu_jp_add                  000000014001c36d f   xu_common.obj
+ 0003:00002480       xu_jp_val                  000000014001c480 f   xu_common.obj
+ 0003:00002764       xu_json_parse_utf8         000000014001c764 f   xu_common.obj
+ 0003:00002779       xu_json_parse_file         000000014001c779 f   xu_common.obj
+ 0003:000027fc       xu_json_free               000000014001c7fc f   xu_common.obj
+ 0003:000028b5       xu_json_get                000000014001c8b5 f   xu_common.obj
+ 0003:0000294a       xu_json_arr_at             000000014001c94a f   xu_common.obj
+ 0003:00002968       xu_json_get_num            000000014001c968 f   xu_common.obj
+ 0003:000029e1       xu_json_get_bool           000000014001c9e1 f   xu_common.obj
+ 0003:00002a52       xu_json_get_str            000000014001ca52 f   xu_common.obj
+ 0003:00002ac0       xu_json_num_at             000000014001cac0 f   xu_common.obj
+ 0003:00002b39       xu_json_is_obj             000000014001cb39 f   xu_common.obj
+ 0003:00002b4a       xu_json_is_arr             000000014001cb4a f   xu_common.obj
+ 0003:00002b5b       xu_json_arr_count          000000014001cb5b f   xu_common.obj
+ 0003:00005e4d       xu_params_to_json          000000014001fe4d f   xu_params.obj
+ 0003:000061d4       p_read_curve               00000001400201d4 f   xu_params.obj
+ 0003:000062b6       xu_params_from_json        00000001400202b6 f   xu_params.obj
+
+ entry point at        0001:00015097
+
+ Static symbols
+
+ 0000:fff02000       .debug$S                   0000000140000000     comdlg32:COMDLG32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     comdlg32:COMDLG32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdi32:GDI32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdi32:GDI32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdi32:GDI32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdi32:GDI32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdi32:GDI32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdi32:GDI32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdi32:GDI32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdi32:GDI32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdi32:GDI32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdi32:GDI32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdi32:GDI32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdi32:GDI32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdi32:GDI32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdi32:GDI32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdi32:GDI32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdi32:GDI32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdi32:GDI32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdi32:GDI32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdiplus:gdiplus.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdiplus:gdiplus.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdiplus:gdiplus.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdiplus:gdiplus.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdiplus:gdiplus.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdiplus:gdiplus.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdiplus:gdiplus.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdiplus:gdiplus.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdiplus:gdiplus.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdiplus:gdiplus.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdiplus:gdiplus.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdiplus:gdiplus.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdiplus:gdiplus.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdiplus:gdiplus.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdiplus:gdiplus.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdiplus:gdiplus.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdiplus:gdiplus.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdiplus:gdiplus.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdiplus:gdiplus.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdiplus:gdiplus.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdiplus:gdiplus.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdiplus:gdiplus.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdiplus:gdiplus.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdiplus:gdiplus.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdiplus:gdiplus.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdiplus:gdiplus.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdiplus:gdiplus.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdiplus:gdiplus.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdiplus:gdiplus.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdiplus:gdiplus.dll
+ 0000:fff02000       .debug$S                   0000000140000000     gdiplus:gdiplus.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     kernel32:KERNEL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     ole32:ole32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     ole32:ole32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     ole32:ole32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     shell32:SHELL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     shell32:SHELL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     shell32:SHELL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     shell32:SHELL32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0000:fff02000       .debug$S                   0000000140000000     user32:USER32.dll
+ 0001:00000000       $$000000                   0000000140001000     xu_common.obj
+ 0001:00002190       $$000000                   0000000140003190     xu_image.obj
+ 0001:00004330       $$000000                   0000000140005330     xu_ops.obj
+ 0001:00009520       $$000000                   000000014000a520     xu_ops_color.obj
+ 0001:0000bdb0       $$000000                   000000014000cdb0     xu_film.obj
+ 0001:0000d090       $$000000                   000000014000e090     xu_params.obj
+ 0001:0000e1e0       $$000000                   000000014000f1e0     xu_engine.obj
+ 0001:0000ef4a       pn0                        000000014000ff4a     xu_engine.obj
+ 0001:0000ef64       pn1                        000000014000ff64     xu_engine.obj
+ 0001:0000ef88       pn2                        000000014000ff88     xu_engine.obj
+ 0001:0000efa6       pn3                        000000014000ffa6     xu_engine.obj
+ 0001:0000efc8       pn4                        000000014000ffc8     xu_engine.obj
+ 0001:0000efec       pn5                        000000014000ffec     xu_engine.obj
+ 0001:0000f00a       pn6                        000000014001000a     xu_engine.obj
+ 0001:0000f02c       pn7                        000000014001002c     xu_engine.obj
+ 0001:0000f044       pn_tab                     0000000140010044     xu_engine.obj
+ 0001:00011b00       $$000000                   0000000140012b00     xu_ui.obj
+ 0001:00014ed0       $$000000                   0000000140015ed0     main.obj
+ 0002:000003d0       xu_zero                    00000001400173d0     xu_common.obj
+ 0002:000003d8       xu_one                     00000001400173d8     xu_common.obj
+ 0002:000003e0       xu_two                     00000001400173e0     xu_common.obj
+ 0002:000003e8       xu_half                    00000001400173e8     xu_common.obj
+ 0002:000003f0       xu_255                     00000001400173f0     xu_common.obj
+ 0002:000003f8       xu_inv255                  00000001400173f8     xu_common.obj
+ 0002:00000400       xu_pi                      0000000140017400     xu_common.obj
+ 0002:00000408       xu_2pi                     0000000140017408     xu_common.obj
+ 0002:00000410       xu_deg2rad                 0000000140017410     xu_common.obj
+ 0002:00000418       xu_rad2deg                 0000000140017418     xu_common.obj
+ 0002:00000420       xu_ln2                     0000000140017420     xu_common.obj
+ 0002:00000428       xu_log2e                   0000000140017428     xu_common.obj
+ 0002:00000430       xu_eps                     0000000140017430     xu_common.obj
+ 0002:00000438       c_1                        0000000140017438     xu_common.obj
+ 0002:00000440       c_2                        0000000140017440     xu_common.obj
+ 0002:00000448       c_3                        0000000140017448     xu_common.obj
+ 0002:00000450       c_4                        0000000140017450     xu_common.obj
+ 0002:00000458       c_10                       0000000140017458     xu_common.obj
+ 0002:00000460       c_19                       0000000140017460     xu_common.obj
+ 0002:00000468       c_60                       0000000140017468     xu_common.obj
+ 0002:00000470       c_66                       0000000140017470     xu_common.obj
+ 0002:00000478       c_100                      0000000140017478     xu_common.obj
+ 0002:00000480       c_120                      0000000140017480     xu_common.obj
+ 0002:00000488       c_180                      0000000140017488     xu_common.obj
+ 0002:00000490       c_240                      0000000140017490     xu_common.obj
+ 0002:00000498       c_300                      0000000140017498     xu_common.obj
+ 0002:000004a0       c_360                      00000001400174a0     xu_common.obj
+ 0002:000004a8       c_255                      00000001400174a8     xu_common.obj
+ 0002:000004b0       c_half                     00000001400174b0     xu_common.obj
+ 0002:000004b8       c_ln2                      00000001400174b8     xu_common.obj
+ 0002:000004c0       c_invln2                   00000001400174c0     xu_common.obj
+ 0002:000004c8       c_700                      00000001400174c8     xu_common.obj
+ 0002:000004d0       c_m700                     00000001400174d0     xu_common.obj
+ 0002:000004d8       c_sqrt2                    00000001400174d8     xu_common.obj
+ 0002:000004e0       c_inv2pi                   00000001400174e0     xu_common.obj
+ 0002:000004e8       c_2pi                      00000001400174e8     xu_common.obj
+ 0002:000004f0       c_1_2                      00000001400174f0     xu_common.obj
+ 0002:000004f8       c_1_3                      00000001400174f8     xu_common.obj
+ 0002:00000500       c_1_5                      0000000140017500     xu_common.obj
+ 0002:00000508       c_1_7                      0000000140017508     xu_common.obj
+ 0002:00000510       c_1_9                      0000000140017510     xu_common.obj
+ 0002:00000518       c_1_11                     0000000140017518     xu_common.obj
+ 0002:00000520       c_1_13                     0000000140017520     xu_common.obj
+ 0002:00000528       c_1_15                     0000000140017528     xu_common.obj
+ 0002:00000530       c_1_6                      0000000140017530     xu_common.obj
+ 0002:00000538       c_1_24                     0000000140017538     xu_common.obj
+ 0002:00000540       c_1_120                    0000000140017540     xu_common.obj
+ 0002:00000548       c_1_720                    0000000140017548     xu_common.obj
+ 0002:00000550       c_1_5040                   0000000140017550     xu_common.obj
+ 0002:00000558       c_sin3                     0000000140017558     xu_common.obj
+ 0002:00000560       c_sin5                     0000000140017560     xu_common.obj
+ 0002:00000568       c_sin7                     0000000140017568     xu_common.obj
+ 0002:00000570       c_sin9                     0000000140017570     xu_common.obj
+ 0002:00000578       c_sin11                    0000000140017578     xu_common.obj
+ 0002:00000580       c_sin13                    0000000140017580     xu_common.obj
+ 0002:00000588       c_sin15                    0000000140017588     xu_common.obj
+ 0002:00000590       c_sin17                    0000000140017590     xu_common.obj
+ 0002:00000598       c_cos2                     0000000140017598     xu_common.obj
+ 0002:000005a0       c_cos4                     00000001400175a0     xu_common.obj
+ 0002:000005a8       c_cos6                     00000001400175a8     xu_common.obj
+ 0002:000005b0       c_cos8                     00000001400175b0     xu_common.obj
+ 0002:000005b8       c_cos10                    00000001400175b8     xu_common.obj
+ 0002:000005c0       c_cos12                    00000001400175c0     xu_common.obj
+ 0002:000005c8       c_cos14                    00000001400175c8     xu_common.obj
+ 0002:000005d0       c_cos16                    00000001400175d0     xu_common.obj
+ 0002:000005d8       c_k1                       00000001400175d8     xu_common.obj
+ 0002:000005e0       c_k2                       00000001400175e0     xu_common.obj
+ 0002:000005e8       c_k3                       00000001400175e8     xu_common.obj
+ 0002:000005f0       c_k4                       00000001400175f0     xu_common.obj
+ 0002:000005f8       c_k5                       00000001400175f8     xu_common.obj
+ 0002:00000600       c_k6                       0000000140017600     xu_common.obj
+ 0002:00000608       c_k7                       0000000140017608     xu_common.obj
+ 0002:00000610       c_k8                       0000000140017610     xu_common.obj
+ 0002:00000618       c_1000                     0000000140017618     xu_common.obj
+ 0002:00000620       c_40000                    0000000140017620     xu_common.obj
+ 0002:00000628       c_lr                       0000000140017628     xu_common.obj
+ 0002:00000630       c_lg                       0000000140017630     xu_common.obj
+ 0002:00000638       c_lb                       0000000140017638     xu_common.obj
+ 0002:00000640       c_32767_5                  0000000140017640     xu_common.obj
+ 0002:00000648       c_thr1                     0000000140017648     xu_common.obj
+ 0002:00000650       c_thr2                     0000000140017650     xu_common.obj
+ 0002:00000658       c_12_92                    0000000140017658     xu_common.obj
+ 0002:00000660       c_055                      0000000140017660     xu_common.obj
+ 0002:00000668       c_1055                     0000000140017668     xu_common.obj
+ 0002:00000670       c_2_4                      0000000140017670     xu_common.obj
+ 0002:00000678       c_inv24                    0000000140017678     xu_common.obj
+ 0002:00000680       c_0055                     0000000140017680     xu_common.obj
+ 0002:00000688       c_eps                      0000000140017688     xu_common.obj
+ 0002:00000690       c_1e_9                     0000000140017690     xu_common.obj
+ 0002:00000698       c_1e6                      0000000140017698     xu_common.obj
+ 0002:000006a0       c_1e12                     00000001400176a0     xu_common.obj
+ 0002:000006b0       xu_zero                    00000001400176b0     xu_image.obj
+ 0002:000006b8       xu_one                     00000001400176b8     xu_image.obj
+ 0002:000006c0       xu_two                     00000001400176c0     xu_image.obj
+ 0002:000006c8       xu_half                    00000001400176c8     xu_image.obj
+ 0002:000006d0       xu_255                     00000001400176d0     xu_image.obj
+ 0002:000006d8       xu_inv255                  00000001400176d8     xu_image.obj
+ 0002:000006e0       xu_pi                      00000001400176e0     xu_image.obj
+ 0002:000006e8       xu_2pi                     00000001400176e8     xu_image.obj
+ 0002:000006f0       xu_deg2rad                 00000001400176f0     xu_image.obj
+ 0002:000006f8       xu_rad2deg                 00000001400176f8     xu_image.obj
+ 0002:00000700       xu_ln2                     0000000140017700     xu_image.obj
+ 0002:00000708       xu_log2e                   0000000140017708     xu_image.obj
+ 0002:00000710       xu_eps                     0000000140017710     xu_image.obj
+ 0002:00000718       i_zero                     0000000140017718     xu_image.obj
+ 0002:00000720       i_one                      0000000140017720     xu_image.obj
+ 0002:00000728       i_half                     0000000140017728     xu_image.obj
+ 0002:00000730       i_255                      0000000140017730     xu_image.obj
+ 0002:00000738       i_deg2rad                  0000000140017738     xu_image.obj
+ 0002:00000740       clsid_jpeg                 0000000140017740     xu_image.obj
+ 0002:00000750       clsid_png                  0000000140017750     xu_image.obj
+ 0002:00000760       clsid_bmp                  0000000140017760     xu_image.obj
+ 0002:00000770       clsid_gif                  0000000140017770     xu_image.obj
+ 0002:00000780       clsid_tiff                 0000000140017780     xu_image.obj
+ 0002:00000790       guid_quality               0000000140017790     xu_image.obj
+ 0002:000007a0       xu_zero                    00000001400177a0     xu_ops.obj
+ 0002:000007a8       xu_one                     00000001400177a8     xu_ops.obj
+ 0002:000007b0       xu_two                     00000001400177b0     xu_ops.obj
+ 0002:000007b8       xu_half                    00000001400177b8     xu_ops.obj
+ 0002:000007c0       xu_255                     00000001400177c0     xu_ops.obj
+ 0002:000007c8       xu_inv255                  00000001400177c8     xu_ops.obj
+ 0002:000007d0       xu_pi                      00000001400177d0     xu_ops.obj
+ 0002:000007d8       xu_2pi                     00000001400177d8     xu_ops.obj
+ 0002:000007e0       xu_deg2rad                 00000001400177e0     xu_ops.obj
+ 0002:000007e8       xu_rad2deg                 00000001400177e8     xu_ops.obj
+ 0002:000007f0       xu_ln2                     00000001400177f0     xu_ops.obj
+ 0002:000007f8       xu_log2e                   00000001400177f8     xu_ops.obj
+ 0002:00000800       xu_eps                     0000000140017800     xu_ops.obj
+ 0002:00000808       o_zero                     0000000140017808     xu_ops.obj
+ 0002:00000810       o_one                      0000000140017810     xu_ops.obj
+ 0002:00000818       o_two                      0000000140017818     xu_ops.obj
+ 0002:00000820       o_half                     0000000140017820     xu_ops.obj
+ 0002:00000828       o_255                      0000000140017828     xu_ops.obj
+ 0002:00000830       o_inv255                   0000000140017830     xu_ops.obj
+ 0002:00000838       o_045                      0000000140017838     xu_ops.obj
+ 0002:00000840       o_09                       0000000140017840     xu_ops.obj
+ 0002:00000848       o_085                      0000000140017848     xu_ops.obj
+ 0002:00000850       o_015                      0000000140017850     xu_ops.obj
+ 0002:00000858       o_055                      0000000140017858     xu_ops.obj
+ 0002:00000860       o_025                      0000000140017860     xu_ops.obj
+ 0002:00000868       o_006                      0000000140017868     xu_ops.obj
+ 0002:00000870       o_035                      0000000140017870     xu_ops.obj
+ 0002:00000878       o_065                      0000000140017878     xu_ops.obj
+ 0002:00000880       o_042                      0000000140017880     xu_ops.obj
+ 0002:00000888       o_3                        0000000140017888     xu_ops.obj
+ 0002:00000890       o_5                        0000000140017890     xu_ops.obj
+ 0002:00000898       o_10                       0000000140017898     xu_ops.obj
+ 0002:000008a0       o_18                       00000001400178a0     xu_ops.obj
+ 0002:000008a8       o_025c                     00000001400178a8     xu_ops.obj
+ 0002:000008b0       o_015c                     00000001400178b0     xu_ops.obj
+ 0002:000008b8       o_07                       00000001400178b8     xu_ops.obj
+ 0002:000008c0       o_08                       00000001400178c0     xu_ops.obj
+ 0002:000008c8       o_12                       00000001400178c8     xu_ops.obj
+ 0002:000008d0       o_15                       00000001400178d0     xu_ops.obj
+ 0002:000008d8       o_055c                     00000001400178d8     xu_ops.obj
+ 0002:000008e0       o_016                      00000001400178e0     xu_ops.obj
+ 0002:000008e8       o_055d                     00000001400178e8     xu_ops.obj
+ 0002:000008f0       o_0136                     00000001400178f0     xu_ops.obj
+ 0002:000008f8       o_002                      00000001400178f8     xu_ops.obj
+ 0002:00000900       o_245                      0000000140017900     xu_ops.obj
+ 0002:00000908       o_200                      0000000140017908     xu_ops.obj
+ 0002:00000910       o_070                      0000000140017910     xu_ops.obj
+ 0002:00000918       o_025f                     0000000140017918     xu_ops.obj
+ 0002:00000920       o_030                      0000000140017920     xu_ops.obj
+ 0002:00000928       o_06b                      0000000140017928     xu_ops.obj
+ 0002:00000930       o_045b                     0000000140017930     xu_ops.obj
+ 0002:00000938       o_004                      0000000140017938     xu_ops.obj
+ 0002:00000940       o_08f                      0000000140017940     xu_ops.obj
+ 0002:00000948       o_256                      0000000140017948     xu_ops.obj
+ 0002:00000950       o_1024                     0000000140017950     xu_ops.obj
+ 0002:00000958       o_16                       0000000140017958     xu_ops.obj
+ 0002:00000960       o_12f                      0000000140017960     xu_ops.obj
+ 0002:00000968       o_9                        0000000140017968     xu_ops.obj
+ 0002:00000970       o_11                       0000000140017970     xu_ops.obj
+ 0002:00000978       o_1_9                      0000000140017978     xu_ops.obj
+ 0002:00000980       o_1_3                      0000000140017980     xu_ops.obj
+ 0002:00000988       o_1_6                      0000000140017988     xu_ops.obj
+ 0002:00000990       o_1_2                      0000000140017990     xu_ops.obj
+ 0002:00000998       o_100                      0000000140017998     xu_ops.obj
+ 0002:000009a0       o_60                       00000001400179a0     xu_ops.obj
+ 0002:000009a8       o_120                      00000001400179a8     xu_ops.obj
+ 0002:000009b0       o_90                       00000001400179b0     xu_ops.obj
+ 0002:000009b8       o_30                       00000001400179b8     xu_ops.obj
+ 0002:000009c0       o_20                       00000001400179c0     xu_ops.obj
+ 0002:000009c8       o_50                       00000001400179c8     xu_ops.obj
+ 0002:000009d0       o_40                       00000001400179d0     xu_ops.obj
+ 0002:000009d8       o_24                       00000001400179d8     xu_ops.obj
+ 0002:000009e0       o_4                        00000001400179e0     xu_ops.obj
+ 0002:000009e8       o_1_24                     00000001400179e8     xu_ops.obj
+ 0002:000009f0       o_2_55                     00000001400179f0     xu_ops.obj
+ 0002:000009f8       o_55                       00000001400179f8     xu_ops.obj
+ 0002:00000a00       o_2_255                    0000000140017a00     xu_ops.obj
+ 0002:00000a08       o_1337                     0000000140017a08     xu_ops.obj
+ 0002:00000a10       o_6500                     0000000140017a10     xu_ops.obj
+ 0002:00000a18       o_001                      0000000140017a18     xu_ops.obj
+ 0002:00000a20       o_0001                     0000000140017a20     xu_ops.obj
+ 0002:00000a28       o_005                      0000000140017a28     xu_ops.obj
+ 0002:00000a30       o_1p6                      0000000140017a30     xu_ops.obj
+ 0002:00000a38       o_360                      0000000140017a38     xu_ops.obj
+ 0002:00000a40       o_lr                       0000000140017a40     xu_ops.obj
+ 0002:00000a48       o_lg                       0000000140017a48     xu_ops.obj
+ 0002:00000a50       o_lb                       0000000140017a50     xu_ops.obj
+ 0002:00000a58       o_02                       0000000140017a58     xu_ops.obj
+ 0002:00000a60       o_500                      0000000140017a60     xu_ops.obj
+ 0002:00000a68       o_01                       0000000140017a68     xu_ops.obj
+ 0002:00000a70       o_075                      0000000140017a70     xu_ops.obj
+ 0002:00000a78       o_deg2rad                  0000000140017a78     xu_ops.obj
+ 0002:00000a80       o_09f                      0000000140017a80     xu_ops.obj
+ 0002:00000a88       o_04                       0000000140017a88     xu_ops.obj
+ 0002:00000a90       o_000001                   0000000140017a90     xu_ops.obj
+ 0002:00000a98       o_110                      0000000140017a98     xu_ops.obj
+ 0002:00000aa0       o_0p01                     0000000140017aa0     xu_ops.obj
+ 0002:00000aa8       o_0p95                     0000000140017aa8     xu_ops.obj
+ 0002:00000ab0       o_270                      0000000140017ab0     xu_ops.obj
+ 0002:00000ab8       o_6                        0000000140017ab8     xu_ops.obj
+ 0002:00000ac0       o_128                      0000000140017ac0     xu_ops.obj
+ 0002:00000ac8       o_033                      0000000140017ac8     xu_ops.obj
+ 0002:00000ad0       o_027                      0000000140017ad0     xu_ops.obj
+ 0002:00000ad8       o_200m                     0000000140017ad8     xu_ops.obj
+ 0002:00000ae0       o_035m                     0000000140017ae0     xu_ops.obj
+ 0002:00000ae8       o_25                       0000000140017ae8     xu_ops.obj
+ 0002:00000af0       o_105                      0000000140017af0     xu_ops.obj
+ 0002:00000af8       o_094                      0000000140017af8     xu_ops.obj
+ 0002:00000b00       o_102                      0000000140017b00     xu_ops.obj
+ 0002:00000b08       o_098                      0000000140017b08     xu_ops.obj
+ 0002:00000b10       o_104                      0000000140017b10     xu_ops.obj
+ 0002:00000b18       o_106                      0000000140017b18     xu_ops.obj
+ 0002:00000b20       o_0039                     0000000140017b20     xu_ops.obj
+ 0002:00000b28       o_1p5                      0000000140017b28     xu_ops.obj
+ 0002:00000b30       xu_zero                    0000000140017b30     xu_ops_color.obj
+ 0002:00000b38       xu_one                     0000000140017b38     xu_ops_color.obj
+ 0002:00000b40       xu_two                     0000000140017b40     xu_ops_color.obj
+ 0002:00000b48       xu_half                    0000000140017b48     xu_ops_color.obj
+ 0002:00000b50       xu_255                     0000000140017b50     xu_ops_color.obj
+ 0002:00000b58       xu_inv255                  0000000140017b58     xu_ops_color.obj
+ 0002:00000b60       xu_pi                      0000000140017b60     xu_ops_color.obj
+ 0002:00000b68       xu_2pi                     0000000140017b68     xu_ops_color.obj
+ 0002:00000b70       xu_deg2rad                 0000000140017b70     xu_ops_color.obj
+ 0002:00000b78       xu_rad2deg                 0000000140017b78     xu_ops_color.obj
+ 0002:00000b80       xu_ln2                     0000000140017b80     xu_ops_color.obj
+ 0002:00000b88       xu_log2e                   0000000140017b88     xu_ops_color.obj
+ 0002:00000b90       xu_eps                     0000000140017b90     xu_ops_color.obj
+ 0002:00000b98       k_zero                     0000000140017b98     xu_ops_color.obj
+ 0002:00000ba0       k_one                      0000000140017ba0     xu_ops_color.obj
+ 0002:00000ba8       k_half                     0000000140017ba8     xu_ops_color.obj
+ 0002:00000bb0       k_two                      0000000140017bb0     xu_ops_color.obj
+ 0002:00000bb8       k_three                    0000000140017bb8     xu_ops_color.obj
+ 0002:00000bc0       k_255                      0000000140017bc0     xu_ops_color.obj
+ 0002:00000bc8       k_360                      0000000140017bc8     xu_ops_color.obj
+ 0002:00000bd0       k_180                      0000000140017bd0     xu_ops_color.obj
+ 0002:00000bd8       k_45                       0000000140017bd8     xu_ops_color.obj
+ 0002:00000be0       k_22p5                     0000000140017be0     xu_ops_color.obj
+ 0002:00000be8       k_30                       0000000140017be8     xu_ops_color.obj
+ 0002:00000bf0       k_100                      0000000140017bf0     xu_ops_color.obj
+ 0002:00000bf8       k_200                      0000000140017bf8     xu_ops_color.obj
+ 0002:00000c00       k_045                      0000000140017c00     xu_ops_color.obj
+ 0002:00000c08       k_035                      0000000140017c08     xu_ops_color.obj
+ 0002:00000c10       k_012                      0000000140017c10     xu_ops_color.obj
+ 0002:00000c18       k_025                      0000000140017c18     xu_ops_color.obj
+ 0002:00000c20       k_005                      0000000140017c20     xu_ops_color.obj
+ 0002:00000c28       k_095                      0000000140017c28     xu_ops_color.obj
+ 0002:00000c30       k_001                      0000000140017c30     xu_ops_color.obj
+ 0002:00000c38       k_0001                     0000000140017c38     xu_ops_color.obj
+ 0002:00000c40       k_320                      0000000140017c40     xu_ops_color.obj
+ 0002:00000c48       k_240                      0000000140017c48     xu_ops_color.obj
+ 0002:00000c50       k_20                       0000000140017c50     xu_ops_color.obj
+ 0002:00000c58       k_240v                     0000000140017c58     xu_ops_color.obj
+ 0002:00000c60       k_046                      0000000140017c60     xu_ops_color.obj
+ 0002:00000c68       k_03                       0000000140017c68     xu_ops_color.obj
+ 0002:00000c70       k_04                       0000000140017c70     xu_ops_color.obj
+ 0002:00000c78       k_25                       0000000140017c78     xu_ops_color.obj
+ 0002:00000c80       k_220                      0000000140017c80     xu_ops_color.obj
+ 0002:00000c88       k_045h                     0000000140017c88     xu_ops_color.obj
+ 0002:00000c90       k_13                       0000000140017c90     xu_ops_color.obj
+ 0002:00000c98       k_07                       0000000140017c98     xu_ops_color.obj
+ 0002:00000ca0       k_018                      0000000140017ca0     xu_ops_color.obj
+ 0002:00000ca8       k_1024                     0000000140017ca8     xu_ops_color.obj
+ 0002:00000cb0       k_1025                     0000000140017cb0     xu_ops_color.obj
+ 0002:00000cb8       k_4096                     0000000140017cb8     xu_ops_color.obj
+ 0002:00000cc0       k_4097                     0000000140017cc0     xu_ops_color.obj
+ 0002:00000cc8       k_inv24                    0000000140017cc8     xu_ops_color.obj
+ 0002:00000cd0       k_0183                     0000000140017cd0     xu_ops_color.obj
+ 0002:00000cd8       m_srgb                     0000000140017cd8     xu_ops_color.obj
+ 0002:00000d20       m_adobe                    0000000140017d20     xu_ops_color.obj
+ 0002:00000d68       m_prophoto                 0000000140017d68     xu_ops_color.obj
+ 0002:00000db0       m_p3                       0000000140017db0     xu_ops_color.obj
+ 0002:00000df8       m_rec2020                  0000000140017df8     xu_ops_color.obj
+ 0002:00000e40       s_srgb                     0000000140017e40     xu_ops_color.obj
+ 0002:00000e4a       s_adobe                    0000000140017e4a     xu_ops_color.obj
+ 0002:00000e5c       s_prophoto                 0000000140017e5c     xu_ops_color.obj
+ 0002:00000e6e       s_prophoto2                0000000140017e6e     xu_ops_color.obj
+ 0002:00000e88       s_p3                       0000000140017e88     xu_ops_color.obj
+ 0002:00000e9c       s_p32                      0000000140017e9c     xu_ops_color.obj
+ 0002:00000ea2       s_rec2020                  0000000140017ea2     xu_ops_color.obj
+ 0002:00000eb2       s_rec2020b                 0000000140017eb2     xu_ops_color.obj
+ 0002:00000ec2       s_arial                    0000000140017ec2     xu_ops_color.obj
+ 0002:00000ece       s_yahei                    0000000140017ece     xu_ops_color.obj
+ 0002:00000eee       s_zerow                    0000000140017eee     xu_ops_color.obj
+ 0002:00000ef0       xu_zero                    0000000140017ef0     xu_film.obj
+ 0002:00000ef8       xu_one                     0000000140017ef8     xu_film.obj
+ 0002:00000f00       xu_two                     0000000140017f00     xu_film.obj
+ 0002:00000f08       xu_half                    0000000140017f08     xu_film.obj
+ 0002:00000f10       xu_255                     0000000140017f10     xu_film.obj
+ 0002:00000f18       xu_inv255                  0000000140017f18     xu_film.obj
+ 0002:00000f20       xu_pi                      0000000140017f20     xu_film.obj
+ 0002:00000f28       xu_2pi                     0000000140017f28     xu_film.obj
+ 0002:00000f30       xu_deg2rad                 0000000140017f30     xu_film.obj
+ 0002:00000f38       xu_rad2deg                 0000000140017f38     xu_film.obj
+ 0002:00000f40       xu_ln2                     0000000140017f40     xu_film.obj
+ 0002:00000f48       xu_log2e                   0000000140017f48     xu_film.obj
+ 0002:00000f50       xu_eps                     0000000140017f50     xu_film.obj
+ 0002:00000f58       v_zero                     0000000140017f58     xu_film.obj
+ 0002:00000f60       v_one                      0000000140017f60     xu_film.obj
+ 0002:00000f68       v_half                     0000000140017f68     xu_film.obj
+ 0002:00000f70       v_two                      0000000140017f70     xu_film.obj
+ 0002:00000f78       v_3                        0000000140017f78     xu_film.obj
+ 0002:00000f80       v_255                      0000000140017f80     xu_film.obj
+ 0002:00000f88       v_1024                     0000000140017f88     xu_film.obj
+ 0002:00000f90       v_4096                     0000000140017f90     xu_film.obj
+ 0002:00000f98       v_075                      0000000140017f98     xu_film.obj
+ 0002:00000fa0       v_025                      0000000140017fa0     xu_film.obj
+ 0002:00000fa8       v_6                        0000000140017fa8     xu_film.obj
+ 0002:00000fb0       v_002                      0000000140017fb0     xu_film.obj
+ 0002:00000fb8       v_04                       0000000140017fb8     xu_film.obj
+ 0002:00000fc0       v_012                      0000000140017fc0     xu_film.obj
+ 0002:00000fc8       v_1p12                     0000000140017fc8     xu_film.obj
+ 0002:00000fd0       v_255p                     0000000140017fd0     xu_film.obj
+ 0002:00000fd8       v_eps                      0000000140017fd8     xu_film.obj
+ 0002:00000fe0       v_018                      0000000140017fe0     xu_film.obj
+ 0002:00000fe8       v_045                      0000000140017fe8     xu_film.obj
+ 0002:00000ff0       v_1p8                      0000000140017ff0     xu_film.obj
+ 0002:00000ff8       v_01                       0000000140017ff8     xu_film.obj
+ 0002:00001000       v_010                      0000000140018000     xu_film.obj
+ 0002:00001008       v_020                      0000000140018008     xu_film.obj
+ 0002:00001010       v_008                      0000000140018010     xu_film.obj
+ 0002:00001018       v_09                       0000000140018018     xu_film.obj
+ 0002:00001020       v_07                       0000000140018020     xu_film.obj
+ 0002:00001028       v_05                       0000000140018028     xu_film.obj
+ 0002:00001030       v_028                      0000000140018030     xu_film.obj
+ 0002:00001038       v_062                      0000000140018038     xu_film.obj
+ 0002:00001040       v_010b                     0000000140018040     xu_film.obj
+ 0002:00001050       xu_zero                    0000000140018050     xu_params.obj
+ 0002:00001058       xu_one                     0000000140018058     xu_params.obj
+ 0002:00001060       xu_two                     0000000140018060     xu_params.obj
+ 0002:00001068       xu_half                    0000000140018068     xu_params.obj
+ 0002:00001070       xu_255                     0000000140018070     xu_params.obj
+ 0002:00001078       xu_inv255                  0000000140018078     xu_params.obj
+ 0002:00001080       xu_pi                      0000000140018080     xu_params.obj
+ 0002:00001088       xu_2pi                     0000000140018088     xu_params.obj
+ 0002:00001090       xu_deg2rad                 0000000140018090     xu_params.obj
+ 0002:00001098       xu_rad2deg                 0000000140018098     xu_params.obj
+ 0002:000010a0       xu_ln2                     00000001400180a0     xu_params.obj
+ 0002:000010a8       xu_log2e                   00000001400180a8     xu_params.obj
+ 0002:000010b0       xu_eps                     00000001400180b0     xu_params.obj
+ 0002:000010b8       d_zero                     00000001400180b8     xu_params.obj
+ 0002:000010c0       d_one                      00000001400180c0     xu_params.obj
+ 0002:000010c8       d_half                     00000001400180c8     xu_params.obj
+ 0002:000010d0       d_255                      00000001400180d0     xu_params.obj
+ 0002:000010d8       d_6500                     00000001400180d8     xu_params.obj
+ 0002:000010e0       d_220                      00000001400180e0     xu_params.obj
+ 0002:000010e8       d_45                       00000001400180e8     xu_params.obj
+ 0002:000010f0       d_25                       00000001400180f0     xu_params.obj
+ 0002:000010f8       d_50                       00000001400180f8     xu_params.obj
+ 0002:00001100       d_4                        0000000140018100     xu_params.obj
+ 0002:00001108       d_70                       0000000140018108     xu_params.obj
+ 0002:00001110       d_8                        0000000140018110     xu_params.obj
+ 0002:00001118       d_12                       0000000140018118     xu_params.obj
+ 0002:00001120       d_60                       0000000140018120     xu_params.obj
+ 0002:00001128       d_95                       0000000140018128     xu_params.obj
+ 0002:00001130       d_3                        0000000140018130     xu_params.obj
+ 0002:00001138       d_2                        0000000140018138     xu_params.obj
+ 0002:00001140       d_15                       0000000140018140     xu_params.obj
+ 0002:00001148       d_1e4                      0000000140018148     xu_params.obj
+ 0002:00001150       d_1e6                      0000000140018150     xu_params.obj
+ 0002:00001158       d_neg1                     0000000140018158     xu_params.obj
+ 0002:00001160       xu_zero                    0000000140018160     xu_engine.obj
+ 0002:00001168       xu_one                     0000000140018168     xu_engine.obj
+ 0002:00001170       xu_two                     0000000140018170     xu_engine.obj
+ 0002:00001178       xu_half                    0000000140018178     xu_engine.obj
+ 0002:00001180       xu_255                     0000000140018180     xu_engine.obj
+ 0002:00001188       xu_inv255                  0000000140018188     xu_engine.obj
+ 0002:00001190       xu_pi                      0000000140018190     xu_engine.obj
+ 0002:00001198       xu_2pi                     0000000140018198     xu_engine.obj
+ 0002:000011a0       xu_deg2rad                 00000001400181a0     xu_engine.obj
+ 0002:000011a8       xu_rad2deg                 00000001400181a8     xu_engine.obj
+ 0002:000011b0       xu_ln2                     00000001400181b0     xu_engine.obj
+ 0002:000011b8       xu_log2e                   00000001400181b8     xu_engine.obj
+ 0002:000011c0       xu_eps                     00000001400181c0     xu_engine.obj
+ 0002:000011c8       e_zero                     00000001400181c8     xu_engine.obj
+ 0002:000011d0       e_one                      00000001400181d0     xu_engine.obj
+ 0002:000011d8       e_half                     00000001400181d8     xu_engine.obj
+ 0002:000011e0       e_two                      00000001400181e0     xu_engine.obj
+ 0002:000011e8       e_three                    00000001400181e8     xu_engine.obj
+ 0002:000011f0       e_100                      00000001400181f0     xu_engine.obj
+ 0002:000011f8       e_255                      00000001400181f8     xu_engine.obj
+ 0002:00001200       e_0001                     0000000140018200     xu_engine.obj
+ 0002:00001208       e_1e6                      0000000140018208     xu_engine.obj
+ 0002:00001210       e_09                       0000000140018210     xu_engine.obj
+ 0002:00001218       e_15                       0000000140018218     xu_engine.obj
+ 0002:00001220       e_03                       0000000140018220     xu_engine.obj
+ 0002:00001228       e_12                       0000000140018228     xu_engine.obj
+ 0002:00001230       e_03f                      0000000140018230     xu_engine.obj
+ 0002:00001238       e_036                      0000000140018238     xu_engine.obj
+ 0002:00001240       e_015                      0000000140018240     xu_engine.obj
+ 0002:00001248       e_06                       0000000140018248     xu_engine.obj
+ 0002:00001250       e_05                       0000000140018250     xu_engine.obj
+ 0002:00001258       e_0p999                    0000000140018258     xu_engine.obj
+ 0002:00001260       e_01                       0000000140018260     xu_engine.obj
+ 0002:00001268       e_045                      0000000140018268     xu_engine.obj
+ 0002:00001270       e_0p35                     0000000140018270     xu_engine.obj
+ 0002:00001278       e_16                       0000000140018278     xu_engine.obj
+ 0002:00001280       e_25                       0000000140018280     xu_engine.obj
+ 0002:00001288       e_45                       0000000140018288     xu_engine.obj
+ 0002:00001290       xu_zero                    0000000140018290     xu_ui.obj
+ 0002:00001298       xu_one                     0000000140018298     xu_ui.obj
+ 0002:000012a0       xu_two                     00000001400182a0     xu_ui.obj
+ 0002:000012a8       xu_half                    00000001400182a8     xu_ui.obj
+ 0002:000012b0       xu_255                     00000001400182b0     xu_ui.obj
+ 0002:000012b8       xu_inv255                  00000001400182b8     xu_ui.obj
+ 0002:000012c0       xu_pi                      00000001400182c0     xu_ui.obj
+ 0002:000012c8       xu_2pi                     00000001400182c8     xu_ui.obj
+ 0002:000012d0       xu_deg2rad                 00000001400182d0     xu_ui.obj
+ 0002:000012d8       xu_rad2deg                 00000001400182d8     xu_ui.obj
+ 0002:000012e0       xu_ln2                     00000001400182e0     xu_ui.obj
+ 0002:000012e8       xu_log2e                   00000001400182e8     xu_ui.obj
+ 0002:000012f0       xu_eps                     00000001400182f0     xu_ui.obj
+ 0002:000012f8       u_zero                     00000001400182f8     xu_ui.obj
+ 0002:00001300       u_one                      0000000140018300     xu_ui.obj
+ 0002:00001308       u_half                     0000000140018308     xu_ui.obj
+ 0002:00001310       u_100                      0000000140018310     xu_ui.obj
+ 0002:00001318       u_2                        0000000140018318     xu_ui.obj
+ 0002:00001320       u_255                      0000000140018320     xu_ui.obj
+ 0002:00001328       u_1024                     0000000140018328     xu_ui.obj
+ 0002:00001330       u_180                      0000000140018330     xu_ui.obj
+ 0002:00001340       xu_zero                    0000000140018340     main.obj
+ 0002:00001348       xu_one                     0000000140018348     main.obj
+ 0002:00001350       xu_two                     0000000140018350     main.obj
+ 0002:00001358       xu_half                    0000000140018358     main.obj
+ 0002:00001360       xu_255                     0000000140018360     main.obj
+ 0002:00001368       xu_inv255                  0000000140018368     main.obj
+ 0002:00001370       xu_pi                      0000000140018370     main.obj
+ 0002:00001378       xu_2pi                     0000000140018378     main.obj
+ 0002:00001380       xu_deg2rad                 0000000140018380     main.obj
+ 0002:00001388       xu_rad2deg                 0000000140018388     main.obj
+ 0002:00001390       xu_ln2                     0000000140018390     main.obj
+ 0002:00001398       xu_log2e                   0000000140018398     main.obj
+ 0002:000013a0       xu_eps                     00000001400183a0     main.obj
+ 0002:000013a8       m_zero                     00000001400183a8     main.obj
+ 0002:00001c2e       .idata$6                   0000000140018c2e     kernel32:KERNEL32.dll
+ 0002:00001e32       .idata$6                   0000000140018e32     user32:USER32.dll
+ 0002:00001f16       .idata$6                   0000000140018f16     gdi32:GDI32.dll
+ 0002:000021fe       .idata$6                   00000001400191fe     gdiplus:gdiplus.dll
+ 0002:0000221e       .idata$6                   000000014001921e     comdlg32:COMDLG32.dll
+ 0002:00002274       .idata$6                   0000000140019274     shell32:SHELL32.dll
+ 0002:000022a4       .idata$6                   00000001400192a4     ole32:ole32.dll
+ 0003:00000000       $$000000                   000000014001a000     xu_common.obj
+ 0003:00000000       g_ini_path                 000000014001a000     xu_common.obj
+ 0003:00001000       g_ini_ready                000000014001b000     xu_common.obj
+ 0003:00001004       g_log_path                 000000014001b004     xu_common.obj
+ 0003:00002004       g_log_ready                000000014001c004     xu_common.obj
+ 0003:00002008       g_jp_cur                   000000014001c008     xu_common.obj
+ 0003:00002010       sz_appdata                 000000014001c010     xu_common.obj
+ 0003:00002020       sz_userprof                000000014001c020     xu_common.obj
+ 0003:00002038       sz_suffix1                 000000014001c038     xu_common.obj
+ 0003:00002072       sz_settings                000000014001c072     xu_common.obj
+ 0003:0000208e       sz_presets                 000000014001c08e     xu_common.obj
+ 0003:000020a0       sz_logdir                  000000014001c0a0     xu_common.obj
+ 0003:000020ca       sz_logfile                 000000014001c0ca     xu_common.obj
+ 0003:000020e8       sz_dot                     000000014001c0e8     xu_common.obj
+ 0003:000020ec       sz_empty_w                 000000014001c0ec     xu_common.obj
+ 0003:000020ee       c_hex                      000000014001c0ee     xu_common.obj
+ 0003:00002b70       g_gp_token                 000000014001cb70     xu_image.obj
+ 0003:00002b78       g_gp_ready                 000000014001cb78     xu_image.obj
+ 0003:00002b7c       sz_jpg                     000000014001cb7c     xu_image.obj
+ 0003:00002b84       sz_jpeg                    000000014001cb84     xu_image.obj
+ 0003:00002b8e       sz_bmp                     000000014001cb8e     xu_image.obj
+ 0003:00002b96       sz_gif                     000000014001cb96     xu_image.obj
+ 0003:00002b9e       sz_tif                     000000014001cb9e     xu_image.obj
+ 0003:00002ba6       sz_tiff                    000000014001cba6     xu_image.obj
+ 0003:00002bb0       sz_ico                     000000014001cbb0     xu_image.obj
+ 0003:00002bb8       sz_png                     000000014001cbb8     xu_image.obj
+ 0003:00002bc0       sz_tmp_tag                 000000014001cbc0     xu_image.obj
+ 0003:00002bc8       sz_openfail                000000014001cbc8     xu_image.obj
+ 0003:00002bd4       sz_ok                      000000014001cbd4     xu_image.obj
+ 0003:00002be0       k_emboss                   000000014001cbe0     xu_ops.obj
+ 0003:00002c28       kx9                        000000014001cc28     xu_ops.obj
+ 0003:00002c4c       ky9                        000000014001cc4c     xu_ops.obj
+ 0003:00002c70       k_lr                       000000014001cc70     xu_ops_color.obj
+ 0003:00002c78       k_lg                       000000014001cc78     xu_ops_color.obj
+ 0003:00002c80       k_lb                       000000014001cc80     xu_ops_color.obj
+ 0003:00002c88       k_2log                     000000014001cc88     xu_ops_color.obj
+ 0003:00002c90       k_m3                       000000014001cc90     xu_ops_color.obj
+ 0003:00002c98       k_p3                       000000014001cc98     xu_ops_color.obj
+ 0003:00002ca0       k_1687                     000000014001cca0     xu_ops_color.obj
+ 0003:00002ca8       k_3313                     000000014001cca8     xu_ops_color.obj
+ 0003:00002cb0       k_4187                     000000014001ccb0     xu_ops_color.obj
+ 0003:00002cb8       k_0813                     000000014001ccb8     xu_ops_color.obj
+ 0003:00002cc0       k_128                      000000014001ccc0     xu_ops_color.obj
+ 0003:00002cc8       k_77                       000000014001ccc8     xu_ops_color.obj
+ 0003:00002cd0       k_127                      000000014001ccd0     xu_ops_color.obj
+ 0003:00002cd8       k_133                      000000014001ccd8     xu_ops_color.obj
+ 0003:00002ce0       k_173                      000000014001cce0     xu_ops_color.obj
+ 0003:00002ce8       f_big                      000000014001cce8     xu_ops_color.obj
+ 0003:00002cec       f_zero                     000000014001ccec     xu_ops_color.obj
+ 0003:00002cf0       k_6                        000000014001ccf0     xu_ops_color.obj
+ 0003:00002cf8       k_01                       000000014001ccf8     xu_ops_color.obj
+ 0003:00002d00       k_015                      000000014001cd00     xu_ops_color.obj
+ 0003:00002d08       k_1p4                      000000014001cd08     xu_ops_color.obj
+ 0003:00002d10       k_08                       000000014001cd10     xu_ops_color.obj
+ 0003:00002d18       k_22                       000000014001cd18     xu_ops_color.obj
+ 0003:00002d20       k_2199                     000000014001cd20     xu_ops_color.obj
+ 0003:00002d28       k_18                       000000014001cd28     xu_ops_color.obj
+ 0003:00002d30       k_06b                      000000014001cd30     xu_ops_color.obj
+ 0003:00002d40       s_positive                 000000014001cd40     xu_film.obj
+ 0003:00002d52       s_bw                       000000014001cd52     xu_film.obj
+ 0003:00002d58       s_none                     000000014001cd58     xu_film.obj
+ 0003:00002d68       fid_0                      000000014001cd68     xu_film.obj
+ 0003:00002d72       fnz_0                      000000014001cd72     xu_film.obj
+ 0003:00002d82       fne_0                      000000014001cd82     xu_film.obj
+ 0003:00002da0       fg_0                       000000014001cda0     xu_film.obj
+ 0003:00002daa       fid_1                      000000014001cdaa     xu_film.obj
+ 0003:00002dcc       fnz_1                      000000014001cdcc     xu_film.obj
+ 0003:00002de8       fne_1                      000000014001cde8     xu_film.obj
+ 0003:00002e0a       fg_1                       000000014001ce0a     xu_film.obj
+ 0003:00002e1c       fid_2                      000000014001ce1c     xu_film.obj
+ 0003:00002e3c       fnz_2                      000000014001ce3c     xu_film.obj
+ 0003:00002e56       fne_2                      000000014001ce56     xu_film.obj
+ 0003:00002e76       fg_2                       000000014001ce76     xu_film.obj
+ 0003:00002e88       fid_3                      000000014001ce88     xu_film.obj
+ 0003:00002ea6       fnz_3                      000000014001cea6     xu_film.obj
+ 0003:00002ebe       fne_3                      000000014001cebe     xu_film.obj
+ 0003:00002edc       fg_3                       000000014001cedc     xu_film.obj
+ 0003:00002eee       fid_4                      000000014001ceee     xu_film.obj
+ 0003:00002f14       fnz_4                      000000014001cf14     xu_film.obj
+ 0003:00002f34       fne_4                      000000014001cf34     xu_film.obj
+ 0003:00002f5a       fg_4                       000000014001cf5a     xu_film.obj
+ 0003:00002f6c       fid_5                      000000014001cf6c     xu_film.obj
+ 0003:00002f96       fnz_5                      000000014001cf96     xu_film.obj
+ 0003:00002fb4       fne_5                      000000014001cfb4     xu_film.obj
+ 0003:00002fde       fg_5                       000000014001cfde     xu_film.obj
+ 0003:00002ff0       fid_6                      000000014001cff0     xu_film.obj
+ 0003:00003016       fnz_6                      000000014001d016     xu_film.obj
+ 0003:00003030       fne_6                      000000014001d030     xu_film.obj
+ 0003:00003056       fg_6                       000000014001d056     xu_film.obj
+ 0003:00003068       fid_7                      000000014001d068     xu_film.obj
+ 0003:00003092       fnz_7                      000000014001d092     xu_film.obj
+ 0003:000030b0       fne_7                      000000014001d0b0     xu_film.obj
+ 0003:000030da       fg_7                       000000014001d0da     xu_film.obj
+ 0003:000030ec       fid_8                      000000014001d0ec     xu_film.obj
+ 0003:0000310e       fnz_8                      000000014001d10e     xu_film.obj
+ 0003:0000312a       fne_8                      000000014001d12a     xu_film.obj
+ 0003:0000314c       fg_8                       000000014001d14c     xu_film.obj
+ 0003:0000315e       fid_9                      000000014001d15e     xu_film.obj
+ 0003:0000317c       fnz_9                      000000014001d17c     xu_film.obj
+ 0003:0000319a       fne_9                      000000014001d19a     xu_film.obj
+ 0003:000031b8       fg_9                       000000014001d1b8     xu_film.obj
+ 0003:000031ca       fid_10                     000000014001d1ca     xu_film.obj
+ 0003:000031e8       fnz_10                     000000014001d1e8     xu_film.obj
+ 0003:00003202       fne_10                     000000014001d202     xu_film.obj
+ 0003:00003222       fg_10                      000000014001d222     xu_film.obj
+ 0003:00003228       fid_11                     000000014001d228     xu_film.obj
+ 0003:00003246       fnz_11                     000000014001d246     xu_film.obj
+ 0003:00003268       fne_11                     000000014001d268     xu_film.obj
+ 0003:00003290       fg_11                      000000014001d290     xu_film.obj
+ 0003:00003296       fid_12                     000000014001d296     xu_film.obj
+ 0003:000032bc       fnz_12                     000000014001d2bc     xu_film.obj
+ 0003:000032dc       fne_12                     000000014001d2dc     xu_film.obj
+ 0003:00003308       fg_12                      000000014001d308     xu_film.obj
+ 0003:0000330e       fid_13                     000000014001d30e     xu_film.obj
+ 0003:00003336       fnz_13                     000000014001d336     xu_film.obj
+ 0003:00003358       fne_13                     000000014001d358     xu_film.obj
+ 0003:00003380       fg_13                      000000014001d380     xu_film.obj
+ 0003:00003392       fid_14                     000000014001d392     xu_film.obj
+ 0003:000033b0       fnz_14                     000000014001d3b0     xu_film.obj
+ 0003:000033cc       fne_14                     000000014001d3cc     xu_film.obj
+ 0003:000033ea       fg_14                      000000014001d3ea     xu_film.obj
+ 0003:000033fc       fid_15                     000000014001d3fc     xu_film.obj
+ 0003:00003426       fnz_15                     000000014001d426     xu_film.obj
+ 0003:00003440       fne_15                     000000014001d440     xu_film.obj
+ 0003:0000346a       fg_15                      000000014001d46a     xu_film.obj
+ 0003:00003480       FILM_TAB                   000000014001d480     xu_film.obj
+ 0003:00004280       pid_0                      000000014001e280     xu_film.obj
+ 0003:0000428a       pnz_0                      000000014001e28a     xu_film.obj
+ 0003:0000429a       pne_0                      000000014001e29a     xu_film.obj
+ 0003:000042c0       pg_0                       000000014001e2c0     xu_film.obj
+ 0003:000042ca       pid_1                      000000014001e2ca     xu_film.obj
+ 0003:000042f2       pnz_1                      000000014001e2f2     xu_film.obj
+ 0003:00004314       pne_1                      000000014001e314     xu_film.obj
+ 0003:0000433c       pg_1                       000000014001e33c     xu_film.obj
+ 0003:00004348       pid_2                      000000014001e348     xu_film.obj
+ 0003:0000436e       pnz_2                      000000014001e36e     xu_film.obj
+ 0003:0000438e       pne_2                      000000014001e38e     xu_film.obj
+ 0003:000043b4       pg_2                       000000014001e3b4     xu_film.obj
+ 0003:000043c0       pid_3                      000000014001e3c0     xu_film.obj
+ 0003:000043f2       pnz_3                      000000014001e3f2     xu_film.obj
+ 0003:00004418       pne_3                      000000014001e418     xu_film.obj
+ 0003:0000444a       pg_3                       000000014001e44a     xu_film.obj
+ 0003:00004456       pid_4                      000000014001e456     xu_film.obj
+ 0003:00004480       pnz_4                      000000014001e480     xu_film.obj
+ 0003:000044a4       pne_4                      000000014001e4a4     xu_film.obj
+ 0003:000044ce       pg_4                       000000014001e4ce     xu_film.obj
+ 0003:000044d8       pid_5                      000000014001e4d8     xu_film.obj
+ 0003:000044f4       pnz_5                      000000014001e4f4     xu_film.obj
+ 0003:00004512       pne_5                      000000014001e512     xu_film.obj
+ 0003:00004530       pg_5                       000000014001e530     xu_film.obj
+ 0003:0000453a       pid_6                      000000014001e53a     xu_film.obj
+ 0003:00004564       pnz_6                      000000014001e564     xu_film.obj
+ 0003:00004588       pne_6                      000000014001e588     xu_film.obj
+ 0003:000045b2       pg_6                       000000014001e5b2     xu_film.obj
+ 0003:000045b8       pid_7                      000000014001e5b8     xu_film.obj
+ 0003:000045de       pnz_7                      000000014001e5de     xu_film.obj
+ 0003:000045fe       pne_7                      000000014001e5fe     xu_film.obj
+ 0003:00004624       pg_7                       000000014001e624     xu_film.obj
+ 0003:00004630       PRINT_TAB                  000000014001e630     xu_film.obj
+ 0003:000048f0       g_filmsrc                  000000014001e8f0     xu_film.obj
+ 0003:000048f8       k_lr2                      000000014001e8f8     xu_film.obj
+ 0003:00004900       k_lg2                      000000014001e900     xu_film.obj
+ 0003:00004908       k_lb2                      000000014001e908     xu_film.obj
+ 0003:00004910       v_m1                       000000014001e910     xu_film.obj
+ 0003:00004918       v_100                      000000014001e918     xu_film.obj
+ 0003:00004920       v_015                      000000014001e920     xu_film.obj
+ 0003:00004928       v_03                       000000014001e928     xu_film.obj
+ 0003:00004930       $$000000                   000000014001e930     xu_params.obj
+ 0003:00004930       s_srgb                     000000014001e930     xu_params.obj
+ 0003:0000493a       s_none                     000000014001e93a     xu_params.obj
+ 0003:00004944       s_yahei                    000000014001e944     xu_params.obj
+ 0003:00004964       s_jpg                      000000014001e964     xu_params.obj
+ 0003:0000496c       s_pattern                  000000014001e96c     xu_params.obj
+ 0003:00004988       k_curve                    000000014001e988     xu_params.obj
+ 0003:00004994       k_enabled                  000000014001e994     xu_params.obj
+ 0003:000049a4       k_rgb                      000000014001e9a4     xu_params.obj
+ 0003:000049ac       k_red                      000000014001e9ac     xu_params.obj
+ 0003:000049b4       k_green                    000000014001e9b4     xu_params.obj
+ 0003:000049c0       k_blue                     000000014001e9c0     xu_params.obj
+ 0003:000049ca       k_x                        000000014001e9ca     xu_params.obj
+ 0003:000049ce       k_y                        000000014001e9ce     xu_params.obj
+ 0003:000049d2       k_curveen                  000000014001e9d2     xu_params.obj
+ 0003:000049ec       stroffs                    000000014001e9ec     xu_params.obj
+ 0003:00004a2c       strcaps                    000000014001ea2c     xu_params.obj
+ 0003:00004a4c       lit_false                  000000014001ea4c     xu_params.obj
+ 0003:00004a52       lit_true                   000000014001ea52     xu_params.obj
+ 0003:00004a58       ftab                       000000014001ea58     xu_params.obj
+ 0003:00005e30       c_qx                       000000014001fe30     xu_params.obj
+ 0003:00005e36       c_qy                       000000014001fe36     xu_params.obj
+ 0003:00005e3c       c_hex2                     000000014001fe3c     xu_params.obj
+ 0003:0000619c       c_curve_head               000000014002019c     xu_params.obj
+ 0003:000061b1       c_curve_rgb                00000001400201b1     xu_params.obj
+ 0003:000061b9       c_curve_red                00000001400201b9     xu_params.obj
+ 0003:000061c1       c_curve_green              00000001400201c1     xu_params.obj
+ 0003:000061cb       c_curve_blue               00000001400201cb     xu_params.obj
+ 0003:000065a0       g_rimg                     00000001400205a0     xu_engine.obj
+ 0003:000065a8       s_general                  00000001400205a8     xu_engine.obj
+ 0003:000065b8       s_recent                   00000001400205b8     xu_engine.obj
+ 0003:000065c6       s_theme                    00000001400205c6     xu_engine.obj
+ 0003:000065d2       s_glass                    00000001400205d2     xu_engine.obj
+ 0003:000065ec       s_preview                  00000001400205ec     xu_engine.obj
+ 0003:00006604       s_threads                  0000000140020604     xu_engine.obj
+ 0003:00006614       s_undo                     0000000140020614     xu_engine.obj
+ 0003:0000662a       s_winw                     000000014002062a     xu_engine.obj
+ 0003:00006642       s_winh                     0000000140020642     xu_engine.obj
+ 0003:0000665c       s_expq                     000000014002065c     xu_engine.obj
+ 0003:00006678       s_expdir                   0000000140020678     xu_engine.obj
+ 0003:0000668c       s_expfmt                   000000014002068c     xu_engine.obj
+ 0003:000066a6       s_recentcnt                00000001400206a6     xu_engine.obj
+ 0003:000066be       s_jpg                      00000001400206be     xu_engine.obj
+ 0003:000066c6       s_png                      00000001400206c6     xu_engine.obj
+ 0003:000066ce       s_bmp                      00000001400206ce     xu_engine.obj
+ 0003:000066d6       s_tif                      00000001400206d6     xu_engine.obj
+ 0003:000066de       s_ico                      00000001400206de     xu_engine.obj
+ 0003:000066e6       s_none                     00000001400206e6     xu_engine.obj
+ 0003:000066f0       s_srgb                     00000001400206f0     xu_engine.obj
+ 0003:000066fa       s_title                    00000001400206fa     xu_engine.obj
+ 0003:00006717       s_lut                      0000000140020717     xu_engine.obj
+ 0003:00006724       s_dmin                     0000000140020724     xu_engine.obj
+ 0003:0000673c       s_dmax                     000000014002073c     xu_engine.obj
+ 0003:00006754       s_nl                       0000000140020754     xu_engine.obj
+ 0003:00006756       s_space                    0000000140020756     xu_engine.obj
+ 0003:00006758       s_p1                       0000000140020758     xu_engine.obj
+ 0003:00006762       s_p2                       0000000140020762     xu_engine.obj
+ 0003:0000676f       s_xumo                     000000014002076f     xu_engine.obj
+ 0003:00006776       s_p3                       0000000140020776     xu_engine.obj
+ 0003:0000678e       s_p4                       000000014002078e     xu_engine.obj
+ 0003:00006790       s_curve                    0000000140020790     xu_engine.obj
+ 0003:00006798       s_params                   0000000140020798     xu_engine.obj
+ 0003:000067a1       s_name                     00000001400207a1     xu_engine.obj
+ 0003:000067a8       s_default                  00000001400207a8     xu_engine.obj
+ 0003:000067af       s_err_noname               00000001400207af     xu_engine.obj
+ 0003:000067c1       s_err_nofile               00000001400207c1     xu_engine.obj
+ 0003:000067d4       preset_film1               00000001400207d4     xu_engine.obj
+ 0003:000067f6       preset_film3               00000001400207f6     xu_engine.obj
+ 0003:00006814       preset_film4               0000000140020814     xu_engine.obj
+ 0003:00006832       preset_film5               0000000140020832     xu_engine.obj
+ 0003:00006858       preset_film6               0000000140020858     xu_engine.obj
+ 0003:00006876       preset_names               0000000140020876     xu_engine.obj
+ 0003:00006970       s_recentkey                0000000140020970     xu_engine.obj
+ 0003:00006982       e_m18                      0000000140020982     xu_engine.obj
+ 0003:0000698a       e_22                       000000014002098a     xu_engine.obj
+ 0003:00006992       e_6                        0000000140020992     xu_engine.obj
+ 0003:0000699a       e_18                       000000014002099a     xu_engine.obj
+ 0003:000069a2       e_10                       00000001400209a2     xu_engine.obj
+ 0003:000069aa       e_35                       00000001400209aa     xu_engine.obj
+ 0003:000069b2       e_12b                      00000001400209b2     xu_engine.obj
+ 0003:000069ba       e_m25                      00000001400209ba     xu_engine.obj
+ 0003:000069c2       e_m8                       00000001400209c2     xu_engine.obj
+ 0003:000069ca       e_4                        00000001400209ca     xu_engine.obj
+ 0003:000069d2       e_14                       00000001400209d2     xu_engine.obj
+ 0003:000069da       e_200                      00000001400209da     xu_engine.obj
+ 0003:000069e2       e_m100                     00000001400209e2     xu_engine.obj
+ 0003:000069ea       e_26                       00000001400209ea     xu_engine.obj
+ 0003:000069f2       e_m20                      00000001400209f2     xu_engine.obj
+ 0003:000069fa       e_085                      00000001400209fa     xu_engine.obj
+ 0003:00006a02       e_28                       0000000140020a02     xu_engine.obj
+ 0003:00006a0a       e_30                       0000000140020a0a     xu_engine.obj
+ 0003:00006a12       e_5600                     0000000140020a12     xu_engine.obj
+ 0003:00006a1a       e_025                      0000000140020a1a     xu_engine.obj
+ 0003:00006a22       e_09b                      0000000140020a22     xu_engine.obj
+ 0003:00006a2a       e_20                       0000000140020a2a     xu_engine.obj
+ 0003:00006a32       e_7200                     0000000140020a32     xu_engine.obj
+ 0003:00006a3a       e_m30                      0000000140020a3a     xu_engine.obj
+ 0003:00006a42       e_24                       0000000140020a42     xu_engine.obj
+ 0003:00006a4a       e_34                       0000000140020a4a     xu_engine.obj
+ 0003:00006a52       e_m35                      0000000140020a52     xu_engine.obj
+ 0003:00006a5a       e_m5                       0000000140020a5a     xu_engine.obj
+ 0003:00006a62       e_04                       0000000140020a62     xu_engine.obj
+ 0003:00006a6a       e_02                       0000000140020a6a     xu_engine.obj
+ 0003:00006a72       e_m12                      0000000140020a72     xu_engine.obj
+ 0003:00006a7a       e_075                      0000000140020a7a     xu_engine.obj
+ 0003:00006a82       e_280                      0000000140020a82     xu_engine.obj
+ 0003:00006a8a       e_190                      0000000140020a8a     xu_engine.obj
+ 0003:00006a92       e_055                      0000000140020a92     xu_engine.obj
+ 0003:00006a9a       g_pdir                     0000000140020a9a     xu_engine.obj
+ 0003:0000729a       g_pdir_rdy                 000000014002129a     xu_engine.obj
+ 0003:0000729e       s_dotjson                  000000014002129e     xu_engine.obj
+ 0003:000072ae       s_dotjson2                 00000001400212ae     xu_engine.obj
+ 0003:000072ba       s_json                     00000001400212ba     xu_engine.obj
+ 0003:000072c4       s_image                    00000001400212c4     xu_engine.obj
+ 0003:000072d0       s_under                    00000001400212d0     xu_engine.obj
+ 0003:000072d4       s_catname                  00000001400212d4     xu_engine.obj
+ 0003:000072e2       s_tok_name                 00000001400212e2     xu_engine.obj
+ 0003:000072ec       s_tok_film                 00000001400212ec     xu_engine.obj
+ 0003:000072f6       s_tok_paper                00000001400212f6     xu_engine.obj
+ 0003:00007302       s_tok_date                 0000000140021302     xu_engine.obj
+ 0003:0000730c       s_tok_time                 000000014002130c     xu_engine.obj
+ 0003:00007316       s_tok_index                0000000140021316     xu_engine.obj
+ 0003:00007322       s_fmt_date                 0000000140021322     xu_engine.obj
+ 0003:0000733c       s_fmt_time                 000000014002133c     xu_engine.obj
+ 0003:00007356       s_fmt_idx                  0000000140021356     xu_engine.obj
+ 0003:00007360       s_backslash                0000000140021360     xu_engine.obj
+ 0003:00007370       g_hwnd                     0000000140021370     xu_ui.obj
+ 0003:00007378       g_inst                     0000000140021378     xu_ui.obj
+ 0003:00007380       g_hdc                      0000000140021380     xu_ui.obj
+ 0003:00007388       g_font                     0000000140021388     xu_ui.obj
+ 0003:00007390       g_fontBold                 0000000140021390     xu_ui.obj
+ 0003:00007398       g_theme                    0000000140021398     xu_ui.obj
+ 0003:0000739c       g_glass                    000000014002139c     xu_ui.obj
+ 0003:000073a0       g_winW                     00000001400213a0     xu_ui.obj
+ 0003:000073a4       g_winH                     00000001400213a4     xu_ui.obj
+ 0003:000073a8       g_page                     00000001400213a8     xu_ui.obj
+ 0003:000073ac       g_scroll                   00000001400213ac     xu_ui.obj
+ 0003:000073b0       g_drag                     00000001400213b0     xu_ui.obj
+ 0003:000073b4       g_dragging                 00000001400213b4     xu_ui.obj
+ 0003:000073b8       g_panning                  00000001400213b8     xu_ui.obj
+ 0003:000073bc       g_panStartX                00000001400213bc     xu_ui.obj
+ 0003:000073c0       g_panStartY                00000001400213c0     xu_ui.obj
+ 0003:000073c4       g_zoom                     00000001400213c4     xu_ui.obj
+ 0003:000073cc       g_zoomMode                 00000001400213cc     xu_ui.obj
+ 0003:000073d0       g_panX                     00000001400213d0     xu_ui.obj
+ 0003:000073d8       g_panY                     00000001400213d8     xu_ui.obj
+ 0003:000073e0       g_compare                  00000001400213e0     xu_ui.obj
+ 0003:000073e4       g_pick                     00000001400213e4     xu_ui.obj
+ 0003:000073e8       g_full                     00000001400213e8     xu_ui.obj
+ 0003:000073ec       g_ms                       00000001400213ec     xu_ui.obj
+ 0003:000073f4       g_src                      00000001400213f4     xu_ui.obj
+ 0003:000073fc       g_prev                     00000001400213fc     xu_ui.obj
+ 0003:00007404       g_result                   0000000140021404     xu_ui.obj
+ 0003:0000740c       g_hbmRes                   000000014002140c     xu_ui.obj
+ 0003:00007414       g_hbmSrc                   0000000140021414     xu_ui.obj
+ 0003:0000741c       g_hist                     000000014002141c     xu_ui.obj
+ 0003:00007424       g_face                     0000000140021424     xu_ui.obj
+ 0003:00007438       g_fileCount                0000000140021438     xu_ui.obj
+ 0003:0000743c       g_index                    000000014002143c     xu_ui.obj
+ 0003:00007440       g_undoBuf                  0000000140021440     xu_ui.obj
+ 0003:00007448       g_undoCnt                  0000000140021448     xu_ui.obj
+ 0003:0000744c       g_redoBuf                  000000014002144c     xu_ui.obj
+ 0003:00007454       g_redoCnt                  0000000140021454     xu_ui.obj
+ 0003:00007458       g_dirty                    0000000140021458     xu_ui.obj
+ 0003:0000745c       g_ready                    000000014002145c     xu_ui.obj
+ 0003:00007460       g_presetCount              0000000140021460     xu_ui.obj
+ 0003:00007464       g_presetName               0000000140021464     xu_ui.obj
+ 0003:00007664       g_status                   0000000140021664     xu_ui.obj
+ 0003:00007a64       g_tmp                      0000000140021a64     xu_ui.obj
+ 0003:00008264       g_path                     0000000140022264     xu_ui.obj
+ 0003:00008a64       g_path2                    0000000140022a64     xu_ui.obj
+ 0003:00009264       g_files                    0000000140023264     xu_ui.obj
+ 0003:00089264       g_enumName                 00000001400a3264     xu_ui.obj
+ 0003:00089464       g_params                   00000001400a3464     xu_ui.obj
+ 0003:0008ad64       g_settings                 00000001400a4d64     xu_ui.obj
+ 0003:000915c8       g_filter                   00000001400ab5c8     xu_ui.obj
+ 0003:000935c8       g_ofn                      00000001400ad5c8     xu_ui.obj
+ 0003:00093678       g_ofnFile                  00000001400ad678     xu_ui.obj
+ 0003:00093e78       g_menuStr                  00000001400ade78     xu_ui.obj
+ 0003:00094078       g_themeNames               00000001400ae078     xu_ui.obj
+ 0003:000940e8       g_winTitle                 00000001400ae0e8     xu_ui.obj
+ 0003:00094138       g_filterSrc                00000001400ae138     xu_ui.obj
+ 0003:0009417a       g_lbl_open                 00000001400ae17a     xu_ui.obj
+ 0003:00094187       g_lbl_save                 00000001400ae187     xu_ui.obj
+ 0003:0009418e       g_lbl_exp                  00000001400ae18e     xu_ui.obj
+ 0003:00094195       g_lbl_batch                00000001400ae195     xu_ui.obj
+ 0003:0009419f       g_lbl_undo                 00000001400ae19f     xu_ui.obj
+ 0003:000941a6       g_lbl_redo                 00000001400ae1a6     xu_ui.obj
+ 0003:000941ad       g_lbl_cmp                  00000001400ae1ad     xu_ui.obj
+ 0003:000941b4       g_lbl_fit                  00000001400ae1b4     xu_ui.obj
+ 0003:000941bb       g_lbl_100                  00000001400ae1bb     xu_ui.obj
+ 0003:000941c0       g_lbl_theme                00000001400ae1c0     xu_ui.obj
+ 0003:000941c7       g_lbl_about                00000001400ae1c7     xu_ui.obj
+ 0003:000941ce       g_tabs                     00000001400ae1ce     xu_ui.obj
+ 0003:00094214       g_noimg                    00000001400ae214     xu_ui.obj
+ 0003:00094230       g_hint                     00000001400ae230     xu_ui.obj
+ 0003:00094237       g_theme0                   00000001400ae237     xu_ui.obj
+ 0003:00094240       g_about                    00000001400ae240     xu_ui.obj
+ 0003:000942c5       g_msgsave                  00000001400ae2c5     xu_ui.obj
+ 0003:000942d2       g_nofile                   00000001400ae2d2     xu_ui.obj
+ 0003:000942eb       g_exportdir                00000001400ae2eb     xu_ui.obj
+ 0003:000942ed       g_png_ext                  00000001400ae2ed     xu_ui.obj
+ 0003:000942f5       g_jpg_ext                  00000001400ae2f5     xu_ui.obj
+ 0003:000942fd       g_ico_ext                  00000001400ae2fd     xu_ui.obj
+ 0003:00094305       g_tif_ext                  00000001400ae305     xu_ui.obj
+ 0003:0009430d       g_bmp_ext                  00000001400ae30d     xu_ui.obj
+ 0003:00094315       g_out_suffix               00000001400ae315     xu_ui.obj
+ 0003:0009431f       g_txtlist                  00000001400ae31f     xu_ui.obj
+ 0003:0009433b       g_txtlist2                 00000001400ae33b     xu_ui.obj
+ 0003:00094345       g_txtlist3                 00000001400ae345     xu_ui.obj
+ 0003:00094359       g_fileExts                 00000001400ae359     xu_ui.obj
+ 0003:0009435e       g_menufile                 00000001400ae35e     xu_ui.obj
+ 0003:00094365       g_menuedit                 00000001400ae365     xu_ui.obj
+ 0003:0009436c       g_menuview                 00000001400ae36c     xu_ui.obj
+ 0003:00094373       g_menutool                 00000001400ae373     xu_ui.obj
+ 0003:0009437a       g_menuhelp                 00000001400ae37a     xu_ui.obj
+ 0003:00094381       sl_0                       00000001400ae381     xu_ui.obj
+ 0003:0009438e       sl_1                       00000001400ae38e     xu_ui.obj
+ 0003:0009439e       sl_2                       00000001400ae39e     xu_ui.obj
+ 0003:000943ae       sl_3                       00000001400ae3ae     xu_ui.obj
+ 0003:000943b5       sl_4                       00000001400ae3b5     xu_ui.obj
+ 0003:000943bc       sl_5                       00000001400ae3bc     xu_ui.obj
+ 0003:000943c6       sl_6                       00000001400ae3c6     xu_ui.obj
+ 0003:000943d3       sl_7                       00000001400ae3d3     xu_ui.obj
+ 0003:000943da       sl_8                       00000001400ae3da     xu_ui.obj
+ 0003:000943e4       sl_9                       00000001400ae3e4     xu_ui.obj
+ 0003:000943ee       sl_10                      00000001400ae3ee     xu_ui.obj
+ 0003:000943f5       sl_11                      00000001400ae3f5     xu_ui.obj
+ 0003:000943fc       sl_12                      00000001400ae3fc     xu_ui.obj
+ 0003:00094406       sl_13                      00000001400ae406     xu_ui.obj
+ 0003:00094416       sl_14                      00000001400ae416     xu_ui.obj
+ 0003:0009441f       sl_15                      00000001400ae41f     xu_ui.obj
+ 0003:00094426       sl_16                      00000001400ae426     xu_ui.obj
+ 0003:00094430       sl_17                      00000001400ae430     xu_ui.obj
+ 0003:00094437       sl_18                      00000001400ae437     xu_ui.obj
+ 0003:00094444       sl_19                      00000001400ae444     xu_ui.obj
+ 0003:0009444e       sl_20                      00000001400ae44e     xu_ui.obj
+ 0003:00094458       sl_21                      00000001400ae458     xu_ui.obj
+ 0003:00094465       sl_22                      00000001400ae465     xu_ui.obj
+ 0003:00094475       sl_23                      00000001400ae475     xu_ui.obj
+ 0003:00094485       sl_24                      00000001400ae485     xu_ui.obj
+ 0003:00094495       sl_25                      00000001400ae495     xu_ui.obj
+ 0003:000944a5       sl_26                      00000001400ae4a5     xu_ui.obj
+ 0003:000944b2       sl_27                      00000001400ae4b2     xu_ui.obj
+ 0003:000944bf       sl_28                      00000001400ae4bf     xu_ui.obj
+ 0003:000944cc       sl_29                      00000001400ae4cc     xu_ui.obj
+ 0003:000944d6       sl_30                      00000001400ae4d6     xu_ui.obj
+ 0003:000944e3       sl_31                      00000001400ae4e3     xu_ui.obj
+ 0003:000944ea       sl_32                      00000001400ae4ea     xu_ui.obj
+ 0003:000944fd       sl_33                      00000001400ae4fd     xu_ui.obj
+ 0003:0009450a       sl_34                      00000001400ae50a     xu_ui.obj
+ 0003:00094517       sl_35                      00000001400ae517     xu_ui.obj
+ 0003:00094524       sl_36                      00000001400ae524     xu_ui.obj
+ 0003:00094531       sl_37                      00000001400ae531     xu_ui.obj
+ 0003:0009453e       sl_38                      00000001400ae53e     xu_ui.obj
+ 0003:0009454b       sl_39                      00000001400ae54b     xu_ui.obj
+ 0003:00094555       sl_40                      00000001400ae555     xu_ui.obj
+ 0003:00094562       sl_41                      00000001400ae562     xu_ui.obj
+ 0003:0009456f       sl_42                      00000001400ae56f     xu_ui.obj
+ 0003:0009457c       sl_43                      00000001400ae57c     xu_ui.obj
+ 0003:00094586       sl_44                      00000001400ae586     xu_ui.obj
+ 0003:00094593       sl_45                      00000001400ae593     xu_ui.obj
+ 0003:000945a3       sl_46                      00000001400ae5a3     xu_ui.obj
+ 0003:000945b3       sl_47                      00000001400ae5b3     xu_ui.obj
+ 0003:000945c3       sl_48                      00000001400ae5c3     xu_ui.obj
+ 0003:000945d6       sl_49                      00000001400ae5d6     xu_ui.obj
+ 0003:000945e3       sl_50                      00000001400ae5e3     xu_ui.obj
+ 0003:000945f0       sl_51                      00000001400ae5f0     xu_ui.obj
+ 0003:00094600       sl_52                      00000001400ae600     xu_ui.obj
+ 0003:0009460d       sl_53                      00000001400ae60d     xu_ui.obj
+ 0003:0009461a       sl_54                      00000001400ae61a     xu_ui.obj
+ 0003:00094627       sl_55                      00000001400ae627     xu_ui.obj
+ 0003:00094634       sl_56                      00000001400ae634     xu_ui.obj
+ 0003:00094641       sl_57                      00000001400ae641     xu_ui.obj
+ 0003:0009464b       sl_58                      00000001400ae64b     xu_ui.obj
+ 0003:00094658       sl_59                      00000001400ae658     xu_ui.obj
+ 0003:00094665       sl_60                      00000001400ae665     xu_ui.obj
+ 0003:0009466f       sl_61                      00000001400ae66f     xu_ui.obj
+ 0003:00094679       sl_62                      00000001400ae679     xu_ui.obj
+ 0003:00094680       sl_63                      00000001400ae680     xu_ui.obj
+ 0003:00094687       sl_64                      00000001400ae687     xu_ui.obj
+ 0003:00094694       sl_65                      00000001400ae694     xu_ui.obj
+ 0003:000946a1       sl_66                      00000001400ae6a1     xu_ui.obj
+ 0003:000946a8       sl_67                      00000001400ae6a8     xu_ui.obj
+ 0003:000946af       sl_68                      00000001400ae6af     xu_ui.obj
+ 0003:000946b6       sl_69                      00000001400ae6b6     xu_ui.obj
+ 0003:000946bd       sl_70                      00000001400ae6bd     xu_ui.obj
+ 0003:000946cd       sl_71                      00000001400ae6cd     xu_ui.obj
+ 0003:000946d7       sl_72                      00000001400ae6d7     xu_ui.obj
+ 0003:000946e7       sl_73                      00000001400ae6e7     xu_ui.obj
+ 0003:000946f4       sl_74                      00000001400ae6f4     xu_ui.obj
+ 0003:000946fe       sl_75                      00000001400ae6fe     xu_ui.obj
+ 0003:00094708       sl_76                      00000001400ae708     xu_ui.obj
+ 0003:00094712       sl_77                      00000001400ae712     xu_ui.obj
+ 0003:0009471c       sl_78                      00000001400ae71c     xu_ui.obj
+ 0003:00094726       sl_79                      00000001400ae726     xu_ui.obj
+ 0003:00094730       sl_80                      00000001400ae730     xu_ui.obj
+ 0003:0009473a       sl_81                      00000001400ae73a     xu_ui.obj
+ 0003:00094744       sl_82                      00000001400ae744     xu_ui.obj
+ 0003:0009474e       sl_83                      00000001400ae74e     xu_ui.obj
+ 0003:00094761       sl_84                      00000001400ae761     xu_ui.obj
+ 0003:0009476e       sl_85                      00000001400ae76e     xu_ui.obj
+ 0003:0009477b       sl_86                      00000001400ae77b     xu_ui.obj
+ 0003:00094788       sl_87                      00000001400ae788     xu_ui.obj
+ 0003:00094795       sl_88                      00000001400ae795     xu_ui.obj
+ 0003:000947a2       sl_89                      00000001400ae7a2     xu_ui.obj
+ 0003:000947ac       sl_90                      00000001400ae7ac     xu_ui.obj
+ 0003:000947b6       sl_91                      00000001400ae7b6     xu_ui.obj
+ 0003:000947c0       sl_92                      00000001400ae7c0     xu_ui.obj
+ 0003:000947ca       sl_93                      00000001400ae7ca     xu_ui.obj
+ 0003:000947d4       sl_94                      00000001400ae7d4     xu_ui.obj
+ 0003:000947de       sl_95                      00000001400ae7de     xu_ui.obj
+ 0003:000947e8       sl_96                      00000001400ae7e8     xu_ui.obj
+ 0003:000947f2       sl_97                      00000001400ae7f2     xu_ui.obj
+ 0003:000947fc       sl_98                      00000001400ae7fc     xu_ui.obj
+ 0003:00094806       sl_99                      00000001400ae806     xu_ui.obj
+ 0003:00094810       sl_100                     00000001400ae810     xu_ui.obj
+ 0003:0009481a       sl_101                     00000001400ae81a     xu_ui.obj
+ 0003:00094824       sl_102                     00000001400ae824     xu_ui.obj
+ 0003:0009482e       sl_103                     00000001400ae82e     xu_ui.obj
+ 0003:00094838       sl_104                     00000001400ae838     xu_ui.obj
+ 0003:00094842       sl_105                     00000001400ae842     xu_ui.obj
+ 0003:0009484c       sl_106                     00000001400ae84c     xu_ui.obj
+ 0003:00094856       sl_107                     00000001400ae856     xu_ui.obj
+ 0003:00094860       sl_108                     00000001400ae860     xu_ui.obj
+ 0003:0009486a       sl_109                     00000001400ae86a     xu_ui.obj
+ 0003:00094874       sl_110                     00000001400ae874     xu_ui.obj
+ 0003:00094881       sl_111                     00000001400ae881     xu_ui.obj
+ 0003:0009488e       sl_112                     00000001400ae88e     xu_ui.obj
+ 0003:0009489b       sl_113                     00000001400ae89b     xu_ui.obj
+ 0003:000948a5       sl_114                     00000001400ae8a5     xu_ui.obj
+ 0003:000948ac       sl_115                     00000001400ae8ac     xu_ui.obj
+ 0003:000948b3       sl_116                     00000001400ae8b3     xu_ui.obj
+ 0003:000948bd       sl_117                     00000001400ae8bd     xu_ui.obj
+ 0003:000948ca       sl_118                     00000001400ae8ca     xu_ui.obj
+ 0003:000948d7       sl_119                     00000001400ae8d7     xu_ui.obj
+ 0003:000948e4       sl_120                     00000001400ae8e4     xu_ui.obj
+ 0003:000948f1       sl_121                     00000001400ae8f1     xu_ui.obj
+ 0003:000948fe       sl_122                     00000001400ae8fe     xu_ui.obj
+ 0003:0009490b       sl_123                     00000001400ae90b     xu_ui.obj
+ 0003:00094918       sl_124                     00000001400ae918     xu_ui.obj
+ 0003:00094925       sl_125                     00000001400ae925     xu_ui.obj
+ 0003:00094938       sl_126                     00000001400ae938     xu_ui.obj
+ 0003:00094948       sl_127                     00000001400ae948     xu_ui.obj
+ 0003:00094958       sl_128                     00000001400ae958     xu_ui.obj
+ 0003:00094964       sl_129                     00000001400ae964     xu_ui.obj
+ 0003:00094974       sl_130                     00000001400ae974     xu_ui.obj
+ 0003:00094981       sl_131                     00000001400ae981     xu_ui.obj
+ 0003:00094991       sl_132                     00000001400ae991     xu_ui.obj
+ 0003:000949a1       sl_133                     00000001400ae9a1     xu_ui.obj
+ 0003:000949b4       sl_134                     00000001400ae9b4     xu_ui.obj
+ 0003:000949c1       sl_135                     00000001400ae9c1     xu_ui.obj
+ 0003:000949ce       sl_136                     00000001400ae9ce     xu_ui.obj
+ 0003:000949db       sl_137                     00000001400ae9db     xu_ui.obj
+ 0003:000949e8       sl_138                     00000001400ae9e8     xu_ui.obj
+ 0003:000949f1       sl_139                     00000001400ae9f1     xu_ui.obj
+ 0003:000949fa       sl_140                     00000001400ae9fa     xu_ui.obj
+ 0003:00094a04       sl_141                     00000001400aea04     xu_ui.obj
+ 0003:00094a0e       sl_142                     00000001400aea0e     xu_ui.obj
+ 0003:00094a1b       sl_143                     00000001400aea1b     xu_ui.obj
+ 0003:00094a25       sl_144                     00000001400aea25     xu_ui.obj
+ 0003:00094a2f       sl_145                     00000001400aea2f     xu_ui.obj
+ 0003:00094a3c       sl_146                     00000001400aea3c     xu_ui.obj
+ 0003:00094a49       sl_147                     00000001400aea49     xu_ui.obj
+ 0003:00094a59       sl_148                     00000001400aea59     xu_ui.obj
+ 0003:00094a63       sl_149                     00000001400aea63     xu_ui.obj
+ 0003:00094a6c       sl_150                     00000001400aea6c     xu_ui.obj
+ 0003:00094a75       sl_151                     00000001400aea75     xu_ui.obj
+ 0003:00094a7e       sl_152                     00000001400aea7e     xu_ui.obj
+ 0003:00094a8b       sl_153                     00000001400aea8b     xu_ui.obj
+ 0003:00094a98       sl_154                     00000001400aea98     xu_ui.obj
+ 0003:00094aa5       sl_155                     00000001400aeaa5     xu_ui.obj
+ 0003:00094ab2       sl_156                     00000001400aeab2     xu_ui.obj
+ 0003:00094abf       sl_157                     00000001400aeabf     xu_ui.obj
+ 0003:00094acc       sl_158                     00000001400aeacc     xu_ui.obj
+ 0003:00094ae1       sl_159                     00000001400aeae1     xu_ui.obj
+ 0003:00094af6       sl_160                     00000001400aeaf6     xu_ui.obj
+ 0003:00094b0b       sl_161                     00000001400aeb0b     xu_ui.obj
+ 0003:00094b20       sl_162                     00000001400aeb20     xu_ui.obj
+ 0003:00094b35       sl_163                     00000001400aeb35     xu_ui.obj
+ 0003:00094b4d       sl_164                     00000001400aeb4d     xu_ui.obj
+ 0003:00094b62       sl_165                     00000001400aeb62     xu_ui.obj
+ 0003:00094b77       sl_166                     00000001400aeb77     xu_ui.obj
+ 0003:00094b84       sl_167                     00000001400aeb84     xu_ui.obj
+ 0003:00094b91       sl_168                     00000001400aeb91     xu_ui.obj
+ 0003:00094b9e       sl_169                     00000001400aeb9e     xu_ui.obj
+ 0003:00094bab       sl_170                     00000001400aebab     xu_ui.obj
+ 0003:00094bb8       sl_171                     00000001400aebb8     xu_ui.obj
+ 0003:00094bc5       sl_172                     00000001400aebc5     xu_ui.obj
+ 0003:00094bd8       sl_173                     00000001400aebd8     xu_ui.obj
+ 0003:00094be5       sl_174                     00000001400aebe5     xu_ui.obj
+ 0003:00094bf2       sl_175                     00000001400aebf2     xu_ui.obj
+ 0003:00094bff       sl_176                     00000001400aebff     xu_ui.obj
+ 0003:00094c0c       sl_177                     00000001400aec0c     xu_ui.obj
+ 0003:00094c1f       sl_178                     00000001400aec1f     xu_ui.obj
+ 0003:00094c2f       sl_179                     00000001400aec2f     xu_ui.obj
+ 0003:00094c42       sl_180                     00000001400aec42     xu_ui.obj
+ 0003:00094c50       SLIDERS                    00000001400aec50     xu_ui.obj
+ 0003:000973e8       THEME_BACK                 00000001400b13e8     xu_ui.obj
+ 0003:00097408       THEME_PANEL                00000001400b1408     xu_ui.obj
+ 0003:00097428       THEME_TEXT                 00000001400b1428     xu_ui.obj
+ 0003:00097448       THEME_ACCENT               00000001400b1448     xu_ui.obj
+ 0003:00097468       m_exit                     00000001400b1468     xu_ui.obj
+ 0003:0009746f       m_wmtext                   00000001400b146f     xu_ui.obj
+ 0003:0009747c       m_save                     00000001400b147c     xu_ui.obj
+ 0003:00097489       tab_ptrs                   00000001400b1489     xu_ui.obj
+ 0003:000974d9       cs_srgb                    00000001400b14d9     xu_ui.obj
+ 0003:000974e3       cs_adobe                   00000001400b14e3     xu_ui.obj
+ 0003:000974f5       cs_pro                     00000001400b14f5     xu_ui.obj
+ 0003:00097507       cs_p3                      00000001400b1507     xu_ui.obj
+ 0003:0009751b       cs_rec                     00000001400b151b     xu_ui.obj
+ 0003:0009752b       wmt1                       00000001400b152b     xu_ui.obj
+ 0003:00097547       wmt2                       00000001400b1547     xu_ui.obj
+ 0003:00097551       wmt3                       00000001400b1551     xu_ui.obj
+ 0003:00097565       s_export                   00000001400b1565     xu_ui.obj
+ 0003:0009756d       s_undo_hint                00000001400b156d     xu_ui.obj
+ 0003:00097577       s_redo_hint                00000001400b1577     xu_ui.obj
+ 0003:00097581       s_export_ok                00000001400b1581     xu_ui.obj
+ 0003:0009758b       s_save_ok                  00000001400b158b     xu_ui.obj
+ 0003:00097595       s_batch                    00000001400b1595     xu_ui.obj
+ 0003:000975cd       s_preset_saved             00000001400b15cd     xu_ui.obj
+ 0003:000975dd       s_filter_hint              00000001400b15dd     xu_ui.obj
+ 0003:000975e4       s_x2                       00000001400b15e4     xu_ui.obj
+ 0003:000975e8       s_ms                       00000001400b15e8     xu_ui.obj
+ 0003:000975ec       s_faceok                   00000001400b15ec     xu_ui.obj
+ 0003:000975fc       s_info                     00000001400b15fc     xu_ui.obj
+ 0003:00097621       s_on                       00000001400b1621     xu_ui.obj
+ 0003:00097624       s_off                      00000001400b1624     xu_ui.obj
+ 0003:00097628       s_gamma_hint               00000001400b1628     xu_ui.obj
+ 0003:00097630       g_classname                00000001400b1630     xu_ui.obj
+ 0003:00097650       g_fontname                 00000001400b1650     xu_ui.obj
+ 0003:00097670       g_savefilter               00000001400b1670     xu_ui.obj
+ 0003:0009769a       s_dotjpg                   00000001400b169a     xu_ui.obj
+ 0003:0009769f       s_bslash                   00000001400b169f     xu_ui.obj
+ 0003:000976a8       w_dotjpg                   00000001400b16a8     xu_ui.obj
+ 0003:000976b2       w_bslash                   00000001400b16b2     xu_ui.obj
+ 0003:000976b6       w_export                   00000001400b16b6     xu_ui.obj
+ 0003:000976c6       w_suffixout                00000001400b16c6     xu_ui.obj
+ 0003:000976d0       w_mypresetj                00000001400b16d0     xu_ui.obj
+ 0003:000976ec       s_applied                  00000001400b16ec     xu_ui.obj
+ 0003:000976f6       s_acap                     00000001400b16f6     xu_ui.obj
+ 0003:00097703       s_suffix_out               00000001400b1703     xu_ui.obj
+ 0003:00097708       s_mypreset                 00000001400b1708     xu_ui.obj
+ 0003:00097711       s_mypresetj                00000001400b1711     xu_ui.obj
+ 0003:0009771f       u_1p1                      00000001400b171f     xu_ui.obj
+ 0003:00097727       u_0p05                     00000001400b1727     xu_ui.obj
+ 0003:0009772f       u_8                        00000001400b172f     xu_ui.obj
+ 0003:00097740       g_inst                     00000001400b1740     main.obj
+ 0003:00097748       s_selftest                 00000001400b1748     main.obj
+ 0003:00097760       s_luttest                  00000001400b1760     main.obj
+ 0003:00097776       s_16bit                    00000001400b1776     main.obj
+ 0003:00097786       s_film                     00000001400b1786     main.obj
+ 0003:000977a8       s_png                      00000001400b17a8     main.obj
+ 0003:000977b0       s_ok                       00000001400b17b0     main.obj
+ 0003:000977be       s_fail                     00000001400b17be     main.obj
+ 0003:000977db       s_lok                      00000001400b17db     main.obj
+ 0003:000977e8       s_lfail                    00000001400b17e8     main.obj
+ 0003:000977f7       s_nl                       00000001400b17f7     main.obj
+ 0003:000977f9       s_x                        00000001400b17f9     main.obj
+ 0003:000977fd       s_dot                      00000001400b17fd     main.obj
+ 0003:000977ff       c_18                       00000001400b17ff     main.obj
+ 0003:00097807       c_m25                      00000001400b1807     main.obj
+ 0003:0009780f       c_m8                       00000001400b180f     main.obj
+ 0003:00097817       c_06                       00000001400b1817     main.obj
+ 0003:0009781f       c_1                        00000001400b181f     main.obj
+ 0003:00097827       c_14                       00000001400b1827     main.obj
+ 0003:0009782f       c_22                       00000001400b182f     main.obj
+ 0003:00097837       c_200                      00000001400b1837     main.obj
+ 0003:0009783f       c_35                       00000001400b183f     main.obj
+ 0004:00000100       $R000000                   00000001400b2100     xu.res
+ 0004:0004aa20       $R04A920                   00000001400fca20     xu.res
+ 0004:0004aa38       $R04A938                   00000001400fca38     xu.res

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 徐某用一只极简主题给 Material 定下骨架，真正的配色由 XuTheme 在 Java 里现场调。 -->
+<resources>                                                                                     <!-- 徐某打开资源根节点 -->
+    <style name="XuTheme"
+           parent="@android:style/Theme.Material.Light.NoActionBar">             <!-- 徐某选无 ActionBar 的 Material 主题，顶部栏自己画 -->
+        <item name="android:windowBackground">#12151C
+        </item>                                    <!-- 徐某先把窗底铺成午夜深蓝，避免启动白闪 -->
+        <item name="android:colorAccent">#F4C678
+        </item>                                         <!-- 徐某用暖金色做强调色，像暗房的安全灯 -->
+        <item name="android:statusBarColor">#0B0E14
+        </item>                                      <!-- 徐某把状态栏压暗，让标题区连成一片 -->
+        <item name="android:navigationBarColor">#0B0E14
+        </item>                                  <!-- 徐某把导航栏也压暗，别让底部跳白 -->
+        <item name="android:windowLightStatusBar">false
+        </item>                                  <!-- 徐某声明状态栏图标用浅色，配深背景 -->
+        <item name="android:windowActionModeOverlay">true
+        </item>                                <!-- 徐某让选择模式浮在内容上，不挤压预览 -->
+        <item name="android:windowNoTitle">true
+        </item>                                          <!-- 徐某关掉系统标题，标题由 Java 代码排版 -->
+    </style>                                                                                    <!-- 徐某结束主题定义 -->
+</resources>                                                                                    <!-- 徐某合上主题文件 -->

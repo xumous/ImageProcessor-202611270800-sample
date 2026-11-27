@@ -1,0 +1,60 @@
+{
+  "title": "光影工坊 XuVision Studio — Rust / eframe / egui 版",
+  "title_en": "XuVision Studio — Rust / eframe / egui Edition",
+  "title_ja": "光影工坊 XuVision Studio — Rust / eframe / egui 版",
+  "title_fr": "XuVision Studio — Édition Rust / eframe / egui",
+  "title_ko": "XuVision Studio — Rust / eframe / egui 에디션",
+  "title_de": "XuVision Studio — Rust/eframe/egui-Edition",
+  "title_ru": "XuVision Studio — версия Rust / eframe / egui",
+  "tech": "Rust 1.100 / eframe 0.31 / egui / image 0.25 / 静态 CRT",
+  "exe": "XuVisionStudio_Rust.exe",
+  "tagline": "静态单文件专业图像处理器 · 使用、构建与发布手册",
+  "tagline_en": "Single-file professional image processor — usage, build and release manual",
+  "caption": "主界面：左侧 10 个参数页签、中央查看器与胶片条、右侧直方图与曲线",
+  "caption_en": "Main window: ten parameter tabs on the left, viewer and filmstrip in the center, histogram and curves on the right",
+  "assets_dir": "docs/assets",
+  "build": [
+    "cargo build --release",
+    "# 静态 CRT 已由 .cargo/config.toml 中的 target-feature=+crt-static 固定",
+    "# 输出：target\\x86_64-pc-windows-msvc\\release\\xuvision_studio.exe",
+    "Copy-Item .\\target\\x86_64-pc-windows-msvc\\release\\xuvision_studio.exe ..\\..\\dist\\XuVisionStudio_Rust.exe -Force"
+  ],
+  "verify": [
+    "Get-Item .\\target\\x86_64-pc-windows-msvc\\release\\xuvision_studio.exe | Select-Object Name,Length",
+    ".\\target\\x86_64-pc-windows-msvc\\release\\xuvision_studio.exe --self-test .\\docs\\assets\\main.png .\\out.jpg",
+    ".\\target\\x86_64-pc-windows-msvc\\release\\xuvision_studio.exe --self-test .\\docs\\assets\\main.png .\\out16.tif --16bit",
+    ".\\target\\x86_64-pc-windows-msvc\\release\\xuvision_studio.exe --lut-test .\\look.cube"
+  ],
+  "config_notes": [
+    "设置与最近文件：%APPDATA%\\XuMou Studio\\XuVisionStudio\\settings.json",
+    "用户预设：%APPDATA%\\XuMou Studio\\XuVisionStudio\\presets\\*.json（含 author=徐某）",
+    "日志：%USERPROFILE%\\XuVisionStudio\\logs\\xu_vision.log（未处理异常与操作都会追加）",
+    "内置 8 套主题与 8 个预设随程序编译；撤销层数、预览长边、线程数、窗口几何、导出目录均可持久化。",
+    "预览缓存键 = 参数 JSON + 预览标记 + 预览尺寸，参数未变时不会重复渲染。",
+    "图形后端：优先 wgpu（DX12/Vulkan），失败自动退回 OpenGL(glow)；两者都不可用时程序给出“启动失败”提示。"
+  ],
+  "dirs": [
+    "v14_rust/",
+    "├─ Cargo.toml                工程清单：eframe/egui、image、serde、rfd、fontdue、exif、rayon、chrono、arboard",
+    "├─ .cargo/config.toml        固定 x86_64-pc-windows-msvc + 静态 CRT（零依赖单 EXE）",
+    "├─ src/main.rs               入口：GUI / --self-test / --lut-test",
+    "├─ src/math.rs               公共数学：钳制/插值/色彩空间/HSV/色温/噪声",
+    "├─ src/params.rs             参数表、曲线数学、JSON 序列化与缓存键",
+    "├─ src/xu_image.rs           位图容器、缩放/旋转/裁剪/保存/混合",
+    "├─ src/raw.rs                RAW 内嵌最大 JPEG 预览提取",
+    "├─ src/image_ops.rs          全部手写像素算子 + 直方图",
+    "├─ src/film.rs               15 款胶片 + 7 款相纸资料与渲染",
+    "├─ src/engine.rs             渲染流水线、水印、人脸、LUT、16 位 TIFF",
+    "├─ src/text.rs               水印文字栅格化与旋转合成（fontdue）",
+    "├─ src/presets.rs            内置/用户预设的保存、删除、导入、导出",
+    "├─ src/settings.rs           设置持久化与日志",
+    "├─ src/theme.rs              8 套主题与 egui 视觉样式",
+    "├─ src/app.rs                主窗口：10 页签、撤销、渲染调度、导入导出、批处理",
+    "├─ docs/assets/              main.png 与 arch.png（文档配图）",
+    "├─ README*.md                七语 Markdown 文档",
+    "├─ README*.docx              七语 Word 文档",
+    "└─ README*.ppt(x)            七语 PPT 文档"
+  ],
+  "notes": "本版使用 Rust 1.100 与 MSVC 目标，.cargo/config.toml 强制静态 CRT，产物是单个 EXE：目标机器无需安装 VC++ 运行库或任何 Rust 组件。界面用 eframe/egui 从零搭建（无设计器、无 WebView），全部像素算法为手写实现，没有 OpenCV/ImageMagick。RAW 解码采用“常规解码 → 内嵌最大 JPEG 预览”的兜底策略；能接入 LibRaw 的版本可获得完整 RAW 解码。自检与 LUT 命令已在本机实际执行并通过（SELF_TEST_OK / LUT_TEST_OK）。",
+  "notes_en": "This edition uses Rust 1.100 with the MSVC target; .cargo/config.toml forces the static CRT, so the output is a single EXE: no VC++ runtime or Rust components are needed on the target machine. The UI is built from scratch with eframe/egui (no designer, no WebView) and every pixel algorithm is hand-written, without OpenCV/ImageMagick. RAW uses a fallback chain (normal decode → largest embedded JPEG preview); editions that can link LibRaw get full RAW decoding. The self-test and LUT commands were actually executed and passed on this machine (SELF_TEST_OK / LUT_TEST_OK)."
+}

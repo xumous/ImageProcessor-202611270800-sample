@@ -1,0 +1,102 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"metal\", \"webgpu\", \"wgsl\"]",
+  "declared_features": "[\"angle\", \"counters\", \"default\", \"dx12\", \"fragile-send-sync-non-atomic-wasm\", \"glsl\", \"metal\", \"naga-ir\", \"replay\", \"serde\", \"spirv\", \"static-dxc\", \"strict_asserts\", \"vulkan-portability\", \"webgl\", \"webgpu\", \"wgc\", \"wgsl\"]",
+  "target": 7768505168873024570,
+  "profile": 12717590301794316402,
+  "path": 10705581539124442672,
+  "deps": [
+    [
+      826480799056633171,
+      "document_features",
+      false,
+      17524142872397178257
+    ],
+    [
+      1692157595206373268,
+      "hal",
+      false,
+      911120451849888727
+    ],
+    [
+      4143744114649553716,
+      "raw_window_handle",
+      false,
+      5227099090344573278
+    ],
+    [
+      6408345821384398079,
+      "wgc",
+      false,
+      7917614928149397925
+    ],
+    [
+      7264839661287455353,
+      "log",
+      false,
+      13812427884250682154
+    ],
+    [
+      12459942763388630573,
+      "parking_lot",
+      false,
+      3421808438807213462
+    ],
+    [
+      12567418643760272543,
+      "bitflags",
+      false,
+      4857407663567843600
+    ],
+    [
+      12709606592881891852,
+      "smallvec",
+      false,
+      11667685001468219116
+    ],
+    [
+      13086846001212542748,
+      "profiling",
+      false,
+      16696012856359965623
+    ],
+    [
+      13762942353775062607,
+      "arrayvec",
+      false,
+      17180199332718240932
+    ],
+    [
+      13785866025199020095,
+      "static_assertions",
+      false,
+      7351167124477683246
+    ],
+    [
+      16244466650973407594,
+      "build_script_build",
+      false,
+      452185877531142145
+    ],
+    [
+      17706819432424391687,
+      "wgt",
+      false,
+      2477171435932185260
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\wgpu/26dd3b16c0f52c91\\fingerprint\\dep-lib-wgpu",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

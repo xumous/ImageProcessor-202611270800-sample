@@ -1,0 +1,30 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"default\", \"derive\", \"std\", \"strum_macros\"]",
+  "declared_features": "[\"default\", \"derive\", \"phf\", \"std\", \"strum_macros\"]",
+  "target": 15186898899594918116,
+  "profile": 6746928394341769436,
+  "path": 12924787834164551497,
+  "deps": [
+    [
+      519668612969056153,
+      "strum_macros",
+      false,
+      14349007706291393897
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\release\\build\\strum/97032e2c3f53571e\\fingerprint\\dep-lib-strum",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

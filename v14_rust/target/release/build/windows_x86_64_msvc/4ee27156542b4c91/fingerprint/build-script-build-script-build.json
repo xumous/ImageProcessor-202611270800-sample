@@ -1,0 +1,20 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[]",
+  "declared_features": "[]",
+  "target": 5408242616063297496,
+  "profile": 16706159572256498396,
+  "path": 14028133414314457300,
+  "deps": [],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "release\\build\\windows_x86_64_msvc/4ee27156542b4c91\\fingerprint\\dep-build-script-build-script-build",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [],
+  "config": 9396254390672932401,
+  "compile_kind": 0
+}

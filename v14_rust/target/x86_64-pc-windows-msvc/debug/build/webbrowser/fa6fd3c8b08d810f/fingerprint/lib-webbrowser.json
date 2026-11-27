@@ -1,0 +1,36 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[]",
+  "declared_features": "[\"disable-wsl\", \"hardened\", \"wasm-console\"]",
+  "target": 1679616043190486840,
+  "profile": 12717590301794316402,
+  "path": 13489862097735742120,
+  "deps": [
+    [
+      3546924378553870547,
+      "url",
+      false,
+      5023668727365718312
+    ],
+    [
+      7264839661287455353,
+      "log",
+      false,
+      13812427884250682154
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\webbrowser/fa6fd3c8b08d810f\\fingerprint\\dep-lib-webbrowser",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

@@ -1,0 +1,20 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"alloc\", \"std\"]",
+  "declared_features": "[\"alloc\", \"default\", \"loom\", \"loom-crate\", \"nightly\", \"std\"]",
+  "target": 5408242616063297496,
+  "profile": 10580611315948247195,
+  "path": 18050272065782723407,
+  "deps": [],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "debug\\build\\crossbeam-epoch/f1f0edee8b133e0e\\fingerprint\\dep-build-script-build-script-build",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [],
+  "config": 9396254390672932401,
+  "compile_kind": 0
+}

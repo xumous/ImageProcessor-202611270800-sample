@@ -1,0 +1,32 @@
+// resources.rc -- icon + version resource for XuVisionStudio_ASM (??)
+#include <windows.h>
+IDI_APPICON ICON "../../app.ico"
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 16,0,0,1
+ PRODUCTVERSION 16,0,0,1
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x0L
+ FILEOS 0x40004L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404B0"
+        BEGIN
+            VALUE "CompanyName", "??"
+            VALUE "FileDescription", "???? XuVision Studio - x86-64 ASM edition"
+            VALUE "FileVersion", "16.0.0.1"
+            VALUE "InternalName", "XuVisionStudio_ASM"
+            VALUE "OriginalFilename", "XuVisionStudio_ASM.exe"
+            VALUE "ProductName", "XuVision Studio ASM"
+            VALUE "ProductVersion", "16.0.0.1"
+            VALUE "Author", "??"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x804, 1200
+    END
+END
+

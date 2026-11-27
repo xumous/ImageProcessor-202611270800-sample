@@ -1,0 +1,42 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"allocator-api2\", \"default\", \"default-hasher\", \"equivalent\", \"inline-more\", \"raw-entry\"]",
+  "declared_features": "[\"alloc\", \"allocator-api2\", \"core\", \"default\", \"default-hasher\", \"equivalent\", \"inline-more\", \"nightly\", \"raw-entry\", \"rayon\", \"rustc-dep-of-std\", \"rustc-internal-api\", \"serde\"]",
+  "target": 13796197676120832388,
+  "profile": 12717590301794316402,
+  "path": 17567353118624196461,
+  "deps": [
+    [
+      9097969827403099155,
+      "equivalent",
+      false,
+      3012083468866338509
+    ],
+    [
+      9150530836556604396,
+      "allocator_api2",
+      false,
+      13666465333316152738
+    ],
+    [
+      10842263908529601448,
+      "foldhash",
+      false,
+      11282002794243179652
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\hashbrown/8fe4f09f411fd6f7\\fingerprint\\dep-lib-hashbrown",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

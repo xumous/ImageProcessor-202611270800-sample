@@ -1,0 +1,23 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[]",
+  "declared_features": "[\"alloc\", \"default\", \"either\"]",
+  "target": 6209224040855486982,
+  "profile": 5357752595742833493,
+  "path": 4490001392663223888,
+  "deps": [],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\writeable/327b6d10c5dce173\\fingerprint\\dep-lib-writeable",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

@@ -1,0 +1,23 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[]",
+  "declared_features": "[\"nightly\"]",
+  "target": 4712552111018528150,
+  "profile": 12717590301794316402,
+  "path": 12759948432087005576,
+  "deps": [],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\static_assertions/d3868b9099e1c51a\\fingerprint\\dep-lib-static_assertions",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

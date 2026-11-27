@@ -1,0 +1,27 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"egl\", \"glutin_egl_sys\", \"glutin_wgl_sys\", \"libloading\", \"wgl\", \"windows-sys\"]",
+  "declared_features": "[\"default\", \"egl\", \"glutin_egl_sys\", \"glutin_glx_sys\", \"glutin_wgl_sys\", \"glx\", \"libloading\", \"wayland\", \"wayland-sys\", \"wgl\", \"windows-sys\", \"x11\", \"x11-dl\"]",
+  "target": 5408242616063297496,
+  "profile": 16706159572256498396,
+  "path": 13172601179734839214,
+  "deps": [
+    [
+      13574026637917657776,
+      "cfg_aliases",
+      false,
+      2791489463255417446
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "release\\build\\glutin/48ac4f32e543710a\\fingerprint\\dep-build-script-build-script-build",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [],
+  "config": 9396254390672932401,
+  "compile_kind": 0
+}

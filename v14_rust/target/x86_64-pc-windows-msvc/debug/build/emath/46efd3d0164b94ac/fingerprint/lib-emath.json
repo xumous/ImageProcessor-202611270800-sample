@@ -1,0 +1,30 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"bytemuck\"]",
+  "declared_features": "[\"bytemuck\", \"default\", \"document-features\", \"mint\", \"serde\"]",
+  "target": 6499773369868238151,
+  "profile": 7994275156302304303,
+  "path": 2925969931688486935,
+  "deps": [
+    [
+      18075512308826438882,
+      "bytemuck",
+      false,
+      10905016808860423358
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\emath/46efd3d0164b94ac\\fingerprint\\dep-lib-emath",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

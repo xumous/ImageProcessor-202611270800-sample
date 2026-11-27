@@ -1,0 +1,32 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "",
+  "declared_features": "",
+  "target": 0,
+  "profile": 0,
+  "path": 0,
+  "deps": [
+    [
+      15481973119957668846,
+      "build_script_build",
+      false,
+      6960025780674537354
+    ]
+  ],
+  "local": [
+    {
+      "RerunIfChanged": {
+        "output": "x86_64-pc-windows-msvc\\release\\build\\crossbeam-deque/5bf111bb821ecfa4\\run\\stdout",
+        "paths": [
+          "build.rs"
+        ]
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 0,
+  "compile_kind": 0
+}

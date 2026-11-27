@@ -1,0 +1,20 @@
+﻿[1/3] Compiling resources...
+[2/3] Compiling C++ sources (/MT /O2 /DUNICODE /std:c++17)...
+XuCommon.cpp
+XuJson.cpp
+XuParams.cpp
+XuImage.cpp
+XuFilm.cpp
+XuFace.cpp
+XuEngine.cpp
+XuIO.cpp
+XuPresets.cpp
+XuSettings.cpp
+XuTheme.cpp
+XuUi.cpp
+main.cpp
+正在生成代码...
+[3/3] Linking single EXE...
+
+Build finished: build\XuVisionStudio_CPP.exe
+Size: 1237504 bytes

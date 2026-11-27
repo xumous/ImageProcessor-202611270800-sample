@@ -1,0 +1,29 @@
+﻿[02:28:54] === 光影工坊 XuVision Studio Kotlin 版构建开始 ===
+[02:28:54] root=C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v09_kotlin
+[02:28:54] 清理完成，准备编译
+[02:28:54] javac 编译 12 个 Java 引擎文件
+[02:29:01] javac 成功
+[02:29:01] kotlinc 编译 4 个 Kotlin 文件
+[02:29:56] kotlinc 成功
+[02:30:00] jar 完成：C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v09_kotlin\build\jarinput\XuVisionStudio_Kotlin.jar（1921806 字节）
+[02:30:00] jlink 裁剪运行时
+[02:30:18] 运行时就绪：C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v09_kotlin\build\runtime
+[02:30:19] release 目录已组装
+[02:30:19] release 启动器编译成功
+[02:30:20] release 复制到 dist
+[02:30:20] dist 启动器编译成功
+[02:30:20] dist 启动器：C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v09_kotlin\..\..\dist\XuVisionStudio_Kotlin.exe（311808 字节）
+[02:30:20] release 启动器：C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v09_kotlin\..\..\dist\XuVisionStudio_Kotlin_release\XuVisionStudio_Kotlin.exe（311808 字节）
+[02:30:20] runtime 大小：44022558 字节
+[02:30:20] === 构建完成 ===
+
+=== 排错记录（构建/验证过程中实际遇到的问题与修复，徐某留档） ===
+[问题1] PowerShell 5 解析含中文注释的 build.ps1 出现乱码与 UnexpectedToken。原因：.ps1 无 BOM 被按 ANSI 读取。修复：用 UTF8Encoding(true) 写入 BOM；并把 csc 参数改为数组传递，去掉反引号续行。
+[问题2] kotlinc 报 'flag is not supported: -Xmx1200m'。原因：KOTLIN_OPTS 会被 kotlinc.bat 当作编译器参数。修复：改用 JAVA_OPTS=-Xmx1200M -Xms128M。
+[问题3] Kotlin 报 unresolved reference 'TRUE'。原因：Kotlin 的 Boolean 没有 TRUE。修复：putClientProperty 传 true。
+[问题4] 平台声明冲突 setCompare/setPickMode。原因：Kotlin var 属性已生成同名 setter。修复：删除显式 setter，改为属性赋值并在自定义 setter 中 repaint。
+[问题5] 右栏直方图/曲线只占半宽且右对齐。原因：Y 轴 BoxLayout 与最大尺寸组合在本机表现异常。修复：图表容器改为手写 doLayout，并显式设置 preferredSize，确保 width 拉满。
+[问题6] PowerShell CopyFromScreen 截到的窗口缺右侧与状态栏。原因：PowerShell 进程 DPI 不感知，坐标被 Windows 虚拟化。修复：改用 DPI 感知的 PrintWindow 截图工具，截图见 build/gui_kotlin.png 与 docs/assets/main.png。
+[问题7] 首次自检输出相对路径 build\\selftest.jpg 失败。原因：启动器把工作目录设在 release 文件夹内。修复：验证时使用绝对路径，文档中同样给出绝对路径命令。
+[结果] 最终构建与自检全部通过：SELF_TEST_OK 1065x801、16 位 TIFF 5118542 字节、look.cube 970388 字节、GUI 进程存活且 Responding=True。
+

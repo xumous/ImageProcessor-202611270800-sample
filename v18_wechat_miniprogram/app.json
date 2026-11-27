@@ -1,0 +1,15 @@
+{
+  "pages": [
+    "pages/index/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "光影工坊 XuVision Studio",
+    "navigationBarBackgroundColor": "#161d2b",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#10141d",
+    "backgroundTextStyle": "dark"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

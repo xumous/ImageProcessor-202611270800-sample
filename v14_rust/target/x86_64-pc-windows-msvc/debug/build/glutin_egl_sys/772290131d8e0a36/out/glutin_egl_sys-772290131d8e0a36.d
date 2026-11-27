@@ -1,0 +1,11 @@
+C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v14_rust\target\x86_64-pc-windows-msvc\debug\build\glutin_egl_sys/772290131d8e0a36\out\glutin_egl_sys-772290131d8e0a36.d: C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\glutin_egl_sys-0.7.1\src\lib.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\glutin_egl_sys-0.7.1\src\egl.rs C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v14_rust\target\x86_64-pc-windows-msvc\debug\build\glutin_egl_sys/d11194544f302f1a\out/egl_bindings.rs
+
+C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v14_rust\target\x86_64-pc-windows-msvc\debug\build\glutin_egl_sys/772290131d8e0a36\out\libglutin_egl_sys-772290131d8e0a36.rlib: C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\glutin_egl_sys-0.7.1\src\lib.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\glutin_egl_sys-0.7.1\src\egl.rs C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v14_rust\target\x86_64-pc-windows-msvc\debug\build\glutin_egl_sys/d11194544f302f1a\out/egl_bindings.rs
+
+C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v14_rust\target\x86_64-pc-windows-msvc\debug\build\glutin_egl_sys/772290131d8e0a36\out\libglutin_egl_sys-772290131d8e0a36.rmeta: C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\glutin_egl_sys-0.7.1\src\lib.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\glutin_egl_sys-0.7.1\src\egl.rs C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v14_rust\target\x86_64-pc-windows-msvc\debug\build\glutin_egl_sys/d11194544f302f1a\out/egl_bindings.rs
+
+C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\glutin_egl_sys-0.7.1\src\lib.rs:
+C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\glutin_egl_sys-0.7.1\src\egl.rs:
+C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v14_rust\target\x86_64-pc-windows-msvc\debug\build\glutin_egl_sys/d11194544f302f1a\out/egl_bindings.rs:
+
+# env-dep:OUT_DIR=C:\\Users\\Happy\\Pictures\\watermark\\ImageProcessor-202611232146-rewrite\\versions\\v14_rust\\target\\x86_64-pc-windows-msvc\\debug\\build\\glutin_egl_sys/d11194544f302f1a\\out

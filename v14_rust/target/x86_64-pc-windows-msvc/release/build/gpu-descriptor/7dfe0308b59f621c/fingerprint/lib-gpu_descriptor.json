@@ -1,0 +1,42 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"default\", \"std\"]",
+  "declared_features": "[\"default\", \"serde\", \"std\", \"tracing\"]",
+  "target": 14705753850119417580,
+  "profile": 6746928394341769436,
+  "path": 6539149251824413939,
+  "deps": [
+    [
+      8921336173939679069,
+      "hashbrown",
+      false,
+      13423496091470496498
+    ],
+    [
+      12133902194223617100,
+      "gpu_descriptor_types",
+      false,
+      6661930381112813101
+    ],
+    [
+      12567418643760272543,
+      "bitflags",
+      false,
+      4864564145781718401
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\release\\build\\gpu-descriptor/7dfe0308b59f621c\\fingerprint\\dep-lib-gpu_descriptor",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

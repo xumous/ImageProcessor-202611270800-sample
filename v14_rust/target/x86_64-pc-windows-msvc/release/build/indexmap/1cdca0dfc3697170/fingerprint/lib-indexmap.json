@@ -1,0 +1,36 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"default\", \"std\"]",
+  "declared_features": "[\"arbitrary\", \"borsh\", \"default\", \"quickcheck\", \"rayon\", \"serde\", \"std\", \"sval\", \"test_debug\"]",
+  "target": 15738714612577068147,
+  "profile": 9447563879641441980,
+  "path": 11301228451790172770,
+  "deps": [
+    [
+      9097969827403099155,
+      "equivalent",
+      false,
+      9958781096843937690
+    ],
+    [
+      15738940869886091944,
+      "hashbrown",
+      false,
+      6248924588351259554
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\release\\build\\indexmap/1cdca0dfc3697170\\fingerprint\\dep-lib-indexmap",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

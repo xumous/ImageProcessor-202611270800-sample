@@ -1,0 +1,66 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"baked\"]",
+  "declared_features": "[\"alloc\", \"baked\", \"deserialize_bincode_1\", \"deserialize_json\", \"deserialize_postcard_1\", \"export\", \"logging\", \"serde\", \"std\", \"sync\", \"zerotrie\"]",
+  "target": 1329275723409773116,
+  "profile": 1764067671664549800,
+  "path": 10273725147140023932,
+  "deps": [
+    [
+      2247323992886660824,
+      "icu_locale_core",
+      false,
+      12947712570538332220
+    ],
+    [
+      4141433403139016396,
+      "writeable",
+      false,
+      2875053647899782070
+    ],
+    [
+      7165959572538889038,
+      "zerovec",
+      false,
+      4782879769130186661
+    ],
+    [
+      7664967068156160197,
+      "displaydoc",
+      false,
+      1922650620575352675
+    ],
+    [
+      9967924475131658895,
+      "yoke",
+      false,
+      4343485398871034126
+    ],
+    [
+      11680920862259047314,
+      "zerotrie",
+      false,
+      1673941952656966345
+    ],
+    [
+      12481580349051900383,
+      "zerofrom",
+      false,
+      16764593644719062262
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\icu_provider/68376d137d787def\\fingerprint\\dep-lib-icu_provider",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

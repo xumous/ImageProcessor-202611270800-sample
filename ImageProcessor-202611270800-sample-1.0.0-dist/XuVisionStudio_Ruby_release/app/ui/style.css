@@ -1,0 +1,738 @@
+/* 徐某写下这一行：光影工坊 Ruby 版界面样式，八套主题通过 CSS 变量切换 */
+:root { /* 徐某写下这一行：主题变量根 */
+    --bg: #141A24; /* 徐某写下这一行：窗口背景 */
+    --panel: #1C222E; /* 徐某写下这一行：面板 */
+    --panel2: #202836; /* 徐某写下这一行：次级面板 */
+    --text: #E8F0FA; /* 徐某写下这一行：主文字 */
+    --sub: #93A3BA; /* 徐某写下这一行：次要文字 */
+    --accent: #6FB4FF; /* 徐某写下这一行：强调色 */
+    --canvas: #0E1016; /* 徐某写下这一行：画布底 */
+    --line: rgba(255, 255, 255, .08); /* 徐某写下这一行：分隔线 */
+    --glass: rgba(28, 34, 46, .72); /* 徐某写下这一行：玻璃层 */
+    --shadow: 0 18px 40px rgba(0, 0, 0, .35); /* 徐某写下这一行：阴影 */
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* 徐某写下这一行：统一盒模型 */
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+/* 徐某写下这一行：铺满 */
+body { /* 徐某写下这一行：页面 */
+    background: radial-gradient(1200px 600px at 70% -10%, color-mix(in srgb, var(--accent) 18%, transparent), transparent 70%), var(--bg); /* 徐某写下这一行：渐变底 */
+    color: var(--text); /* 徐某写下这一行：文字色 */
+    font: 13px/1.45 "Microsoft YaHei", "Segoe UI", system-ui, sans-serif; /* 徐某写下这一行：雅黑 */
+    overflow: hidden; /* 徐某写下这一行：不滚动 */
+    user-select: none; /* 徐某写下这一行：界面不允许选字 */
+}
+
+button, select, input {
+    font: inherit;
+    color: inherit;
+}
+
+/* 徐某写下这一行：控件继承字体 */
+button { /* 徐某写下这一行：按钮 */
+    background: color-mix(in srgb, var(--panel) 70%, transparent); /* 徐某写下这一行：半透明面板 */
+    border: 1px solid var(--line); /* 徐某写下这一行：细边 */
+    color: var(--text); /* 徐某写下这一行：文字 */
+    border-radius: 8px; /* 徐某写下这一行：圆角 */
+    padding: 6px 11px; /* 徐某写下这一行：内边距 */
+    cursor: pointer; /* 徐某写下这一行：手型 */
+    transition: background .15s, border-color .15s, transform .05s; /* 徐某写下这一行：过渡 */
+}
+
+button:hover {
+    background: color-mix(in srgb, var(--accent) 18%, var(--panel));
+    border-color: color-mix(in srgb, var(--accent) 40%, transparent);
+}
+
+/* 徐某写下这一行：悬停 */
+button:active {
+    transform: translateY(1px);
+}
+
+/* 徐某写下这一行：按下 */
+button.active {
+    background: color-mix(in srgb, var(--accent) 30%, var(--panel));
+    border-color: var(--accent);
+}
+
+/* 徐某写下这一行：激活 */
+select { /* 徐某写下这一行：下拉 */
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 7px; /* 徐某写下这一行：外观 */
+    padding: 4px 6px;
+    color: var(--text); /* 徐某写下这一行：内边距 */
+}
+
+input[type="text"], input[type="number"] { /* 徐某写下这一行：文本框 */
+    background: color-mix(in srgb, var(--canvas) 70%, var(--panel)); /* 徐某写下这一行：底色 */
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    padding: 5px 8px;
+    width: 100%; /* 徐某写下这一行：外观 */
+    color: var(--text);
+    outline: none; /* 徐某写下这一行：文字 */
+}
+
+input[type="range"] { /* 徐某写下这一行：滑块 */
+    -webkit-appearance: none;
+    width: 100%;
+    height: 18px;
+    background: transparent; /* 徐某写下这一行：透明轨道 */
+}
+
+input[type="range"]::-webkit-slider-runnable-track { /* 徐某写下这一行：轨道 */
+    height: 4px;
+    border-radius: 3px; /* 徐某写下这一行：细轨 */
+    background: linear-gradient(90deg, color-mix(in srgb, var(--accent) 55%, var(--panel)), color-mix(in srgb, var(--text) 12%, transparent)); /* 徐某写下这一行：渐变 */
+}
+
+input[type="range"]::-webkit-slider-thumb { /* 徐某写下这一行：滑块头 */
+    -webkit-appearance: none;
+    width: 13px;
+    height: 13px;
+    margin-top: -5px; /* 徐某写下这一行：尺寸 */
+    border-radius: 50%;
+    background: var(--accent);
+    border: 2px solid var(--panel); /* 徐某写下这一行：颜色 */
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 20%, transparent); /* 徐某写下这一行：光晕 */
+}
+
+#app {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* 徐某写下这一行：纵向布局 */
+#titlebar { /* 徐某写下这一行：标题栏 */
+    height: 38px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 0 12px; /* 徐某写下这一行：布局 */
+    background: var(--glass);
+    backdrop-filter: blur(18px);
+    border-bottom: 1px solid var(--line); /* 徐某写下这一行：玻璃 */
+    -webkit-app-region: drag; /* 徐某写下这一行：可拖动 */
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+    letter-spacing: .3px;
+}
+
+/* 徐某写下这一行：品牌 */
+.logo {
+    color: var(--accent);
+    font-size: 17px;
+}
+
+/* 徐某写下这一行：标志 */
+.badge {
+    font-size: 10px;
+    padding: 1px 6px;
+    border-radius: 20px;
+    background: color-mix(in srgb, var(--accent) 24%, transparent);
+    color: var(--accent);
+}
+
+/* 徐某写下这一行：版本标签 */
+#menubar {
+    display: flex;
+    gap: 2px;
+    -webkit-app-region: no-drag;
+}
+
+/* 徐某写下这一行：菜单 */
+.menu {
+    padding: 5px 9px;
+    border-radius: 6px;
+    color: var(--sub);
+    cursor: pointer;
+}
+
+/* 徐某写下这一行：菜单项 */
+.menu:hover {
+    background: color-mix(in srgb, var(--text) 8%, transparent);
+    color: var(--text);
+}
+
+/* 徐某写下这一行：悬停 */
+.win-title {
+    margin-left: auto;
+    color: var(--sub);
+    font-size: 12px;
+}
+
+/* 徐某写下这一行：作者 */
+#toolbar { /* 徐某写下这一行：工具栏 */
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 7px 10px; /* 徐某写下这一行：布局 */
+    background: var(--glass);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line); /* 徐某写下这一行：玻璃 */
+}
+
+#toolbar .sep {
+    width: 1px;
+    height: 20px;
+    background: var(--line);
+    margin: 0 5px;
+}
+
+/* 徐某写下这一行：分隔 */
+#toolbar .spacer {
+    flex: 1;
+}
+
+/* 徐某写下这一行：占位 */
+.theme-label {
+    color: var(--sub);
+    font-size: 12px;
+}
+
+/* 徐某写下这一行：主题标签 */
+#main {
+    flex: 1;
+    display: flex;
+    min-height: 0;
+    padding: 8px;
+    gap: 8px;
+}
+
+/* 徐某写下这一行：主体 */
+#left { /* 徐某写下这一行：左栏 */
+    width: 400px;
+    min-width: 340px;
+    display: flex;
+    flex-direction: column; /* 徐某写下这一行：固定宽 */
+    background: var(--glass);
+    backdrop-filter: blur(18px);
+    border: 1px solid var(--line); /* 徐某写下这一行：玻璃 */
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    overflow: hidden; /* 徐某写下这一行：圆角阴影 */
+}
+
+#tabbar { /* 徐某写下这一行：页签栏 */
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1px; /* 徐某写下这一行：五列 */
+    background: var(--line);
+    padding: 1px; /* 徐某写下这一行：细缝 */
+}
+
+#tabbar button {
+    border-radius: 0;
+    border: none;
+    background: var(--panel);
+    padding: 8px 2px;
+    font-size: 12px;
+    color: var(--sub);
+}
+
+/* 徐某写下这一行：页签 */
+#tabbar button.active {
+    color: var(--accent);
+    background: var(--panel2);
+    box-shadow: inset 0 -2px 0 var(--accent);
+}
+
+/* 徐某写下这一行：选中 */
+#controls {
+    flex: 1;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 8px 10px 20px;
+    scrollbar-width: thin;
+}
+
+/* 徐某写下这一行：滚动区 */
+#controls::-webkit-scrollbar {
+    width: 8px;
+}
+
+/* 徐某写下这一行：滚动条 */
+#controls::-webkit-scrollbar-thumb {
+    background: color-mix(in srgb, var(--text) 18%, transparent);
+    border-radius: 6px;
+}
+
+/* 徐某写下这一行：滑块 */
+.section {
+    margin: 14px 2px 4px;
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: .5px;
+}
+
+/* 徐某写下这一行：分组标题 */
+.hint {
+    color: var(--sub);
+    font-size: 11px;
+    margin: 4px 2px 8px;
+    line-height: 1.5;
+}
+
+/* 徐某写下这一行：提示 */
+.row {
+    margin: 5px 2px 7px;
+}
+
+/* 徐某写下这一行：控件行 */
+.row .top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+}
+
+/* 徐某写下这一行：标题行 */
+.row .name {
+    color: var(--text);
+    font-size: 12px;
+}
+
+/* 徐某写下这一行：名称 */
+.row .val {
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 11px;
+    font-variant-numeric: tabular-nums;
+}
+
+/* 徐某写下这一行：数值 */
+.row .sub {
+    color: var(--sub);
+    font-size: 10px;
+}
+
+/* 徐某写下这一行：辅助 */
+.check {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 6px 2px;
+}
+
+/* 徐某写下这一行：开关 */
+.check input {
+    accent-color: var(--accent);
+    width: 15px;
+    height: 15px;
+}
+
+/* 徐某写下这一行：复选框 */
+.control-btn {
+    width: 100%;
+    text-align: left;
+    margin: 4px 0;
+}
+
+/* 徐某写下这一行：动作按钮 */
+.entry-label {
+    color: var(--text);
+    font-size: 12px;
+    margin: 8px 2px 2px;
+}
+
+/* 徐某写下这一行：输入标题 */
+.list {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 5px 0;
+}
+
+/* 徐某写下这一行：列表 */
+.list .item {
+    padding: 6px 9px;
+    color: var(--sub);
+    cursor: pointer;
+    border-bottom: 1px solid var(--line);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* 徐某写下这一行：项 */
+.list .item:last-child {
+    border-bottom: none;
+}
+
+/* 徐某写下这一行：最后一项 */
+.list .item:hover, .list .item.active {
+    background: color-mix(in srgb, var(--accent) 18%, transparent);
+    color: var(--text);
+}
+
+/* 徐某写下这一行：悬停 */
+.info-box {
+    color: var(--sub);
+    font-size: 12px;
+    line-height: 1.7;
+    white-space: pre-wrap;
+    word-break: break-all;
+}
+
+/* 徐某写下这一行：信息 */
+#center {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* 徐某写下这一行：中栏 */
+#viewer-wrap { /* 徐某写下这一行：查看器 */
+    position: relative;
+    flex: 1;
+    min-height: 0;
+    border-radius: 14px;
+    overflow: hidden; /* 徐某写下这一行：圆角 */
+    background: radial-gradient(800px 400px at 50% 0%, #1b2030, var(--canvas)); /* 徐某写下这一行：暗房底 */
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow); /* 徐某写下这一行：边框 */
+}
+
+#viewer {
+    width: 100%;
+    height: 100%;
+    display: block;
+    cursor: grab;
+}
+
+/* 徐某写下这一行：画布 */
+#viewer:active {
+    cursor: grabbing;
+}
+
+/* 徐某写下这一行：拖动 */
+#viewer-hint {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #7f8aa0;
+    font-size: 14px;
+    pointer-events: none;
+}
+
+/* 徐某写下这一行：提示 */
+#spinner {
+    position: absolute;
+    top: 14px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 5px 14px;
+    border-radius: 20px;
+    background: rgba(0, 0, 0, .55);
+    color: #fff;
+    font-size: 12px;
+    backdrop-filter: blur(8px);
+}
+
+/* 徐某写下这一行：渲染提示 */
+.hidden {
+    display: none !important;
+}
+
+/* 徐某写下这一行：隐藏 */
+#viewer-tools {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px;
+    border-radius: 10px;
+    background: rgba(8, 10, 16, .62);
+    backdrop-filter: blur(10px);
+}
+
+/* 徐某写下这一行：缩放条 */
+#viewer-tools button {
+    padding: 3px 8px;
+    font-size: 12px;
+}
+
+/* 徐某写下这一行：小按钮 */
+#zoom-label {
+    color: var(--sub);
+    font-size: 11px;
+    min-width: 42px;
+    text-align: center;
+}
+
+/* 徐某写下这一行：缩放值 */
+#filmstrip {
+    height: 92px;
+    display: flex;
+    gap: 7px;
+    overflow-x: auto;
+    padding: 6px;
+    background: var(--glass);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+}
+
+/* 徐某写下这一行：胶片条 */
+.thumb {
+    flex: 0 0 auto;
+    width: 98px;
+    height: 78px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 2px solid transparent;
+    background: #0a0c10;
+    cursor: pointer;
+    position: relative;
+}
+
+/* 徐某写下这一行：缩略图 */
+.thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* 徐某写下这一行：图 */
+.thumb.active {
+    border-color: var(--accent);
+}
+
+/* 徐某写下这一行：选中 */
+.thumb .cap {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    font-size: 9px;
+    padding: 2px 4px;
+    background: rgba(0, 0, 0, .55);
+    color: #cfd6e4;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* 徐某写下这一行：文件名 */
+#right {
+    width: 300px;
+    min-width: 260px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 10px;
+    background: var(--glass);
+    backdrop-filter: blur(18px);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+}
+
+/* 徐某写下这一行：右栏 */
+.panel-title {
+    color: var(--sub);
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin: 2px 2px 0;
+}
+
+/* 徐某写下这一行：面板标题 */
+#histogram {
+    width: 100%;
+    height: 118px;
+    background: color-mix(in srgb, var(--canvas) 55%, transparent);
+    border: 1px solid var(--line);
+    border-radius: 9px;
+}
+
+/* 徐某写下这一行：直方图 */
+#channel-bar {
+    display: flex;
+    gap: 4px;
+}
+
+/* 徐某写下这一行：通道条 */
+#channel-bar button {
+    flex: 1;
+    padding: 3px 0;
+    font-size: 11px;
+}
+
+/* 徐某写下这一行：通道按钮 */
+#curve {
+    width: 100%;
+    height: 210px;
+    background: color-mix(in srgb, var(--canvas) 55%, transparent);
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    cursor: crosshair;
+}
+
+/* 徐某写下这一行：曲线画布 */
+#info {
+    flex: 1;
+    overflow-y: auto;
+    color: var(--sub);
+    font-size: 11.5px;
+    line-height: 1.7;
+    white-space: pre-wrap;
+    word-break: break-all;
+    padding: 2px;
+}
+
+/* 徐某写下这一行：信息 */
+#statusbar {
+    height: 26px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 12px;
+    color: var(--sub);
+    font-size: 11.5px;
+    background: var(--glass);
+    border-top: 1px solid var(--line);
+}
+
+/* 徐某写下这一行：状态栏 */
+#status-text {
+    color: var(--accent);
+}
+
+/* 徐某写下这一行：状态文字 */
+/* 徐某写下这一行：模态 */
+#modal-root {
+    position: fixed;
+    inset: 0;
+    background: rgba(4, 6, 10, .55);
+    backdrop-filter: blur(5px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 50;
+}
+
+/* 徐某写下这一行：遮罩 */
+.modal {
+    width: min(760px, 92vw);
+    max-height: 86vh;
+    overflow: auto;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, .55);
+    padding: 18px 20px;
+}
+
+/* 徐某写下这一行：对话框 */
+.modal h2 {
+    margin: 0 0 10px;
+    font-size: 17px;
+    color: var(--text);
+}
+
+/* 徐某写下这一行：标题 */
+.modal h3 {
+    margin: 16px 0 6px;
+    font-size: 13px;
+    color: var(--accent);
+}
+
+/* 徐某写下这一行：分组 */
+.modal .grid {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 8px 12px;
+    align-items: center;
+}
+
+/* 徐某写下这一行：表单 */
+.modal .bar {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 18px;
+}
+
+/* 徐某写下这一行：按钮行 */
+.modal .primary {
+    background: var(--accent);
+    color: #06101c;
+    border-color: transparent;
+    font-weight: 700;
+}
+
+/* 徐某写下这一行：主按钮 */
+.modal .muted {
+    color: var(--sub);
+    font-size: 11.5px;
+    line-height: 1.7;
+}
+
+/* 徐某写下这一行：说明 */
+.modal table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+}
+
+/* 徐某写下这一行：表格 */
+.modal td {
+    padding: 5px 8px;
+    border-bottom: 1px solid var(--line);
+    color: var(--sub);
+}
+
+/* 徐某写下这一行：单元 */
+.modal td:first-child {
+    color: var(--text);
+    width: 200px;
+}
+
+/* 徐某写下这一行：第一列 */
+textarea {
+    width: 100%;
+    min-height: 80px;
+    background: var(--canvas);
+    color: var(--text);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 8px;
+}
+
+/* 徐某写下这一行：文本域 */
+@media (max-width: 1200px) {
+    /* 徐某写下这一行：窄屏适配 */
+    #left {
+        width: 340px;
+    }
+
+    /* 徐某写下这一行：左栏 */
+    #right {
+        width: 260px;
+    }
+
+    /* 徐某写下这一行：右栏 */
+}

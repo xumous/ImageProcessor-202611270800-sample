@@ -1,0 +1,1 @@
+SELF_TEST_OK .\build\final_selftest16.tif 1065x801

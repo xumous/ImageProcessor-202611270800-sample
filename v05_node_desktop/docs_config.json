@@ -1,0 +1,51 @@
+{
+  "title": "光影工坊 XuVision Studio — Node / Electron 桌面版",
+  "title_en": "XuVision Studio — Node / Electron Desktop Edition",
+  "title_ja": "光影工坊 XuVision Studio — Node / Electron デスクトップ版",
+  "title_fr": "XuVision Studio — Édition bureau Node / Electron",
+  "title_ko": "XuVision Studio — Node / Electron 데스크톱 에디션",
+  "title_de": "XuVision Studio — Node-/Electron-Desktop-Edition",
+  "title_ru": "XuVision Studio — настольная версия Node / Electron",
+  "tech": "Node.js 24 / Electron 33 / Chromium / Canvas 2D",
+  "exe": "XuVisionStudio_Node.exe",
+  "tagline": "静态单文件专业图像处理器 · 使用、构建与发布手册",
+  "tagline_en": "Single-file professional image processor — usage, build and release manual",
+  "caption": "主界面：工具栏、10 个页签、画布、直方图、曲线与信息面板",
+  "caption_en": "Main window: toolbar, ten tabs, canvas, histogram, curves and info",
+  "assets_dir": "docs/assets",
+  "build": [
+    "$env:ELECTRON_MIRROR='https://npmmirror.com/mirrors/electron/'",
+    "$env:ELECTRON_BUILDER_BINARIES_MIRROR='https://npmmirror.com/mirrors/electron-builder-binaries/'",
+    "npm install --registry=https://registry.npmmirror.com",
+    "npm run build",
+    "# 输出：release\\XuVisionStudio_Node.exe（portable 单文件，约 90 MB）"
+  ],
+  "verify": [
+    "node selftest.js --self-test .\\sample.png .\\out.jpg",
+    "node selftest.js --lut-test .\\look.cube",
+    ".\\release\\XuVisionStudio_Node.exe",
+    "# 便携 EXE 双击即可运行，无需安装 Node/Electron"
+  ],
+  "config_notes": [
+    "设置与参数：%APPDATA%\\xuvisionstudio-node\\xu_settings（渲染进程 localStorage）与 xu_params。",
+    "日志：%APPDATA%\\xuvisionstudio-node\\logs\\xu_vision.log。",
+    "用户预设保存在 localStorage 的 xu_presets；内置 8 个预设随程序发布。",
+    "主题、预览长边、撤销层数与最近文件持久化。"
+  ],
+  "dirs": [
+    "v05_node_desktop/",
+    "├─ package.json               Electron/electron-builder 配置（portable 单文件）",
+    "├─ main.js                    主进程：窗口、文件对话框、落盘、日志",
+    "├─ preload.js                 安全桥（只暴露文件能力）",
+    "├─ core.js                    全部像素算法 + 15 胶片 + 7 相纸 + 8 预设",
+    "├─ selftest.js                无界面自检 / LUT 烘焙（jpeg-js + pngjs）",
+    "├─ renderer/index.html        主界面结构",
+    "├─ renderer/styles.css        8 套主题与三栏布局",
+    "├─ renderer/app.js            界面逻辑：参数、渲染、曲线、撤销、批量、导出",
+    "├─ docs/assets/main.png       实际运行截图",
+    "├─ docs/assets/arch.png       模块与调用关系图",
+    "└─ README*.md/.docx/.ppt(x)   七语文档"
+  ],
+  "notes": "本版用 Electron 承载界面，像素算法全部由手写 JavaScript 完成（与微信小程序版共用同一套 core.js），不依赖 OpenCV/ImageMagick。electron-builder 的 portable 目标生成单个 EXE，双击即用，不需要安装 Node 或 Electron。自检与 LUT 命令已实际执行并通过（SELF_TEST_OK / LUT_TEST_OK）。受浏览器内存限制，导出默认按原始尺寸；超大图（>8000 像素长边）建议先缩小预览再导出。",
+  "notes_en": "Electron hosts the UI; every pixel algorithm is hand-written JavaScript (shared core.js with the Mini Program edition), with no OpenCV/ImageMagick. electron-builder's portable target produces one EXE that runs without installing Node or Electron. Self-test and LUT commands were executed and passed (SELF_TEST_OK / LUT_TEST_OK). Due to browser memory limits, export uses the original size by default; for very large images (>8000 px long edge) tune on a reduced preview first."
+}

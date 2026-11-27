@@ -1,0 +1,39 @@
+﻿==== XuVision Studio Cangjie build 2026-11-24T08:51:12 ====
+SDK: C:\cangjie
+COMMAND: C:\cangjie\bin\cjc.exe -O2 --static -Woff unused -Woff deprecated C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v19_cangjie\src\main.cj C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v19_cangjie\src\xu_common.cj C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v19_cangjie\src\xu_params.cj C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v19_cangjie\src\xu_image.cj C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v19_cangjie\src\xu_ops.cj C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v19_cangjie\src\xu_ops_color.cj C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v19_cangjie\src\xu_film.cj C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v19_cangjie\src\xu_engine.cj C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v19_cangjie\src\xu_ui.cj C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v19_cangjie\src\xu_page.cj -L C:\Windows\System32 -l gdiplus -o C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v19_cangjie\build\XuVisionStudio_Cangjie.exe
+EXITCODE: 0
+Cangjie Compiler: 1.2.1 (cjnative)
+Target: x86_64-w64-mingw32
+PRODUCT: C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v19_cangjie\build\XuVisionStudio_Cangjie.exe 28697600 bytes
+COPIED: C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\dist\XuVisionStudio_Cangjie.exe
+SELFTEST: SELF_TEST_OK C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v19_cangjie\build\selftest.png 800 x 600
+SELFTEST_EXIT: 0
+
+==== 排错记录（徐某）====
+[1] 无仓颉 SDK：从 cangjie-lang.cn 下载页对应的 CSDN devpress 接口取得
+    cangjie-sdk-windows-x64-1.2.1.zip（262,901,725 字节），解压到 C:\cangjie；
+    envsetup.bat 设置 CANGJIE_HOME/PATH 后 cjc --version 正常。
+[2] cjc 默认 -O0：800×600 完整胶片管线需 8.7 秒；改为 -O2 后同图约 250 ms，
+    单步白平衡 6 ms、胶片 62 ms。构建脚本因此固定 -O2。
+[3] 仓颉 foreign func 必须在 unsafe 块内调用；CPointer 不支持下标，只能
+    ptr + offset 后 read/write；LibC.malloc 需泛型参数与命名参数 count:。
+[4] GDI+ 无导入库：链接参数使用 -L C:\Windows\System32 -l gdiplus，实测可解析
+    GdiplusStartup/GdipCreateBitmapFromFile/GdipSaveImageToFile 等符号。
+[5] noiseHash 使用 UInt32 乘法触发 OverflowException：改为 Int64 乘法后逐次
+    & 0xFFFFFFFF 截断，既确定又不会溢出。
+[6] JSON 序列化转义顺序错误：先写转义再冲刷普通片段，导致 Windows 路径中的
+    反斜杠被搬到前面（versions\v03 → \versions）；改为先冲刷片段再写转义。
+[7] jsonEscape 曾逐字节 String.fromUtf8，中文产生 Invalid utf8 byte sequence；
+    改为按片段整段转换。
+[8] 仓颉 1.2.1 String 没有 find/trim：自写 indexOfChar 与 trimAsciiExt。
+[9] std.fs 无目录遍历接口：listImageFiles 改用 PowerShell Get-ChildItem | 
+    Out-File -Encoding utf8，并跳过 UTF-8 BOM；已实测列出并打开同目录图片。
+[10] 文字水印传入 UTF-8 字节数导致 GDI+ 读出乱码方框：改为 wideLength 计算
+     UTF-16 字符数，水印文字实测完整无乱码。
+[11] ICO 规格最大 256×256：saveIco 先等比缩到 256 再写 PNG 条目，PIL 可正常打开。
+[12] PowerShell 5 读取无 BOM 的 UTF-8 脚本会把中文当 ANSI，导致 build.ps1
+     解析失败；脚本已保存为 UTF-8 with BOM。
+[13] Playwright 连续整页截图在 4 核/3GB 机器上偶发 GPU 进程退出：加
+     --disable-gpu，并把多页截图拆成独立会话后稳定。
+[14] 静态链接：cjc --static 后 EXE 在仅含 C:\Windows\System32 的 PATH 下
+     仍可运行 --self-test/--lut-test，确认零运行库依赖。

@@ -1,0 +1,55 @@
+{
+  "title": "光影工坊 XuVision Studio — C# / .NET 10 WinForms 版",
+  "title_en": "XuVision Studio — C# / .NET 10 WinForms Edition",
+  "title_ja": "光影工坊 XuVision Studio — C# / .NET 10 WinForms 版",
+  "title_fr": "XuVision Studio — Édition C# / .NET 10 WinForms",
+  "title_ko": "XuVision Studio — C# / .NET 10 WinForms 에디션",
+  "title_de": "XuVision Studio — C#/.NET-10-WinForms-Edition",
+  "title_ru": "XuVision Studio — версия C# / .NET 10 WinForms",
+  "tech": "C# 13 / .NET 10 / WinForms / GDI+",
+  "exe": "XuVisionStudio_CSharp.exe",
+  "tagline": "静态单文件专业图像处理器 · 使用、构建与发布手册",
+  "tagline_en": "Single-file professional image processor — usage, build and release manual",
+  "caption": "主界面：左侧 10 个参数页签、中央查看器与胶片条、右侧直方图与曲线",
+  "caption_en": "Main window: ten parameter tabs on the left, viewer and filmstrip in the center, histogram and curves on the right",
+  "assets_dir": "docs/assets",
+  "build": [
+    "dotnet build -c Release",
+    "dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:EnableCompressionInSingleFile=true -o publish",
+    "# 输出：publish\\XuVisionStudio_CSharp.exe（约 52.7 MB，自包含单文件）"
+  ],
+  "verify": [
+    "Get-Item .\\publish\\XuVisionStudio_CSharp.exe | Select-Object Name,Length",
+    ".\\publish\\XuVisionStudio_CSharp.exe --self-test .\\sample.jpg .\\out.jpg",
+    ".\\publish\\XuVisionStudio_CSharp.exe --self-test .\\sample.jpg .\\out16.tif --16bit",
+    ".\\publish\\XuVisionStudio_CSharp.exe --lut-test .\\look.cube"
+  ],
+  "config_notes": [
+    "设置与最近文件：%APPDATA%\\XuMou Studio\\XuVisionStudio\\settings.json",
+    "用户预设：%APPDATA%\\XuMou Studio\\XuVisionStudio\\presets\\*.json（含 author=徐某）",
+    "日志：%USERPROFILE%\\XuVisionStudio\\logs\\xu_vision.log（未处理异常会追加记录）",
+    "内置 8 套主题与 8 个预设随程序编译；撤销层数、预览长边、线程数、窗口几何均可持久化。"
+  ],
+  "dirs": [
+    "v07_csharp_winforms/",
+    "├─ XuVision.CSharp.csproj   工程文件（单文件发布配置、图标、嵌入资源）",
+    "├─ Program.cs                入口：GUI / --self-test / --lut-test",
+    "├─ XuMath.cs                 公共数学：钳制/插值/色彩空间/HSV/噪声",
+    "├─ XuParams.cs               参数表、曲线数学、JSON 序列化",
+    "├─ XuBitmap.cs               位图容器、缩放/旋转/裁剪/保存/混合",
+    "├─ XuRaw.cs                  RAW 内嵌最大 JPEG 预览提取",
+    "├─ XuImageOps.cs             全部手写像素算子 + 直方图",
+    "├─ XuFilm.cs                 15 款胶片 + 7 款相纸资料与渲染",
+    "├─ XuEngine.cs               渲染流水线、水印、人脸、LUT、16 位 TIFF",
+    "├─ XuPresets.cs              内置/用户预设的保存、删除、导入、导出",
+    "├─ XuWidgets.cs              直方图、曲线编辑器、查看器、胶片条、滑块行",
+    "├─ XuMainForm.cs             主窗口：10 页签、撤销、渲染调度、导入导出",
+    "├─ XuDialogs.cs              关于/设置/导出/批量 + 设置持久化",
+    "├─ docs/assets/              main.png 与 arch.png（文档配图）",
+    "├─ README*.md               七语 Markdown 文档",
+    "├─ README*.docx             七语 Word 文档",
+    "└─ README*.ppt(x)           七语 PPT 文档"
+  ],
+  "notes": "本版使用 .NET 10 自包含单文件发布：目标机器无需安装 .NET 运行时，双击 EXE 即可运行。界面完全由代码构建（不使用设计器），像素算法全部手写，不依赖 OpenCV/ImageMagick。RAW 解码采用“常规解码 → 内嵌最大 JPEG 预览”的兜底策略；能接入 LibRaw 的版本可获得完整 RAW 解码。自检与 LUT 命令已在本机实际执行并通过（SELF_TEST_OK / LUT_TEST_OK）。",
+  "notes_en": "This edition uses .NET 10 self-contained single-file publishing: no .NET runtime is needed on the target machine. The UI is built entirely in code (no designer) and all pixel algorithms are hand-written without OpenCV/ImageMagick. RAW uses a fallback chain (normal decode → largest embedded JPEG preview); editions that can link LibRaw get full RAW decoding. The self-test and LUT commands were actually executed and passed on this machine (SELF_TEST_OK / LUT_TEST_OK)."
+}

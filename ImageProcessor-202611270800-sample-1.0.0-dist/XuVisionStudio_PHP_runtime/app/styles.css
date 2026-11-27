@@ -1,0 +1,1264 @@
+/* =============================================================================
+   styles.css —— 光影工坊 XuVision Studio（PHP 版）的全部样式
+   作者：徐某
+   说明：8 套主题全部用 CSS 变量实现，玻璃感靠 backdrop-filter + 半透明背景。
+         徐某把“暗房工作台 + 查看器 + 直方图曲线”三栏结构写得尽量接近 C# 原版，
+         同时保证在 1366×768 到 4K 之间都能用。
+   ============================================================================= */
+
+/* ------------------------------ 主题变量 ---------------------------------- */
+
+/* 午夜深玻璃（默认）：深蓝底、冷光强调。 */
+:root, body[data-theme="glass-dark"] { /* 徐某最常用的夜间主题 */
+    --bg0: #0b1018; /* 最底层 */
+    --bg1: #121a26; /* 次底层 */
+    --bg2: #182233; /* 面板 */
+    --panel: rgba(24, 34, 51, 0.72); /* 玻璃面板 */
+    --panel-strong: rgba(20, 29, 44, 0.92); /* 不透明面板 */
+    --field: rgba(8, 13, 21, 0.55); /* 输入框 */
+    --text: #e8f0fb; /* 主文字 */
+    --muted: #9db0c8; /* 次文字 */
+    --accent: #79b8ff; /* 强调蓝 */
+    --accent2: #f4c678; /* 强调金 */
+    --border: rgba(148, 180, 220, 0.22); /* 边框 */
+    --shadow: 0 18px 46px rgba(0, 0, 0, 0.45); /* 阴影 */
+    --blur: 18px; /* 模糊半径 */
+    --radius: 16px; /* 圆角 */
+    --grid: rgba(148, 180, 220, 0.12); /* 网格 */
+}
+
+/* 透明浅玻璃：白底冷灰。 */
+body[data-theme="glass-light"] { /* 白天用的浅色玻璃 */
+    --bg0: #e9eef6;
+    --bg1: #f4f7fc;
+    --bg2: #ffffff; /* 底色 */
+    --panel: rgba(255, 255, 255, 0.66);
+    --panel-strong: rgba(255, 255, 255, 0.9); /* 面板 */
+    --field: rgba(240, 245, 252, 0.9); /* 输入框 */
+    --text: #17202e;
+    --muted: #5c6b80; /* 文字 */
+    --accent: #2f7fe0;
+    --accent2: #c98a2e; /* 强调 */
+    --border: rgba(60, 90, 130, 0.18);
+    --shadow: 0 18px 46px rgba(40, 70, 110, 0.18); /* 边框/阴影 */
+    --grid: rgba(60, 90, 130, 0.12); /* 网格 */
+}
+
+/* 简约浅玻璃：更白、更平。 */
+body[data-theme="simple-light"] { /* 简约浅玻璃 */
+    --bg0: #f5f6f8;
+    --bg1: #fbfbfd;
+    --bg2: #ffffff; /* 底色 */
+    --panel: rgba(255, 255, 255, 0.8);
+    --panel-strong: #ffffff; /* 面板 */
+    --field: #f0f1f4; /* 输入框 */
+    --text: #1c1f24;
+    --muted: #6a7280; /* 文字 */
+    --accent: #4a6cf7;
+    --accent2: #d08b3a; /* 强调 */
+    --border: rgba(28, 31, 36, 0.12);
+    --shadow: 0 12px 30px rgba(28, 31, 36, 0.12); /* 边框/阴影 */
+    --grid: rgba(28, 31, 36, 0.09); /* 网格 */
+}
+
+/* 玫瑰晨光：暖粉。 */
+body[data-theme="rose"] { /* 玫瑰晨光 */
+    --bg0: #2a1720;
+    --bg1: #38202c;
+    --bg2: #452838; /* 底色 */
+    --panel: rgba(60, 34, 47, 0.72);
+    --panel-strong: rgba(48, 27, 38, 0.94); /* 面板 */
+    --field: rgba(30, 16, 23, 0.6); /* 输入框 */
+    --text: #ffeaf1;
+    --muted: #d7a9bb; /* 文字 */
+    --accent: #ff9db8;
+    --accent2: #ffd36e; /* 强调 */
+    --border: rgba(255, 190, 210, 0.22);
+    --shadow: 0 18px 46px rgba(20, 8, 14, 0.5); /* 边框/阴影 */
+    --grid: rgba(255, 190, 210, 0.12); /* 网格 */
+}
+
+/* 森林翡翠：深绿。 */
+body[data-theme="forest"] { /* 森林翡翠 */
+    --bg0: #08170f;
+    --bg1: #0e2318;
+    --bg2: #143020; /* 底色 */
+    --panel: rgba(20, 48, 32, 0.72);
+    --panel-strong: rgba(14, 35, 24, 0.94); /* 面板 */
+    --field: rgba(6, 18, 12, 0.6); /* 输入框 */
+    --text: #e4f7ea;
+    --muted: #a3c9b3; /* 文字 */
+    --accent: #68d99a;
+    --accent2: #f0d37a; /* 强调 */
+    --border: rgba(150, 220, 180, 0.2);
+    --shadow: 0 18px 46px rgba(0, 10, 6, 0.55); /* 边框/阴影 */
+    --grid: rgba(150, 220, 180, 0.12); /* 网格 */
+}
+
+/* 极简纯白：高对比黑白。 */
+body[data-theme="pure-white"] { /* 极简纯白 */
+    --bg0: #ffffff;
+    --bg1: #ffffff;
+    --bg2: #ffffff; /* 全白 */
+    --panel: #ffffff;
+    --panel-strong: #ffffff; /* 面板 */
+    --field: #f4f4f5; /* 输入框 */
+    --text: #111111;
+    --muted: #666666; /* 文字 */
+    --accent: #111111;
+    --accent2: #b8860b; /* 强调 */
+    --border: rgba(0, 0, 0, 0.14);
+    --shadow: 0 8px 22px rgba(0, 0, 0, 0.08); /* 边框/阴影 */
+    --blur: 0px;
+    --radius: 10px; /* 无模糊、小圆角 */
+    --grid: rgba(0, 0, 0, 0.08); /* 网格 */
+}
+
+/* 极简深空：纯黑。 */
+body[data-theme="deep-space"] { /* 极简深空 */
+    --bg0: #000000;
+    --bg1: #060606;
+    --bg2: #0d0d0d; /* 全黑 */
+    --panel: #0d0d0d;
+    --panel-strong: #0d0d0d; /* 面板 */
+    --field: #161616; /* 输入框 */
+    --text: #f2f2f2;
+    --muted: #8a8a8a; /* 文字 */
+    --accent: #ffffff;
+    --accent2: #ffb84d; /* 强调 */
+    --border: rgba(255, 255, 255, 0.16);
+    --shadow: 0 10px 26px rgba(0, 0, 0, 0.7); /* 边框/阴影 */
+    --blur: 0px;
+    --radius: 10px; /* 无模糊 */
+    --grid: rgba(255, 255, 255, 0.1); /* 网格 */
+}
+
+/* 蓝紫霓虹：赛博。 */
+body[data-theme="neon"] { /* 蓝紫霓虹 */
+    --bg0: #07030f;
+    --bg1: #100722;
+    --bg2: #180b33; /* 底色 */
+    --panel: rgba(28, 12, 58, 0.72);
+    --panel-strong: rgba(20, 8, 44, 0.94); /* 面板 */
+    --field: rgba(8, 3, 20, 0.65); /* 输入框 */
+    --text: #f0e9ff;
+    --muted: #b9a4e6; /* 文字 */
+    --accent: #b37cff;
+    --accent2: #52f2ff; /* 强调 */
+    --border: rgba(180, 140, 255, 0.26);
+    --shadow: 0 18px 46px rgba(4, 0, 14, 0.65); /* 边框/阴影 */
+    --grid: rgba(180, 140, 255, 0.13); /* 网格 */
+}
+
+/* ------------------------------ 基础布局 ---------------------------------- */
+
+* {
+    box-sizing: border-box;
+}
+
+/* 统一盒模型 */
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+/* 撑满 */
+body { /* 页面主体 */
+    font-family: "Microsoft YaHei UI", "Microsoft YaHei", "Segoe UI", system-ui, sans-serif; /* 中文优先 */
+    color: var(--text); /* 主文字 */
+    background: radial-gradient(1200px 700px at 15% -10%, color-mix(in srgb, var(--accent) 22%, transparent), transparent 60%), /* 顶部光晕 */ radial-gradient(900px 600px at 110% 20%, color-mix(in srgb, var(--accent2) 14%, transparent), transparent 55%), /* 右上光晕 */ linear-gradient(160deg, var(--bg0), var(--bg1) 60%, var(--bg0)); /* 底色渐变 */
+    overflow: hidden; /* 不出现页面滚动条 */
+    font-size: 13px; /* 基准字号 */
+}
+
+/* 整个应用纵向布局。 */
+#app {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* 纵向 */
+
+/* 玻璃面板通用类。 */
+.glass { /* 玻璃 */
+    background: var(--panel); /* 半透明 */
+    border: 1px solid var(--border); /* 细边 */
+    border-radius: var(--radius); /* 圆角 */
+    box-shadow: var(--shadow); /* 阴影 */
+    backdrop-filter: blur(var(--blur)) saturate(1.15); /* 背景模糊 */
+    -webkit-backdrop-filter: blur(var(--blur)) saturate(1.15); /* Safari 兼容 */
+}
+
+/* 弹簧。 */
+.grow {
+    flex: 1;
+}
+
+/* 占满剩余 */
+
+/* ------------------------------ 标题栏与工具栏 ---------------------------- */
+
+.titlebar { /* 自绘标题栏 */
+    display: flex;
+    align-items: center;
+    gap: 18px; /* 横向 */
+    padding: 10px 16px 8px; /* 内边距 */
+    background: linear-gradient(90deg, color-mix(in srgb, var(--panel-strong) 90%, transparent), transparent); /* 渐变 */
+    border-bottom: 1px solid var(--border); /* 下边线 */
+    user-select: none; /* 不选中 */
+}
+
+.brand {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* 品牌 */
+.logo {
+    color: var(--accent2);
+    font-size: 18px;
+}
+
+/* 标志 */
+.brand-main {
+    font-size: 17px;
+}
+
+/* 中文名 */
+.brand-sub {
+    font-size: 11px;
+    color: var(--muted);
+    font-weight: 500;
+}
+
+/* 英文名 */
+.topmenu {
+    display: flex;
+    gap: 4px;
+}
+
+/* 菜单 */
+.menu-btn { /* 菜单按钮 */
+    border: 0;
+    background: transparent;
+    color: var(--muted); /* 透明 */
+    padding: 6px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 12.5px; /* 尺寸 */
+}
+
+.menu-btn:hover {
+    background: color-mix(in srgb, var(--accent) 16%, transparent);
+    color: var(--text);
+}
+
+/* 悬停 */
+.win-note {
+    margin-left: auto;
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 0.5px;
+}
+
+/* 右侧说明 */
+
+.toolbar { /* 工具栏 */
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap; /* 横向 */
+    padding: 8px 12px; /* 内边距 */
+    border-bottom: 1px solid var(--border); /* 下边线 */
+    background: color-mix(in srgb, var(--panel-strong) 72%, transparent); /* 背景 */
+}
+
+.tb { /* 工具按钮 */
+    border: 1px solid var(--border);
+    background: color-mix(in srgb, var(--panel-strong) 65%, transparent); /* 底 */
+    color: var(--text);
+    border-radius: 9px;
+    padding: 6px 11px;
+    cursor: pointer; /* 尺寸 */
+    font-size: 12.5px;
+    transition: transform .08s ease, background .15s ease, border-color .15s ease; /* 过渡 */
+    white-space: nowrap; /* 不换行 */
+}
+
+.tb:hover {
+    border-color: color-mix(in srgb, var(--accent) 60%, var(--border));
+    background: color-mix(in srgb, var(--accent) 16%, var(--panel-strong));
+}
+
+/* 悬停 */
+.tb:active {
+    transform: translateY(1px);
+}
+
+/* 按下 */
+.tb.primary {
+    background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 78%, #000), color-mix(in srgb, var(--accent) 55%, #000));
+    border-color: transparent;
+    color: #06101f;
+    font-weight: 700;
+}
+
+/* 主按钮 */
+body[data-theme="glass-light"] .tb.primary, body[data-theme="simple-light"] .tb.primary, body[data-theme="pure-white"] .tb.primary {
+    color: #fff;
+}
+
+/* 浅色主题文字 */
+.tb.toggle.on {
+    background: color-mix(in srgb, var(--accent2) 35%, var(--panel-strong));
+    border-color: var(--accent2);
+}
+
+/* 开关态 */
+.tb:disabled {
+    opacity: .4;
+    cursor: not-allowed;
+}
+
+/* 禁用 */
+.sep {
+    width: 1px;
+    height: 22px;
+    background: var(--border);
+    margin: 0 4px;
+}
+
+/* 分隔线 */
+.theme-pick {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* 主题 */
+
+/* ------------------------------ 三栏工作区 -------------------------------- */
+
+.workspace { /* 工作区 */
+    flex: 1;
+    min-height: 0; /* 允许内部滚动 */
+    display: grid;
+    grid-template-columns: 360px minmax(0, 1fr) 400px; /* 三栏 */
+    gap: 10px;
+    padding: 10px 12px 8px; /* 间距 */
+}
+
+.left {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    overflow: hidden;
+}
+
+/* 左栏 */
+.center {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    gap: 8px;
+}
+
+/* 中栏 */
+.right {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    gap: 10px;
+    overflow: auto;
+}
+
+/* 右栏 */
+
+/* 页签。 */
+.tabs { /* 页签条 */
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    padding: 8px 8px 6px; /* 排布 */
+    border-bottom: 1px solid var(--border); /* 下边线 */
+}
+
+.tab { /* 单个页签 */
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--muted); /* 默认 */
+    padding: 5px 9px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 12px; /* 尺寸 */
+}
+
+.tab:hover {
+    color: var(--text);
+    background: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
+/* 悬停 */
+.tab.on {
+    color: var(--text);
+    background: color-mix(in srgb, var(--accent) 22%, transparent);
+    border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+}
+
+/* 选中 */
+
+/* 参数面板。 */
+.panels {
+    flex: 1;
+    overflow: auto;
+    padding: 10px 12px 24px;
+    scrollbar-width: thin;
+    scrollbar-color: var(--border) transparent;
+}
+
+/* 滚动 */
+.panel {
+    display: none;
+}
+
+/* 默认隐藏 */
+.panel.on {
+    display: block;
+    animation: fadeIn .16s ease;
+}
+
+/* 显示 */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(3px);
+    }
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+/* 淡入 */
+
+.section {
+    margin-bottom: 16px;
+}
+
+/* 分组 */
+.section h4 {
+    margin: 4px 0 8px;
+    font-size: 12.5px;
+    color: var(--accent);
+    letter-spacing: .5px;
+}
+
+/* 分组标题 */
+.section .sub {
+    color: var(--muted);
+    font-size: 11px;
+    margin: -4px 0 8px;
+}
+
+/* 说明 */
+
+/* 滑块行。 */
+.row {
+    display: grid;
+    grid-template-columns: 96px minmax(0, 1fr) 58px;
+    gap: 8px;
+    align-items: center;
+    margin: 5px 0;
+}
+
+/* 三列 */
+.row > label {
+    color: var(--muted);
+    font-size: 12px;
+    text-align: right;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* 标签 */
+.row input[type="range"] {
+    width: 100%;
+    accent-color: var(--accent);
+    height: 16px;
+}
+
+/* 滑块 */
+.row .val {
+    font-variant-numeric: tabular-nums;
+    color: var(--text);
+    font-size: 11.5px;
+    text-align: right;
+}
+
+/* 数值 */
+.row input[type="number"], .row input[type="text"], .row select { /* 数字输入 */
+    width: 100%;
+    background: var(--field);
+    color: var(--text);
+    border: 1px solid var(--border); /* 外观 */
+    border-radius: 7px;
+    padding: 4px 6px;
+    font-size: 12px;
+    outline: none; /* 尺寸 */
+}
+
+.row input[type="number"]:focus, .row input[type="text"]:focus, .row select:focus {
+    border-color: var(--accent);
+}
+
+/* 聚焦 */
+.row.wide {
+    grid-template-columns: 96px minmax(0, 1fr);
+}
+
+/* 宽行 */
+.check-line {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--muted);
+    font-size: 12px;
+    margin: 6px 0;
+    cursor: pointer;
+}
+
+/* 复选行 */
+.check-line input {
+    accent-color: var(--accent);
+}
+
+/* 复选 */
+.dual {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+}
+
+/* 双列 */
+
+/* 胶片卡片。 */
+.card-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+}
+
+/* 两列 */
+.stock-card { /* 胶片/相纸卡片 */
+    border: 1px solid var(--border);
+    background: var(--field);
+    color: var(--text); /* 外观 */
+    border-radius: 9px;
+    padding: 7px 8px;
+    cursor: pointer;
+    text-align: left; /* 尺寸 */
+    transition: border-color .15s ease, background .15s ease, transform .08s ease; /* 过渡 */
+}
+
+.stock-card:hover {
+    border-color: color-mix(in srgb, var(--accent) 55%, var(--border));
+    transform: translateY(-1px);
+}
+
+/* 悬停 */
+.stock-card.on {
+    border-color: var(--accent2);
+    background: color-mix(in srgb, var(--accent2) 16%, var(--field));
+}
+
+/* 选中 */
+.stock-card b {
+    display: block;
+    font-size: 11.5px;
+}
+
+/* 名称 */
+.stock-card small {
+    display: block;
+    color: var(--muted);
+    font-size: 10px;
+    margin-top: 2px;
+}
+
+/* 分组 */
+
+/* 预设卡片。 */
+.preset-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+/* 纵向 */
+.preset-item { /* 预设项 */
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 8px; /* 排布 */
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: var(--field); /* 外观 */
+}
+
+.preset-item .name {
+    flex: 1;
+    font-size: 12px;
+}
+
+/* 名称 */
+.preset-item .tag {
+    color: var(--muted);
+    font-size: 10px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 1px 6px;
+}
+
+/* 标签 */
+.preset-item button {
+    border: 0;
+    background: transparent;
+    color: var(--muted);
+    cursor: pointer;
+    font-size: 11px;
+    padding: 2px 5px;
+    border-radius: 5px;
+}
+
+/* 小按钮 */
+.preset-item button:hover {
+    background: color-mix(in srgb, var(--accent) 18%, transparent);
+    color: var(--text);
+}
+
+/* 悬停 */
+
+/* 导入页。 */
+.dropzone { /* 拖放区 */
+    border: 1.5px dashed color-mix(in srgb, var(--accent) 45%, var(--border));
+    border-radius: 12px; /* 虚线 */
+    padding: 22px 12px;
+    text-align: center;
+    color: var(--muted);
+    background: var(--field); /* 外观 */
+    margin-bottom: 12px;
+}
+
+.dropzone.drag {
+    border-color: var(--accent2);
+    background: color-mix(in srgb, var(--accent2) 14%, var(--field));
+}
+
+/* 拖入 */
+.dropzone b {
+    display: block;
+    color: var(--text);
+    margin-bottom: 4px;
+}
+
+/* 标题 */
+.recent-list {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+/* 最近文件 */
+.recent-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 11.5px;
+    color: var(--muted);
+    padding: 4px 6px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* 行 */
+.recent-item:hover {
+    background: color-mix(in srgb, var(--accent) 12%, transparent);
+    color: var(--text);
+}
+
+/* 悬停 */
+
+/* ------------------------------ 查看器 ------------------------------------ */
+
+.viewer { /* 查看器 */
+    position: relative;
+    flex: 1;
+    min-height: 0;
+    overflow: hidden; /* 填满 */
+    border: 1px solid var(--border);
+    border-radius: var(--radius); /* 外观 */
+    background: linear-gradient(45deg, color-mix(in srgb, var(--bg2) 80%, #000) 25%, transparent 25%, transparent 75%, color-mix(in srgb, var(--bg2) 80%, #000) 75%) 0 0 / 28px 28px, /* 棋盘格 */ linear-gradient(45deg, color-mix(in srgb, var(--bg2) 80%, #000) 25%, transparent 25%, transparent 75%, color-mix(in srgb, var(--bg2) 80%, #000) 75%) 14px 14px / 28px 28px, var(--bg0); /* 棋盘格 */
+    box-shadow: inset 0 0 60px rgba(0, 0, 0, .25); /* 内阴影 */
+}
+
+#view {
+    width: 100%;
+    height: 100%;
+    display: block;
+    cursor: grab;
+}
+
+/* 画布 */
+#view.dragging {
+    cursor: grabbing;
+}
+
+/* 拖拽中 */
+#view.picking {
+    cursor: crosshair;
+}
+
+/* 吸管 */
+.empty {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-align: center;
+    color: var(--muted);
+    pointer-events: none;
+}
+
+/* 空状态 */
+.empty button {
+    pointer-events: auto;
+}
+
+/* 按钮可点 */
+.empty h2 {
+    margin: 2px 0;
+    color: var(--text);
+    font-size: 18px;
+}
+
+/* 标题 */
+.empty p {
+    margin: 0;
+    max-width: 460px;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* 说明 */
+.empty-ring {
+    font-size: 48px;
+    color: color-mix(in srgb, var(--accent) 70%, var(--muted));
+}
+
+/* 图标 */
+.viewer-hud {
+    position: absolute;
+    left: 10px;
+    bottom: 10px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding: 4px 9px;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--panel-strong) 70%, transparent);
+    border: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 11px;
+    pointer-events: none;
+}
+
+/* HUD */
+.viewer-hud span:nth-child(1) {
+    color: var(--accent2);
+    font-weight: 700;
+}
+
+/* 缩放高亮 */
+.face-overlay {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+/* 人脸框 */
+
+/* 胶片条。 */
+.filmstrip {
+    height: 104px;
+    display: flex;
+    gap: 8px;
+    padding: 7px 8px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--panel);
+    backdrop-filter: blur(var(--blur));
+    flex-shrink: 0;
+}
+
+/* 容器 */
+.film-nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    width: 62px;
+    flex-shrink: 0;
+}
+
+/* 上一张/下一张 */
+.film-nav button {
+    width: 40px;
+    height: 26px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--field);
+    color: var(--text);
+    cursor: pointer;
+    font-size: 16px;
+    line-height: 1;
+}
+
+/* 按钮 */
+.film-nav button:hover {
+    border-color: var(--accent);
+}
+
+/* 悬停 */
+.film-nav span {
+    color: var(--muted);
+    font-size: 10.5px;
+}
+
+/* 数量 */
+.film-thumbs {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 2px;
+    flex: 1;
+}
+
+/* 缩略图 */
+.thumb {
+    position: relative;
+    flex: 0 0 auto;
+    width: 104px;
+    height: 84px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 2px solid transparent;
+    cursor: pointer;
+    background: var(--field);
+}
+
+/* 缩略图 */
+.thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* 图 */
+.thumb.on {
+    border-color: var(--accent2);
+    box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent2) 30%, transparent);
+}
+
+/* 选中 */
+.thumb .cap {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 2px 5px;
+    font-size: 9.5px;
+    color: #fff;
+    background: linear-gradient(transparent, rgba(0, 0, 0, .72));
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* 文件名 */
+
+/* ------------------------------ 右侧卡片 -------------------------------- */
+
+.card {
+    padding: 10px 12px 12px;
+}
+
+/* 卡片 */
+.card h3 {
+    margin: 0 0 8px;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* 标题 */
+.card h3 small {
+    color: var(--muted);
+    font-weight: 400;
+    font-size: 10.5px;
+}
+
+/* 小字 */
+#hist {
+    width: 100%;
+    height: 130px;
+    display: block;
+    border-radius: 8px;
+    background: var(--field);
+    border: 1px solid var(--border);
+}
+
+/* 直方图 */
+#curve {
+    width: 100%;
+    aspect-ratio: 1 / 0.78;
+    display: block;
+    border-radius: 8px;
+    background: var(--field);
+    border: 1px solid var(--border);
+    touch-action: none;
+}
+
+/* 曲线 */
+.curve-channels {
+    display: flex;
+    gap: 3px;
+}
+
+/* 通道按钮 */
+.curve-channels button {
+    border: 1px solid var(--border);
+    background: transparent;
+    color: var(--muted);
+    border-radius: 6px;
+    font-size: 10.5px;
+    padding: 2px 6px;
+    cursor: pointer;
+}
+
+/* 按钮 */
+.curve-channels button.on {
+    color: var(--text);
+    border-color: var(--accent2);
+    background: color-mix(in srgb, var(--accent2) 18%, transparent);
+}
+
+/* 选中 */
+.info {
+    font-size: 11.5px;
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+/* 信息 */
+.info b {
+    color: var(--text);
+    font-weight: 600;
+}
+
+/* 强调 */
+.info .kv {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    border-bottom: 1px dashed var(--border);
+    padding: 3px 0;
+}
+
+/* 键值 */
+.info .kv:last-child {
+    border-bottom: 0;
+}
+
+/* 最后一行 */
+
+/* ------------------------------ 状态栏 ---------------------------------- */
+
+.statusbar {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 5px 14px 7px;
+    color: var(--muted);
+    font-size: 11px;
+    border-top: 1px solid var(--border);
+}
+
+/* 状态栏 */
+.statusbar .grow {
+    flex: 1;
+}
+
+/* 弹簧 */
+#st-time {
+    color: var(--accent2);
+}
+
+/* 耗时高亮 */
+
+/* ------------------------------ 弹窗 ------------------------------------ */
+
+.modal {
+    position: fixed;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, .42);
+    backdrop-filter: blur(3px);
+    z-index: 50;
+}
+
+/* 遮罩 */
+.modal.on {
+    display: flex;
+}
+
+/* 显示 */
+.modal-box {
+    width: min(560px, 92vw);
+    max-height: 88vh;
+    overflow: auto;
+    padding: 18px 20px;
+}
+
+/* 弹窗 */
+.modal-box.wide-box {
+    width: min(760px, 94vw);
+}
+
+/* 宽弹窗 */
+.modal-box h2 {
+    margin: 0 0 12px;
+    font-size: 17px;
+}
+
+/* 标题 */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 12px;
+}
+
+/* 表单 */
+.form-grid label {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    color: var(--muted);
+    font-size: 11.5px;
+}
+
+/* 标签 */
+.form-grid label.wide {
+    grid-column: 1 / -1;
+}
+
+/* 宽字段 */
+.form-grid input, .form-grid select {
+    background: var(--field);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 6px 8px;
+    font-size: 12px;
+    outline: none;
+}
+
+/* 输入 */
+.form-grid input:focus, .form-grid select:focus {
+    border-color: var(--accent);
+}
+
+/* 聚焦 */
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+/* 按钮排 */
+.hint {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.6;
+    margin: 10px 0 0;
+}
+
+/* 提示 */
+.batch-list {
+    max-height: 180px;
+    overflow: auto;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 6px 8px;
+    margin-top: 10px;
+    background: var(--field);
+}
+
+/* 批处理列表 */
+.batch-list label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 11.5px;
+    color: var(--muted);
+    padding: 3px 0;
+}
+
+/* 行 */
+.batch-list input {
+    accent-color: var(--accent);
+}
+
+/* 复选 */
+.progress {
+    height: 8px;
+    border-radius: 999px;
+    background: var(--field);
+    border: 1px solid var(--border);
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+/* 进度条 */
+.progress > div {
+    height: 100%;
+    width: 0;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    transition: width .2s ease;
+}
+
+/* 进度 */
+.batch-log {
+    max-height: 150px;
+    overflow: auto;
+    background: var(--field);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 8px;
+    font-size: 11px;
+    color: var(--muted);
+    line-height: 1.5;
+    white-space: pre-wrap;
+}
+
+/* 日志 */
+#about-env {
+    background: var(--field);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px;
+    font-size: 11px;
+    color: var(--muted);
+    white-space: pre-wrap;
+}
+
+/* 环境 */
+
+/* 轻提示。 */
+.toast {
+    position: fixed;
+    left: 50%;
+    bottom: 34px;
+    transform: translate(-50%, 20px);
+    opacity: 0;
+    pointer-events: none;
+    background: var(--panel-strong);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 8px 16px;
+    font-size: 12px;
+    box-shadow: var(--shadow);
+    transition: opacity .2s ease, transform .2s ease;
+    z-index: 80;
+    max-width: 80vw;
+}
+
+/* 提示 */
+.toast.on {
+    opacity: 1;
+    transform: translate(-50%, 0);
+}
+
+/* 显示 */
+
+/* 滚动条。 */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+/* 尺寸 */
+::-webkit-scrollbar-thumb {
+    background: color-mix(in srgb, var(--muted) 35%, transparent);
+    border-radius: 999px;
+}
+
+/* 滑块 */
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+/* 轨道 */
+
+/* 窄屏适配：右栏放到下面。 */
+@media (max-width: 1280px) {
+    /* 窄屏 */
+    .workspace {
+        grid-template-columns: 320px minmax(0, 1fr) 340px;
+    }
+
+    /* 收窄 */
+}
+
+@media (max-width: 1080px) {
+    /* 更窄 */
+    .workspace {
+        grid-template-columns: 300px minmax(0, 1fr);
+        grid-template-rows: minmax(0, 1fr) 260px;
+    }
+
+    /* 两栏 */
+    .right {
+        grid-column: 1 / -1;
+        flex-direction: row;
+    }
+
+    /* 右栏横排 */
+    .right .card {
+        flex: 1;
+        min-width: 0;
+    }
+
+    /* 等宽 */
+}

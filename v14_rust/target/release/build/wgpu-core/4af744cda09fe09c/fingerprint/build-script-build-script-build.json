@@ -1,0 +1,27 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"gles\", \"indirect-validation\", \"metal\", \"raw-window-handle\", \"vulkan\", \"wgsl\"]",
+  "declared_features": "[\"api_log_info\", \"counters\", \"dx12\", \"fragile-send-sync-non-atomic-wasm\", \"gles\", \"glsl\", \"indirect-validation\", \"metal\", \"observe_locks\", \"raw-window-handle\", \"renderdoc\", \"replay\", \"resource_log_info\", \"serde\", \"spirv\", \"strict_asserts\", \"trace\", \"vulkan\", \"wgsl\"]",
+  "target": 5408242616063297496,
+  "profile": 10377246394021959311,
+  "path": 16929243635388332088,
+  "deps": [
+    [
+      13574026637917657776,
+      "cfg_aliases",
+      false,
+      2791489463255417446
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "release\\build\\wgpu-core/4af744cda09fe09c\\fingerprint\\dep-build-script-build-script-build",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [],
+  "config": 9396254390672932401,
+  "compile_kind": 0
+}

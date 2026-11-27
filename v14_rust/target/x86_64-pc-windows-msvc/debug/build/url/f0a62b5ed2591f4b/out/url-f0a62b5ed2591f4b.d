@@ -1,0 +1,11 @@
+C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v14_rust\target\x86_64-pc-windows-msvc\debug\build\url/f0a62b5ed2591f4b\out\url-f0a62b5ed2591f4b.d: C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\url-2.5.9\src\lib.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\url-2.5.9\src\host.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\url-2.5.9\src\origin.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\url-2.5.9\src\parser.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\url-2.5.9\src\path_segments.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\url-2.5.9\src\slicing.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\url-2.5.9\src\quirks.rs
+
+C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v14_rust\target\x86_64-pc-windows-msvc\debug\build\url/f0a62b5ed2591f4b\out\liburl-f0a62b5ed2591f4b.rmeta: C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\url-2.5.9\src\lib.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\url-2.5.9\src\host.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\url-2.5.9\src\origin.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\url-2.5.9\src\parser.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\url-2.5.9\src\path_segments.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\url-2.5.9\src\slicing.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\url-2.5.9\src\quirks.rs
+
+C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\url-2.5.9\src\lib.rs:
+C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\url-2.5.9\src\host.rs:
+C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\url-2.5.9\src\origin.rs:
+C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\url-2.5.9\src\parser.rs:
+C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\url-2.5.9\src\path_segments.rs:
+C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\url-2.5.9\src\slicing.rs:
+C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\url-2.5.9\src\quirks.rs:

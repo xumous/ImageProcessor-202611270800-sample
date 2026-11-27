@@ -1,0 +1,126 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"gles\", \"indirect-validation\", \"metal\", \"raw-window-handle\", \"vulkan\", \"wgsl\"]",
+  "declared_features": "[\"api_log_info\", \"counters\", \"dx12\", \"fragile-send-sync-non-atomic-wasm\", \"gles\", \"glsl\", \"indirect-validation\", \"metal\", \"observe_locks\", \"raw-window-handle\", \"renderdoc\", \"replay\", \"resource_log_info\", \"serde\", \"spirv\", \"strict_asserts\", \"trace\", \"vulkan\", \"wgsl\"]",
+  "target": 17575577272908099887,
+  "profile": 10030033340898793951,
+  "path": 8092176664607360104,
+  "deps": [
+    [
+      826480799056633171,
+      "document_features",
+      false,
+      17524142872397178257
+    ],
+    [
+      1692157595206373268,
+      "hal",
+      false,
+      3541410194377580001
+    ],
+    [
+      1957009224993739128,
+      "thiserror",
+      false,
+      14387969810069237904
+    ],
+    [
+      4143744114649553716,
+      "raw_window_handle",
+      false,
+      16682666694732761517
+    ],
+    [
+      5692597712387868707,
+      "bit_vec",
+      false,
+      7962350415245895504
+    ],
+    [
+      5855319743879205494,
+      "once_cell",
+      false,
+      12499051302384046072
+    ],
+    [
+      6408345821384398079,
+      "build_script_build",
+      false,
+      8198790365002354343
+    ],
+    [
+      7264839661287455353,
+      "log",
+      false,
+      2085984711863119385
+    ],
+    [
+      9132473481688748731,
+      "naga",
+      false,
+      10260219315929319749
+    ],
+    [
+      12459942763388630573,
+      "parking_lot",
+      false,
+      14651973737009558897
+    ],
+    [
+      12567418643760272543,
+      "bitflags",
+      false,
+      14573160795339381788
+    ],
+    [
+      12709606592881891852,
+      "smallvec",
+      false,
+      10051014535946956674
+    ],
+    [
+      13086846001212542748,
+      "profiling",
+      false,
+      1400463924069488759
+    ],
+    [
+      13762942353775062607,
+      "arrayvec",
+      false,
+      8874429098777150510
+    ],
+    [
+      16055916053474393816,
+      "rustc_hash",
+      false,
+      1724652358682397318
+    ],
+    [
+      17706819432424391687,
+      "wgt",
+      false,
+      3940860258098774066
+    ],
+    [
+      17847581527163928910,
+      "indexmap",
+      false,
+      6783009646853512371
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\wgpu-core/22ec57dc2861328d\\fingerprint\\dep-lib-wgpu_core",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

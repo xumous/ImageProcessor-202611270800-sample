@@ -1,0 +1,27 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[]",
+  "declared_features": "[]",
+  "target": 8622573395090798477,
+  "profile": 16706159572256498396,
+  "path": 17749792766777308652,
+  "deps": [
+    [
+      4891955779658748086,
+      "build_script_build",
+      false,
+      7102271858708079573
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "release\\build\\khronos_api/6c2cab5df84c0385\\fingerprint\\dep-lib-khronos_api",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [],
+  "config": 9396254390672932401,
+  "compile_kind": 0
+}

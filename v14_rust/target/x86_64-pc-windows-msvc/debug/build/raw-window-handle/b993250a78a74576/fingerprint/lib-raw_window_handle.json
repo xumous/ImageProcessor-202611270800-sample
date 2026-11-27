@@ -1,0 +1,23 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"alloc\", \"std\"]",
+  "declared_features": "[\"alloc\", \"std\", \"wasm-bindgen\", \"wasm-bindgen-0-2\"]",
+  "target": 10454692504300247140,
+  "profile": 9807709284459815652,
+  "path": 14760137240612356792,
+  "deps": [],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\raw-window-handle/b993250a78a74576\\fingerprint\\dep-lib-raw_window_handle",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

@@ -1,0 +1,39 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[]",
+  "declared_features": "[]",
+  "target": 6216210811039475267,
+  "profile": 11926785003450549200,
+  "path": 6676835796090677879,
+  "deps": [
+    [
+      8949245912927223590,
+      "quote",
+      false,
+      11989974473538521734
+    ],
+    [
+      10190449710562616856,
+      "syn",
+      false,
+      4721216560482736911
+    ],
+    [
+      16346726298725429545,
+      "proc_macro2",
+      false,
+      3273297363344457763
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "debug\\build\\thiserror-impl/585b74c463932767\\fingerprint\\dep-lib-thiserror_impl",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [],
+  "config": 9396254390672932401,
+  "compile_kind": 0
+}

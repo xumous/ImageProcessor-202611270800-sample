@@ -1,0 +1,33 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "",
+  "declared_features": "",
+  "target": 0,
+  "profile": 0,
+  "path": 0,
+  "deps": [
+    [
+      9537991286360038893,
+      "build_script_build",
+      false,
+      15406467057537808947
+    ]
+  ],
+  "local": [
+    {
+      "RerunIfChanged": {
+        "output": "x86_64-pc-windows-msvc\\debug\\build\\zerocopy/c13b5ea0b9b3960a\\run\\stdout",
+        "paths": [
+          "build.rs",
+          "Cargo.toml"
+        ]
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 0,
+  "compile_kind": 0
+}

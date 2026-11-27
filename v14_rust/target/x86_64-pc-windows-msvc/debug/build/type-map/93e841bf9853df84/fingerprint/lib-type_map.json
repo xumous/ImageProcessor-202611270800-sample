@@ -1,0 +1,30 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[]",
+  "declared_features": "[]",
+  "target": 422708433958764157,
+  "profile": 9807709284459815652,
+  "path": 12886051315211643416,
+  "deps": [
+    [
+      5793233592449580592,
+      "rustc_hash",
+      false,
+      17552849798548699159
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\type-map/93e841bf9853df84\\fingerprint\\dep-lib-type_map",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

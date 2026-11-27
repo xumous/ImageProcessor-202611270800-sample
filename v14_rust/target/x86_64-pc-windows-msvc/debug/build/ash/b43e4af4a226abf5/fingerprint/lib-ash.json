@@ -1,0 +1,36 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"debug\", \"default\", \"libloading\", \"loaded\", \"std\"]",
+  "declared_features": "[\"debug\", \"default\", \"libloading\", \"linked\", \"loaded\", \"std\"]",
+  "target": 1269530474027709196,
+  "profile": 9807709284459815652,
+  "path": 16515322568236929341,
+  "deps": [
+    [
+      7883780462905440460,
+      "libloading",
+      false,
+      6552335949017339168
+    ],
+    [
+      17752156114211970456,
+      "build_script_build",
+      false,
+      4981188833860133721
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\ash/b43e4af4a226abf5\\fingerprint\\dep-lib-ash",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

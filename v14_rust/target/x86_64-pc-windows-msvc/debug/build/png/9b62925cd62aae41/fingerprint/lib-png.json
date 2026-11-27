@@ -1,0 +1,54 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[]",
+  "declared_features": "[\"benchmarks\", \"unstable\", \"zlib-rs\"]",
+  "target": 12046889002252286887,
+  "profile": 11240024260922546312,
+  "path": 5972054459365206371,
+  "deps": [
+    [
+      1351049240346719129,
+      "crc32fast",
+      false,
+      17749691475180895070
+    ],
+    [
+      3389776682256874761,
+      "fdeflate",
+      false,
+      12046319035443781556
+    ],
+    [
+      7636735136738807108,
+      "miniz_oxide",
+      false,
+      14258471456295981682
+    ],
+    [
+      12567418643760272543,
+      "bitflags",
+      false,
+      17187948986360075341
+    ],
+    [
+      16451031974877080987,
+      "flate2",
+      false,
+      15848154069374303761
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\png/9b62925cd62aae41\\fingerprint\\dep-lib-png",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

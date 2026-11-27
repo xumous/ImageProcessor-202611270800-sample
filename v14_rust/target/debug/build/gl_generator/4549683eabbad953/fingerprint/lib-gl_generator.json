@@ -1,0 +1,39 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[]",
+  "declared_features": "[\"unstable_generator_utils\"]",
+  "target": 15798113755487949458,
+  "profile": 11926785003450549200,
+  "path": 8553202398967350407,
+  "deps": [
+    [
+      4891955779658748086,
+      "khronos_api",
+      false,
+      16799487050326784736
+    ],
+    [
+      7264839661287455353,
+      "log",
+      false,
+      867493516424451846
+    ],
+    [
+      16405965418965363768,
+      "xml",
+      false,
+      17687276845796870507
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "debug\\build\\gl_generator/4549683eabbad953\\fingerprint\\dep-lib-gl_generator",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [],
+  "config": 9396254390672932401,
+  "compile_kind": 0
+}

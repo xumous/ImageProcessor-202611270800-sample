@@ -1,0 +1,36 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"default\", \"std\"]",
+  "declared_features": "[\"counters\", \"default\", \"fragile-send-sync-non-atomic-wasm\", \"serde\", \"std\", \"strict_asserts\"]",
+  "target": 9610300806511847649,
+  "profile": 1449917908718511939,
+  "path": 4519293871689200068,
+  "deps": [
+    [
+      7264839661287455353,
+      "log",
+      false,
+      16278634269631499123
+    ],
+    [
+      12567418643760272543,
+      "bitflags",
+      false,
+      4864564145781718401
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\release\\build\\wgpu-types/1865e25c2719cd50\\fingerprint\\dep-lib-wgpu_types",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

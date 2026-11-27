@@ -1,0 +1,90 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"bmp\", \"gif\", \"ico\", \"jpeg\", \"png\", \"pnm\", \"tga\", \"tiff\", \"webp\"]",
+  "declared_features": "[\"avif\", \"avif-native\", \"benchmarks\", \"bmp\", \"color_quant\", \"dds\", \"default\", \"default-formats\", \"exr\", \"ff\", \"gif\", \"hdr\", \"ico\", \"jpeg\", \"nasm\", \"png\", \"pnm\", \"qoi\", \"rayon\", \"serde\", \"tga\", \"tiff\", \"webp\"]",
+  "target": 3139000442475943257,
+  "profile": 12717590301794316402,
+  "path": 3917648546338768782,
+  "deps": [
+    [
+      419313190564582857,
+      "tiff",
+      false,
+      7468556877845192650
+    ],
+    [
+      1823399657867702949,
+      "png",
+      false,
+      14719194532434264689
+    ],
+    [
+      1828211726489847390,
+      "byteorder_lite",
+      false,
+      9299736097398189346
+    ],
+    [
+      2104269445578163193,
+      "zune_core",
+      false,
+      9936547010827760935
+    ],
+    [
+      5157631553186200874,
+      "num_traits",
+      false,
+      11190938942396815929
+    ],
+    [
+      5423494231174967039,
+      "gif",
+      false,
+      4319286017067782359
+    ],
+    [
+      9611671303330848560,
+      "zune_jpeg",
+      false,
+      8491390571855680887
+    ],
+    [
+      10364361269602410603,
+      "moxcms",
+      false,
+      13689577811983027797
+    ],
+    [
+      16661785802515163922,
+      "image_webp",
+      false,
+      10381491023049597284
+    ],
+    [
+      18075512308826438882,
+      "bytemuck",
+      false,
+      13804121220305667220
+    ],
+    [
+      18370424882373179248,
+      "color_quant",
+      false,
+      102426704854177155
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\image/ba53c7b983f88d6f\\fingerprint\\dep-lib-image",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

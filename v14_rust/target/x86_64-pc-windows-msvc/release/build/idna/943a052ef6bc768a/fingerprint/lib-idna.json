@@ -1,0 +1,42 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"alloc\", \"compiled_data\", \"std\"]",
+  "declared_features": "[\"alloc\", \"compiled_data\", \"default\", \"std\"]",
+  "target": 2602963282308965300,
+  "profile": 6746928394341769436,
+  "path": 12677010474475282826,
+  "deps": [
+    [
+      9300050984335437028,
+      "utf8_iter",
+      false,
+      404846016868429750
+    ],
+    [
+      12709606592881891852,
+      "smallvec",
+      false,
+      9557621898842279410
+    ],
+    [
+      14746133296817838026,
+      "idna_adapter",
+      false,
+      13371876396675493263
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\release\\build\\idna/943a052ef6bc768a\\fingerprint\\dep-lib-idna",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

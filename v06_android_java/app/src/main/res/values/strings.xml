@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 徐某把应用对外的文字集中收在这只小抽屉里，改名字时不必翻遍 Java。 -->
+<resources>                                                     <!-- 徐某打开资源根节点 -->
+    <string name="app_name">光影工坊 XuVision Studio</string>   <!-- 徐某给桌面图标起的中英混排名字，一眼能认出是暗房工坊 -->
+    <string name="app_short">XuVision</string>                  <!-- 徐某留一个短名，给通知或窄屏标题用 -->
+    <string name="author">徐某</string>                         <!-- 徐某把自己的署名写进资源，关于页随时可取 -->
+    <string name="open_image">打开图片</string>                 <!-- 徐某给打开按钮的提示 -->
+    <string name="export_image">导出到相册</string>             <!-- 徐某给导出按钮的提示 -->
+    <string name="batch">批处理</string>                        <!-- 徐某给批量队列入口的短名 -->
+    <string name="undo">撤销</string>                           <!-- 徐某给撤销按钮的短名 -->
+    <string name="redo">重做</string>                           <!-- 徐某给重做按钮的短名 -->
+    <string name="compare">对比</string>                        <!-- 徐某给前后对比开关的短名 -->
+    <string name="settings">设置</string>                       <!-- 徐某给设置对话框的短名 -->
+    <string name="about">关于</string>                          <!-- 徐某给关于对话框的短名 -->
+</resources>                                                    <!-- 徐某合上抽屉 -->
