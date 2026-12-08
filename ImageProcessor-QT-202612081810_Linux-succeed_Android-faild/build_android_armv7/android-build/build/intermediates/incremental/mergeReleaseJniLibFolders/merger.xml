@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merger version="3">
+    <dataSet config="main" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~">
+        <source path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_armv7\android-build\libs">
+            <file name="armeabi-v7a/libc++_shared.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_armv7\android-build\libs\armeabi-v7a\libc++_shared.so"/>
+            <file name="armeabi-v7a/libplugins_imageformats_qgif_armeabi-v7a.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_armv7\android-build\libs\armeabi-v7a\libplugins_imageformats_qgif_armeabi-v7a.so"/>
+            <file name="armeabi-v7a/libplugins_imageformats_qicns_armeabi-v7a.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_armv7\android-build\libs\armeabi-v7a\libplugins_imageformats_qicns_armeabi-v7a.so"/>
+            <file name="armeabi-v7a/libplugins_imageformats_qico_armeabi-v7a.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_armv7\android-build\libs\armeabi-v7a\libplugins_imageformats_qico_armeabi-v7a.so"/>
+            <file name="armeabi-v7a/libplugins_imageformats_qjpeg_armeabi-v7a.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_armv7\android-build\libs\armeabi-v7a\libplugins_imageformats_qjpeg_armeabi-v7a.so"/>
+            <file name="armeabi-v7a/libplugins_imageformats_qtga_armeabi-v7a.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_armv7\android-build\libs\armeabi-v7a\libplugins_imageformats_qtga_armeabi-v7a.so"/>
+            <file name="armeabi-v7a/libplugins_imageformats_qtiff_armeabi-v7a.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_armv7\android-build\libs\armeabi-v7a\libplugins_imageformats_qtiff_armeabi-v7a.so"/>
+            <file name="armeabi-v7a/libplugins_imageformats_qwbmp_armeabi-v7a.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_armv7\android-build\libs\armeabi-v7a\libplugins_imageformats_qwbmp_armeabi-v7a.so"/>
+            <file name="armeabi-v7a/libplugins_imageformats_qwebp_armeabi-v7a.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_armv7\android-build\libs\armeabi-v7a\libplugins_imageformats_qwebp_armeabi-v7a.so"/>
+            <file name="armeabi-v7a/libplugins_platforms_qtforandroid_armeabi-v7a.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_armv7\android-build\libs\armeabi-v7a\libplugins_platforms_qtforandroid_armeabi-v7a.so"/>
+            <file name="armeabi-v7a/libplugins_styles_qandroidstyle_armeabi-v7a.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_armv7\android-build\libs\armeabi-v7a\libplugins_styles_qandroidstyle_armeabi-v7a.so"/>
+            <file name="armeabi-v7a/libQt5Concurrent_armeabi-v7a.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_armv7\android-build\libs\armeabi-v7a\libQt5Concurrent_armeabi-v7a.so"/>
+            <file name="armeabi-v7a/libQt5Core_armeabi-v7a.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_armv7\android-build\libs\armeabi-v7a\libQt5Core_armeabi-v7a.so"/>
+            <file name="armeabi-v7a/libQt5Gui_armeabi-v7a.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_armv7\android-build\libs\armeabi-v7a\libQt5Gui_armeabi-v7a.so"/>
+            <file name="armeabi-v7a/libQt5Widgets_armeabi-v7a.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_armv7\android-build\libs\armeabi-v7a\libQt5Widgets_armeabi-v7a.so"/>
+            <file name="armeabi-v7a/libXuVisionStudio_armeabi-v7a.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_armv7\android-build\libs\armeabi-v7a\libXuVisionStudio_armeabi-v7a.so"/>
+            <file name="QtAndroid.jar"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_armv7\android-build\libs\QtAndroid.jar"/>
+            <file name="armeabi-v7a/libQt5AndroidExtras_armeabi-v7a.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_armv7\android-build\libs\armeabi-v7a\libQt5AndroidExtras_armeabi-v7a.so"/>
+            <file name="QtAndroidExtras.jar"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_armv7\android-build\libs\QtAndroidExtras.jar"/>
+        </source>
+    </dataSet>
+    <dataSet config="release"
+             ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~">
+        <source path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_armv7\android-build\src\release\jniLibs"/>
+    </dataSet>
+</merger>

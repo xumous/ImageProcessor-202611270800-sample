@@ -1,0 +1,8 @@
+﻿ERROR        | You did not specify a virtual device name, and the system
+directory could not be found.
+
+If you are an Android SDK user, please use '@<name>' or '-avd <name>'
+to start a given virtual device (use -list-avds to print available ones).
+
+Otherwise, follow the instructions in -help-disk-images to start the emulator
+

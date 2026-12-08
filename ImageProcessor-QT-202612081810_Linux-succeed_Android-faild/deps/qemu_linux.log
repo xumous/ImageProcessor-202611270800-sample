@@ -1,0 +1,9 @@
+﻿qemu-system-x86_64.exe : unknown option: -m
+At line:15 char:2280
++ ... +$env:Path; & 'C:\Users\Happy\AppData\Local\Android\Sdk\emulator\qemu ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (unknown option: -m:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+please use -help for a list of valid options
+

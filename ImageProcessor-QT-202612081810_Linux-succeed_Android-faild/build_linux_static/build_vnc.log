@@ -1,0 +1,669 @@
+﻿C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/tools/linuxcxx_launcher -c -finput-charset=UTF-8 -fexec-charset=UTF-8 -O2 -O3 -fno-math-errno -fno-strict-aliasing -std=gnu++1z -Wall -Wextra -ffunction-sections -fdata-sections -D_REENTRANT -fPIC -DQT_DEPRECATED_WARNINGS -DXU_HAVE_LIBRAW -DQT_STATIC_APP -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DQT_GUI_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -I..\XuVisionStudio -I. -I..\XuVisionStudio\third_party\libraw\LibRaw-0.21.2 -IC:\Qt\5.14.2-static-musl\include -IC:\Qt\5.14.2-static-musl\include\QtWidgets -IC:\Qt\5.14.2-static-musl\include\QtGui -IC:\Qt\5.14.2-static-musl\include\QtConcurrent -IC:\Qt\5.14.2-static-musl\include\QtCore -Ibuild\moc -Ibuild\ui -IC:\Qt\5.14.2-static-musl\mkspecs\devices\linux-musl-zig-g++ -o build\obj\xuvisionstudio_plugin_import.obj C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_linux_static/xuvisionstudio_plugin_import.cpp
+C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/tools/linuxlink_launcher -static -Wl,-O1 -Wl,--gc-sections -o bin\XuVisionStudio build\obj\main.obj build\obj\xu_common.obj build\obj\xu_params.obj build\obj\xu_image.obj build\obj\xu_film.obj build\obj\xu_engine.obj build\obj\xu_face.obj build\obj\xu_io.obj build\obj\xu_exif.obj build\obj\xu_settings.obj build\obj\xu_presets.obj build\obj\xu_glass.obj build\obj\xu_theme.obj build\obj\xu_widgets.obj build\obj\xu_dialogs.obj build\obj\xu_batch.obj build\obj\xu_mainwindow.obj build\obj\xuvisionstudio_plugin_import.obj build\obj\qrc_resources.obj   -ldl C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/XuVisionStudio/third_party/libraw/LibRaw-0.21.2/buildfiles/release-linux-x86_64/liblibraw.a C:/Qt/5.14.2-static-musl/plugins/platforms/libqlinuxfb.a C:/Qt/5.14.2-static-musl/plugins/platforms/libqoffscreen.a C:/Qt/5.14.2-static-musl/plugins/platforms/libqvnc.a C:/Qt/5.14.2-static-musl/lib/libQt5ServiceSupport.a C:/Qt/5.14.2-static-musl/lib/libQt5ThemeSupport.a C:/Qt/5.14.2-static-musl/lib/libQt5FbSupport.a C:/Qt/5.14.2-static-musl/lib/libQt5EventDispatcherSupport.a C:/Qt/5.14.2-static-musl/lib/libQt5FontDatabaseSupport.a C:/Qt/5.14.2-static-musl/lib/libqtfreetype.a C:/Qt/5.14.2-static-musl/lib/libQt5InputSupport.a C:/Qt/5.14.2-static-musl/lib/libQt5DeviceDiscoverySupport.a C:/Qt/5.14.2-static-musl/plugins/imageformats/libqjpeg.a C:/Qt/5.14.2-static-musl/plugins/imageformats/libqgif.a C:/Qt/5.14.2-static-musl/plugins/imageformats/libqico.a C:/Qt/5.14.2-static-musl/plugins/bearer/libqgenericbearer.a C:/Qt/5.14.2-static-musl/lib/libQt5Network.a C:/Qt/5.14.2-static-musl/lib/libQt5Widgets.a C:/Qt/5.14.2-static-musl/lib/libQt5Gui.a C:/Qt/5.14.2-static-musl/lib/libqtlibpng.a C:/Qt/5.14.2-static-musl/lib/libqtharfbuzz.a C:/Qt/5.14.2-static-musl/lib/libQt5Concurrent.a C:/Qt/5.14.2-static-musl/lib/libQt5Core.a -lm C:/Qt/5.14.2-static-musl/lib/libqtpcre2.a -lpthread   
+mingw32-make.exe : clang++: warning: argument unused during compilation: '-nostdinc' [-Wunused-command-line-argument]
+At line:15 char:2321
++ ... | Out-Null; & C:\Qt\Qt5.14.2\Tools\mingw730_64\bin\mingw32-make.exe - ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (clang++: warnin...-line-argument]:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+clang++: warning: argument unused during compilation: '-nostdinc++' [-Wunused-command-line-argument]
+
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/lib/gcc/x86_64-linux-musl/11.2.1/li
+bgcc.a(unwind-dw2.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be 
+preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/lib/gcc/x86_64-linux-musl/11.2.1/li
+bgcc.a(unwind-dw2.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won'
+t be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/lib/gcc/x86_64-linux-musl/11.2.1/li
+bgcc.a(unwind-dw2-fde-dip.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings w
+on't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/lib/gcc/x86_64-linux-musl/11.2.1/li
+bgcc.a(unwind-dw2-fde-dip.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those stri
+ngs won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(b
+ad_alloc.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(b
+ad_alloc.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be pres
+erved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+lass_type_info.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be pre
+served
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+lass_type_info.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't b
+e preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(d
+el_op.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(d
+el_op.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be preserv
+ed
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(d
+el_ops.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_6
+4/bin/../li
+b/gcc/x86_64-linux-android/4.9.x/../../../../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl
+-cross/x86_64-linux-musl/lib/libstdc++.a(del_ops.o): section .debug_line_str contains incorrectly aligned strings; the 
+alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(d
+el_opv.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(d
+el_opv.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be preser
+ved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(d
+yncast.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(d
+yncast.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be preser
+ved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(e
+h_alloc.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(e
+h_alloc.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be prese
+rved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(e
+h_catch.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(e
+h_catch.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be prese
+rved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(e
+h_exception.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preser
+ved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(e
+h_exception.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be p
+reserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross
+/x86_64-lin
+ux-musl/lib/libstdc++.a(eh_globals.o): section .debug_str contains incorrectly aligned strings; the alignment of those 
+strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(e
+h_globals.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be pre
+served
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(e
+h_personality.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be pres
+erved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(e
+h_personality.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be
+ preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(e
+h_ptr.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(e
+h_ptr.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be preserv
+ed
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(e
+h_terminate.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preser
+ved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(e
+h_terminate.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be p
+reserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(e
+h_throw.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(e
+h_throw.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be prese
+rved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(e
+h_unex_handler.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be pre
+served
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(e
+h_unex_handler.o): section .debug_line_str contains incorrectly aligned strings; 
+the alignme
+nt of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(e
+num_type_info.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be pres
+erved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(e
+num_type_info.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be
+ preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(g
+uard.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(g
+uard.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be preserve
+d
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(n
+ew_handler.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserv
+ed
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(n
+ew_handler.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be pr
+eserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(n
+ew_op.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(n
+ew_op.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be preserv
+ed
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(n
+ew_opnt.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(n
+ew_opnt.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be prese
+rved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(n
+ew_opv.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86
+_64-linux-an
+droid/4.9.x/../../../../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-m
+usl/lib/libstdc++.a(new_opv.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those st
+rings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(p
+ure.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(p
+ure.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(s
+i_class_type_info.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be 
+preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(s
+i_class_type_info.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won'
+t be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(t
+info.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(t
+info.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be preserve
+d
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(v
+mi_class_type_info.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be
+ preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(v
+mi_class_type_info.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won
+'t be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(v
+terminate.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserve
+d
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(v
+terminate.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be pre
+served
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-mus
+l-cross/x86
+_64-linux-musl/lib/libstdc++.a(list.o): section .debug_str contains incorrectly aligned strings; the alignment of those
+ strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(l
+ist.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(l
+ocale_init.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserv
+ed
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(l
+ocale_init.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be pr
+eserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(m
+onetary_members.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be pr
+eserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(m
+onetary_members.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't 
+be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(m
+onetary_members_cow.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't b
+e preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(m
+onetary_members_cow.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings wo
+n't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(n
+umeric_members.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be pre
+served
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(n
+umeric_members.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't b
+e preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(n
+umeric_members_cow.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be
+ preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(n
+umeric_members_cow.o): section .debug_
+line_str co
+ntains incorrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(t
+ree.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(t
+ree.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(l
+t1-codecvt.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserv
+ed
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(l
+t1-codecvt.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be pr
+eserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+ow-locale_init.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be pre
+served
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+ow-locale_init.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't b
+e preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+ow-string-inst.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be pre
+served
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+ow-string-inst.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't b
+e preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+type.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+type.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be preserve
+d
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+type_configure_char.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't b
+e preserved
+C:/Android/and
+roid-ndk-r21
+e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../../x86_64-linux-android/bi
+n\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(ctype_configure_char.o): se
+ction .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+type_members.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be prese
+rved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+type_members.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be 
+preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+xx11-locale-inst.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be p
+reserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+xx11-locale-inst.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't
+ be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+xx11-wlocale-inst.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be 
+preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+xx11-wlocale-inst.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won'
+t be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(f
+unctexcept.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserv
+ed
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(f
+unctexcept.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be pr
+eserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(f
+unctional.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserve
+d
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(f
+unctional.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be pre
+served
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x
+86_64-linux
+-android/4.9.x/../../../../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linu
+x-musl/lib/libstdc++.a(futex.o): section .debug_str contains incorrectly aligned strings; the alignment of those string
+s won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(f
+utex.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be preserve
+d
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(f
+uture.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(f
+uture.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be preserv
+ed
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(l
+ocale-inst.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserv
+ed
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(l
+ocale-inst.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be pr
+eserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(r
+andom.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(r
+andom.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be preserv
+ed
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(s
+nprintf_lite.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be prese
+rved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(s
+nprintf_lite.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be 
+preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(s
+treambuf-inst.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be pres
+erved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl
+/lib/libstd
+c++.a(streambuf-inst.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings w
+on't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(s
+tring-inst.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserv
+ed
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(s
+tring-inst.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be pr
+eserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(s
+ystem_error.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preser
+ved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(s
+ystem_error.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be p
+reserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(w
+locale-inst.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preser
+ved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(w
+locale-inst.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be p
+reserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(w
+string-inst.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preser
+ved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(w
+string-inst.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be p
+reserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(b
+ad_array_new.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be prese
+rved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(b
+ad_array_new.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be 
+preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(b
+ad_cast.o): section .debug_str contains incorrectly aligned strings; the al
+ignment of 
+those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(b
+ad_cast.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be prese
+rved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(b
+ad_typeid.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserve
+d
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(b
+ad_typeid.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be pre
+served
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+p-demangle.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserv
+ed
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+p-demangle.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be pr
+eserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(e
+h_aux_runtime.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be pres
+erved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(e
+h_aux_runtime.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be
+ preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(e
+h_call.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(e
+h_call.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be preser
+ved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(e
+h_term_handler.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be pre
+served
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(e
+h_term_handler.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't b
+e preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows
+-x86_64/bin/
+../lib/gcc/x86_64-linux-android/4.9.x/../../../../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux
+-musl-cross/x86_64-linux-musl/lib/libstdc++.a(eh_type.o): section .debug_str contains incorrectly aligned strings; the 
+alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(e
+h_type.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be preser
+ved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+++locale.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+++locale.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be pres
+erved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+odecvt.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+odecvt.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be preser
+ved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+odecvt_members.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be pre
+served
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+odecvt_members.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't b
+e preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+ollate_members.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be pre
+served
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+ollate_members.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't b
+e preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+ollate_members_cow.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be
+ preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux
+-toolchain/
+x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(collate_members_cow.o): section .debug_line_str contains inco
+rrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(l
+ocale.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(l
+ocale.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be preserv
+ed
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(l
+ocale_facets.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be prese
+rved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(l
+ocale_facets.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be 
+preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(m
+essages_members.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be pr
+eserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(m
+essages_members.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't 
+be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(m
+essages_members_cow.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't b
+e preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(m
+essages_members_cow.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings wo
+n't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(m
+isc-inst.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(m
+isc-inst.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be pres
+erved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(s
+tdexcept.o
+): section 
+.debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(s
+tdexcept.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be pres
+erved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(s
+treambuf.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(s
+treambuf.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be pres
+erved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(t
+ime_members.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preser
+ved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(t
+ime_members.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be p
+reserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+ondition_variable.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be 
+preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+ondition_variable.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won'
+t be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+ow-shim_facets.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be pre
+served
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+ow-shim_facets.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't b
+e preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+ow-stdexcept.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be prese
+rved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+ow-stdexcept.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those s
+trings won'
+t be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+ow-wstring-inst.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be pr
+eserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+ow-wstring-inst.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't 
+be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+xx11-shim_facets.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be p
+reserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+xx11-shim_facets.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't
+ be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+xx11-stdexcept.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be pre
+served
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(c
+xx11-stdexcept.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't b
+e preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(s
+so_string.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserve
+d
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(s
+so_string.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be pre
+served
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(n
+ew_opvnt.o): section .debug_str contains incorrectly aligned strings; the alignment of those strings won't be preserved
+C:/Android/android-ndk-r21e/toolchains/llvm/prebuilt/windows-x86_64/bin/../lib/gcc/x86_64-linux-android/4.9.x/../../../
+../x86_64-linux-android/bin\ld: warning: C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib/libstdc++.a(n
+ew_opvnt.o): section .debug_line_str contains incorrectly aligned strings; the alignment of those strings won't be pres
+erved
+

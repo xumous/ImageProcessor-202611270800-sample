@@ -1,0 +1,1437 @@
+﻿Generating Android Package
+  Input file: .\android-XuVisionStudio-deployment-settings.json
+  Output directory: C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build/
+  Application binary: XuVisionStudio
+  Android build platform: android-28
+  Install to device: No
+Delete missing files C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/XuVisionStudio/android/res C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build/res
+Delete missing files C:/Qt/5.14.2-android/5.14.2/android/src/android/templates/res C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build/res
+Copying Android package template.
+  -- Copied C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build/gradle/wrapper/gradle-wrapper.jar
+  -- Copied C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build/gradle/wrapper/gradle-wrapper.properties
+  -- Copied C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build/gradlew
+  -- Copied C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build/gradlew.bat
+  -- Copied C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build/AndroidManifest.xml
+  -- Copied C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build/build.gradle
+  -- Copied C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build/res/values/libs.xml
+Detecting dependencies of application.
+Reading dependencies from C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build//libs/arm64-v8a/libXuVisionStudio_arm64-v8a.so
+      lib/libQt5Concurrent_arm64-v8a.so
+      lib/libQt5Core_arm64-v8a.so
+      lib/libQt5Gui_arm64-v8a.so
+      lib/libQt5Widgets_arm64-v8a.so
+Reading dependencies from C:/Qt/5.14.2-android/5.14.2/android/lib/libQt5Concurrent_arm64-v8a.so
+      lib/libQt5Core_arm64-v8a.so
+Reading dependencies from C:/Qt/5.14.2-android/5.14.2/android/lib/libQt5Core_arm64-v8a.so
+Appending dependency: lib/libQt5Core_arm64-v8a.so
+Reading Android dependencies for Qt5Core_arm64-v8a
+Appending dependency: lib/libQt5Concurrent_arm64-v8a.so
+Reading dependencies from C:/Qt/5.14.2-android/5.14.2/android/lib/libQt5Gui_arm64-v8a.so
+      lib/libQt5Core_arm64-v8a.so
+Appending dependency: lib/libQt5Gui_arm64-v8a.so
+Reading dependencies from C:/Qt/5.14.2-android/5.14.2/android/lib/libQt5Widgets_arm64-v8a.so
+      lib/libQt5Core_arm64-v8a.so
+      lib/libQt5Gui_arm64-v8a.so
+Appending dependency: lib/libQt5Widgets_arm64-v8a.so
+No android dependencies for Qt5Concurrent_arm64-v8a
+Reading Android dependencies for Qt5Gui_arm64-v8a
+Appending dependency from xml: plugins/platforms/libplugins_platforms_qtforandroid_arm64-v8a.so
+Appending dependency from xml: plugins/platforms/libplugins_platforms_qtforandroid_armeabi-v7a.so
+Appending dependency from xml: plugins/platforms/libplugins_platforms_qtforandroid_x86.so
+Appending dependency from xml: plugins/platforms/libplugins_platforms_qtforandroid_x86_64.so
+Appending dependency from xml: plugins/imageformats/libplugins_imageformats_qgif_arm64-v8a.so
+Appending dependency from xml: plugins/imageformats/libplugins_imageformats_qgif_armeabi-v7a.so
+Appending dependency from xml: plugins/imageformats/libplugins_imageformats_qgif_x86.so
+Appending dependency from xml: plugins/imageformats/libplugins_imageformats_qgif_x86_64.so
+Appending dependency from xml: plugins/imageformats/libplugins_imageformats_qicns_arm64-v8a.so
+Appending dependency from xml: plugins/imageformats/libplugins_imageformats_qicns_armeabi-v7a.so
+Appending dependency from xml: plugins/imageformats/libplugins_imageformats_qicns_x86.so
+Appending dependency from xml: plugins/imageformats/libplugins_imageformats_qicns_x86_64.so
+Appending dependency from xml: plugins/imageformats/libplugins_imageformats_qico_arm64-v8a.so
+Appending dependency from xml: plugins/imageformats/libplugins_imageformats_qico_armeabi-v7a.so
+Appending dependency from xml: plugins/imageformats/libplugins_imageformats_qico_x86.so
+Appending dependency from xml: plugins/imageformats/libplugins_imageformats_qico_x86_64.so
+Appending dependency from xml: plugins/imageformats/libplugins_imageformats_qjpeg_arm64-v8a.so
+Appending dependency from xml: plugins/imageformats/libplugins_imageformats_qjpeg_armeabi-v7a.so
+Appending dependency from xml: plugins/imageformats/libplugins_imageformats_qjpeg_x86.so
+Appending dependency from xml: plugins/imageformats/libplugins_imageformats_qjpeg_x86_64.so
+Appending dependency from xml: plugins/imageformats/libplugins_imageformats_qtga_arm64-v8a.so
+Appending dependency from xml: plugins/imageformats/libplugins_imageformats_qtga_armeabi-v7a.so
+Appending dependency from xml: plugins/imageformats/libplugins_imageformats_qtga_x86.so
+Appending dependency from xml: plugins/imageformats/libplugins_imageformats_qtga_x86_64.so
+Appending dependency from xml: plugins/imageformats/libplugins_imageformats_qtiff_arm64-v8a.so
+Appending dependency from xml: plugins/imageformats/libplugins_imageformats_qtiff_armeabi-v7a.so
+Appending dependency from xml: plugins/imageformats/libplugins_imageformats_qtiff_x86.so
+Appending dependency from xml: plugins/imageformats/libplugins_imageformats_qtiff_x86_64.so
+Appending dependency from xml: plugins/imageformats/libplugins_imageformats_qwbmp_arm64-v8a.so
+Appending dependency from xml: plugins/imageformats/libplugins_imageformats_qwbmp_armeabi-v7a.so
+Appending dependency from xml: plugins/imageformats/libplugins_imageformats_qwbmp_x86.so
+Appending dependency from xml: plugins/imageformats/libplugins_imageformats_qwbmp_x86_64.so
+Appending dependency from xml: plugins/imageformats/libplugins_imageformats_qwebp_arm64-v8a.so
+Appending dependency from xml: plugins/imageformats/libplugins_imageformats_qwebp_armeabi-v7a.so
+Appending dependency from xml: plugins/imageformats/libplugins_imageformats_qwebp_x86.so
+Appending dependency from xml: plugins/imageformats/libplugins_imageformats_qwebp_x86_64.so
+Reading Android dependencies for Qt5Widgets_arm64-v8a
+Appending dependency from xml: plugins/styles/libplugins_styles_qandroidstyle_arm64-v8a.so
+Appending dependency from xml: plugins/styles/libplugins_styles_qandroidstyle_armeabi-v7a.so
+Appending dependency from xml: plugins/styles/libplugins_styles_qandroidstyle_x86.so
+Appending dependency from xml: plugins/styles/libplugins_styles_qandroidstyle_x86_64.so
+Reading dependencies from C:/Qt/5.14.2-android/5.14.2/android/plugins/platforms/libplugins_platforms_qtforandroid_arm64-v8a.so
+      lib/libQt5Core_arm64-v8a.so
+      lib/libQt5Gui_arm64-v8a.so
+Scanning for QML imports.
+Running qmlimportscanner with the following command: C:/Qt/5.14.2-android/5.14.2/android/bin/qmlimportscanner.exe -qrcFiles C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/XuVisionStudio/res/resources.qrc -rootPath C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/XuVisionStudio/ -importPath C:/Qt/5.14.2-android/5.14.2/android/qml C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/XuVisionStudio/
+Copying 1 dependencies from Qt into package.
+  -- Copied C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build//libs/arm64-v8a/libQt5Core_arm64-v8a.so
+  -- Copied C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build//libs/QtAndroid.jar
+  -- Copied C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build//libs/arm64-v8a/libQt5Concurrent_arm64-v8a.so
+  -- Copied C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build//libs/arm64-v8a/libQt5Gui_arm64-v8a.so
+  -- Copied C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build//libs/arm64-v8a/libQt5Widgets_arm64-v8a.so
+  -- Copied C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build//libs/arm64-v8a/libplugins_platforms_qtforandroid_arm64-v8a.so
+  -- Skipping C:/Qt/5.14.2-android/5.14.2/android/plugins/platforms/libplugins_platforms_qtforandroid_armeabi-v7a.so, architecture mismatch.
+  -- Skipping C:/Qt/5.14.2-android/5.14.2/android/plugins/platforms/libplugins_platforms_qtforandroid_x86.so, architecture mismatch.
+  -- Skipping C:/Qt/5.14.2-android/5.14.2/android/plugins/platforms/libplugins_platforms_qtforandroid_x86_64.so, architecture mismatch.
+  -- Copied C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build//libs/arm64-v8a/libplugins_imageformats_qgif_arm64-v8a.so
+  -- Skipping C:/Qt/5.14.2-android/5.14.2/android/plugins/imageformats/libplugins_imageformats_qgif_armeabi-v7a.so, architecture mismatch.
+  -- Skipping C:/Qt/5.14.2-android/5.14.2/android/plugins/imageformats/libplugins_imageformats_qgif_x86.so, architecture mismatch.
+  -- Skipping C:/Qt/5.14.2-android/5.14.2/android/plugins/imageformats/libplugins_imageformats_qgif_x86_64.so, architecture mismatch.
+  -- Copied C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build//libs/arm64-v8a/libplugins_imageformats_qicns_arm64-v8a.so
+  -- Skipping C:/Qt/5.14.2-android/5.14.2/android/plugins/imageformats/libplugins_imageformats_qicns_armeabi-v7a.so, architecture mismatch.
+  -- Skipping C:/Qt/5.14.2-android/5.14.2/android/plugins/imageformats/libplugins_imageformats_qicns_x86.so, architecture mismatch.
+  -- Skipping C:/Qt/5.14.2-android/5.14.2/android/plugins/imageformats/libplugins_imageformats_qicns_x86_64.so, architecture mismatch.
+  -- Copied C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build//libs/arm64-v8a/libplugins_imageformats_qico_arm64-v8a.so
+  -- Skipping C:/Qt/5.14.2-android/5.14.2/android/plugins/imageformats/libplugins_imageformats_qico_armeabi-v7a.so, architecture mismatch.
+  -- Skipping C:/Qt/5.14.2-android/5.14.2/android/plugins/imageformats/libplugins_imageformats_qico_x86.so, architecture mismatch.
+  -- Skipping C:/Qt/5.14.2-android/5.14.2/android/plugins/imageformats/libplugins_imageformats_qico_x86_64.so, architecture mismatch.
+  -- Copied C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build//libs/arm64-v8a/libplugins_imageformats_qjpeg_arm64-v8a.so
+  -- Skipping C:/Qt/5.14.2-android/5.14.2/android/plugins/imageformats/libplugins_imageformats_qjpeg_armeabi-v7a.so, architecture mismatch.
+  -- Skipping C:/Qt/5.14.2-android/5.14.2/android/plugins/imageformats/libplugins_imageformats_qjpeg_x86.so, architecture mismatch.
+  -- Skipping C:/Qt/5.14.2-android/5.14.2/android/plugins/imageformats/libplugins_imageformats_qjpeg_x86_64.so, architecture mismatch.
+  -- Copied C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build//libs/arm64-v8a/libplugins_imageformats_qtga_arm64-v8a.so
+  -- Skipping C:/Qt/5.14.2-android/5.14.2/android/plugins/imageformats/libplugins_imageformats_qtga_armeabi-v7a.so, architecture mismatch.
+  -- Skipping C:/Qt/5.14.2-android/5.14.2/android/plugins/imageformats/libplugins_imageformats_qtga_x86.so, architecture mismatch.
+  -- Skipping C:/Qt/5.14.2-android/5.14.2/android/plugins/imageformats/libplugins_imageformats_qtga_x86_64.so, architecture mismatch.
+  -- Copied C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build//libs/arm64-v8a/libplugins_imageformats_qtiff_arm64-v8a.so
+  -- Skipping C:/Qt/5.14.2-android/5.14.2/android/plugins/imageformats/libplugins_imageformats_qtiff_armeabi-v7a.so, architecture mismatch.
+  -- Skipping C:/Qt/5.14.2-android/5.14.2/android/plugins/imageformats/libplugins_imageformats_qtiff_x86.so, architecture mismatch.
+  -- Skipping C:/Qt/5.14.2-android/5.14.2/android/plugins/imageformats/libplugins_imageformats_qtiff_x86_64.so, architecture mismatch.
+  -- Copied C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build//libs/arm64-v8a/libplugins_imageformats_qwbmp_arm64-v8a.so
+  -- Skipping C:/Qt/5.14.2-android/5.14.2/android/plugins/imageformats/libplugins_imageformats_qwbmp_armeabi-v7a.so, architecture mismatch.
+  -- Skipping C:/Qt/5.14.2-android/5.14.2/android/plugins/imageformats/libplugins_imageformats_qwbmp_x86.so, architecture mismatch.
+  -- Skipping C:/Qt/5.14.2-android/5.14.2/android/plugins/imageformats/libplugins_imageformats_qwbmp_x86_64.so, architecture mismatch.
+  -- Copied C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build//libs/arm64-v8a/libplugins_imageformats_qwebp_arm64-v8a.so
+  -- Skipping C:/Qt/5.14.2-android/5.14.2/android/plugins/imageformats/libplugins_imageformats_qwebp_armeabi-v7a.so, architecture mismatch.
+  -- Skipping C:/Qt/5.14.2-android/5.14.2/android/plugins/imageformats/libplugins_imageformats_qwebp_x86.so, architecture mismatch.
+  -- Skipping C:/Qt/5.14.2-android/5.14.2/android/plugins/imageformats/libplugins_imageformats_qwebp_x86_64.so, architecture mismatch.
+  -- Copied C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build//libs/arm64-v8a/libplugins_styles_qandroidstyle_arm64-v8a.so
+  -- Skipping C:/Qt/5.14.2-android/5.14.2/android/plugins/styles/libplugins_styles_qandroidstyle_armeabi-v7a.so, architecture mismatch.
+  -- Skipping C:/Qt/5.14.2-android/5.14.2/android/plugins/styles/libplugins_styles_qandroidstyle_x86.so, architecture mismatch.
+  -- Skipping C:/Qt/5.14.2-android/5.14.2/android/plugins/styles/libplugins_styles_qandroidstyle_x86_64.so, architecture mismatch.
+Copying STL library
+  -- Copied C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build//libs/arm64-v8a/libc++_shared.so
+Checking if application binary is in package.
+Skipping createRCC
+Copying Android sources from project.
+  -- Copied C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build/AndroidManifest.xml
+  -- Copied C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build/res/mipmap-hdpi/ic_launcher.png
+  -- Copied C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build/res/mipmap-xhdpi/ic_launcher.png
+  -- Copied C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build/res/mipmap-xxhdpi/ic_launcher.png
+  -- Copied C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build/res/mipmap-xxxhdpi/ic_launcher.png
+  -- Copied C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build/res/values/libs.xml
+Updating Android package files with project settings.
+  -- res/values/libs.xml
+  -- AndroidManifest.xml 
+Initialized native services in: C:\Users\Happy\.gradle\native
+To honour the JVM settings for this build a new JVM will be forked. Please consider using the daemon: https://docs.gradle.org/5.5.1/userguide/gradle_daemon.html.
+Starting process 'Gradle build daemon'. Working directory: C:\Users\Happy\.gradle\daemon\5.5.1 Command: C:\Program Files\Android\Android Studio\jbr\bin\java.exe --add-opens java.base/java.util=ALL-UNNAMED --add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/java.lang.invoke=ALL-UNNAMED --add-opens java.prefs/java.util.prefs=ALL-UNNAMED -Xmx2048m -Dfile.encoding=GBK -Duser.country=CN -Duser.language=zh -Duser.variant -cp C:\Users\Happy\.gradle\wrapper\dists\gradle-5.5.1-bin\3lleqfz8977u73euqi6aoq1jm\gradle-5.5.1\lib\gradle-launcher-5.5.1.jar org.gradle.launcher.daemon.bootstrap.GradleDaemon 5.5.1
+Successfully started process 'Gradle build daemon'
+An attempt to start the daemon took 1.211 secs.
+The client will now receive all logging from the daemon (pid: 10988). The daemon log file: C:\Users\Happy\.gradle\daemon\5.5.1\daemon-10988.out.log
+Daemon will be stopped at the end of the build stopping after processing
+Closing daemon's stdin at end of input.
+The daemon will no longer process any standard input.
+Using 4 worker leases.
+Starting Build
+Settings evaluated using settings file 'C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\settings.gradle'.
+Projects loaded. Root project using build file 'C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build.gradle'.
+Included projects: [root project 'android-build']
+
+> Configure project :
+Evaluating root project 'android-build' using build file 'C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build.gradle'.
+WARNING: The option setting 'android.bundle.enableUncompressedNativeLibs=false' is experimental and unsupported.
+The current default is 'true'.
+
+Creating configuration androidTestUtil
+Creating configuration compile
+Creating configuration apk
+Creating configuration provided
+Creating configuration api
+Creating configuration implementation
+Creating configuration runtimeOnly
+Creating configuration compileOnly
+Creating configuration wearApp
+Creating configuration annotationProcessor
+Creating configuration androidTestCompile
+Creating configuration androidTestApk
+Creating configuration androidTestProvided
+Creating configuration androidTestApi
+Creating configuration androidTestImplementation
+Creating configuration androidTestRuntimeOnly
+Creating configuration androidTestCompileOnly
+Creating configuration androidTestWearApp
+Creating configuration androidTestAnnotationProcessor
+Creating configuration testCompile
+Creating configuration testApk
+Creating configuration testProvided
+Creating configuration testApi
+Creating configuration testImplementation
+Creating configuration testRuntimeOnly
+Creating configuration testCompileOnly
+Creating configuration testWearApp
+Creating configuration testAnnotationProcessor
+Creating configuration debugCompile
+Creating configuration debugApk
+Creating configuration debugProvided
+Creating configuration debugApi
+Creating configuration debugImplementation
+Creating configuration debugRuntimeOnly
+Creating configuration debugCompileOnly
+Creating configuration debugWearApp
+Creating configuration debugAnnotationProcessor
+Creating configuration androidTestDebugCompile
+Creating configuration androidTestDebugApk
+Creating configuration androidTestDebugProvided
+Creating configuration androidTestDebugApi
+Creating configuration androidTestDebugImplementation
+Creating configuration androidTestDebugRuntimeOnly
+Creating configuration androidTestDebugCompileOnly
+Creating configuration androidTestDebugWearApp
+Creating configuration androidTestDebugAnnotationProcessor
+Creating configuration testDebugCompile
+Creating configuration testDebugApk
+Creating configuration testDebugProvided
+Creating configuration testDebugApi
+Creating configuration testDebugImplementation
+Creating configuration testDebugRuntimeOnly
+Creating configuration testDebugCompileOnly
+Creating configuration testDebugWearApp
+Creating configuration testDebugAnnotationProcessor
+Creating configuration releaseCompile
+Creating configuration releaseApk
+Creating configuration releaseProvided
+Creating configuration releaseApi
+Creating configuration releaseImplementation
+Creating configuration releaseRuntimeOnly
+Creating configuration releaseCompileOnly
+Creating configuration releaseWearApp
+Creating configuration releaseAnnotationProcessor
+Creating configuration testReleaseCompile
+Creating configuration testReleaseApk
+Creating configuration testReleaseProvided
+Creating configuration testReleaseApi
+Creating configuration testReleaseImplementation
+Creating configuration testReleaseRuntimeOnly
+Creating configuration testReleaseCompileOnly
+Creating configuration testReleaseWearApp
+Creating configuration testReleaseAnnotationProcessor
+All projects evaluated.
+Selected primary task 'assembleRelease' from project :
+androiddeployqt.exe : Warning: Mapping new ns http://schemas.android.com/repository/android/common/02 to old ns http://
+schemas.android.com/repository/android/common/01
+At line:15 char:2598
++ ... +$env:Path; & C:\Qt\5.14.2-android\5.14.2\android\bin\androiddeployqt ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Warning: Mappin...droid/common/01:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Warning: Mapping new ns http://schemas.android.com/repository/android/generic/02 to old ns http://schemas.android.com/r
+epository/android/generic/01
+Warning: Mapping new ns http://schemas.android.com/sdk/android/repo/addon2/02 to old ns http://schemas.android.com/sdk/
+android/repo/addon2/01
+
+Warning: Mapping new ns http://schemas.android.com/sdk/android/repo/addon2/03 to old ns http://schemas.android.com/sdk/
+android/repo/addon2/01
+
+
+Warning: Mapping new ns http://schemas.android.com/sdk/android/repo/repository2/02 to old ns http://schemas.android.com
+/sdk/android/repo/repository2/01
+
+
+Warning: Mapping new ns http://schemas.android.com/sdk/android/repo/repository2/03 to old ns http://schemas.android.com
+/sdk/android/repo/repository2/01
+
+
+Warning: Mapping new ns http://schemas.android.com/sdk/android/repo/sys-img2/03 to old ns http://schemas.android.com/sd
+k/android/repo/sys-img2/01
+
+
+Warning: Mapping new ns http://schemas.android.com/sdk/android/repo/sys-img2/02 to old ns http://schemas.android.com/sd
+k/android/repo/sys-img2/01
+
+
+Warning: Mapping new ns http://schemas.android.com/repository/android/common/02 to old ns http://schemas.android.com/re
+pository/android/common/01
+
+
+Warning: Mapping new ns http://schemas.android.com/repository/android/generic/02 to old ns http://schemas.android.com/r
+epository/android/generic/01
+
+
+Warning: Mapping new ns http://schemas.android.com/sdk/android/repo/addon2/02 to old ns http://schemas.android.com/sdk/
+android/repo/addon2/01
+
+
+Warning: Mapping new ns http://schemas.android.com/sdk/android/repo/addon2/03 to old ns http://schemas.android.com/sdk/
+android/repo/addon2/01
+
+
+Warning: Mapping new ns http://schemas.android.com/sdk/android/repo/repository2/02 to old ns http://schemas.android.com
+/sdk/android/repo/repository2/01
+
+
+Warning: Mapping new ns http://schemas.android.com/sdk/android/repo/repository2/03 to old ns http://schemas.android.com
+/sdk/android/repo/repository2/01
+
+
+Warning: Mapping new ns http://schemas.android.com/sdk/android/repo/sys-img2/03 to old ns http://schemas.android.com/sd
+k/android/repo/sys-img2/01
+
+
+Warning: Mapping new ns http://schemas.android.com/sdk/android/repo/sys-img2/02 to old ns http://schemas.android.com/sd
+k/android/repo/sys-img2/01
+
+
+Warning: �����Ԫ�� (uri:"", local:"base-extension")������Ԫ��Ϊ<{}codename>,<{}layoutlib>,<{}api-level>
+
+
+Parsing C:\Users\Happy\AppData\Local\Android\Sdk\build-tools\28.0.3\package.xml
+Mapping new ns http://schemas.android.com/repository/android/common/02 to old ns http://schemas.android.com/repository/android/common/01
+Mapping new ns http://schemas.android.com/repository/android/generic/02 to old ns http://schemas.android.com/repository/android/generic/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/addon2/02 to old ns http://schemas.android.com/sdk/android/repo/addon2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/addon2/03 to old ns http://schemas.android.com/sdk/android/repo/addon2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/repository2/02 to old ns http://schemas.android.com/sdk/android/repo/repository2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/repository2/03 to old ns http://schemas.android.com/sdk/android/repo/repository2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/sys-img2/03 to old ns http://schemas.android.com/sdk/android/repo/sys-img2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/sys-img2/02 to old ns http://schemas.android.com/sdk/android/repo/sys-img2/01
+Parsing C:\Users\Happy\AppData\Local\Android\Sdk\build-tools\30.0.3\package.xml
+Mapping new ns http://schemas.android.com/repository/android/common/02 to old ns http://schemas.android.com/repository/android/common/01
+Mapping new ns http://schemas.android.com/repository/android/generic/02 to old ns http://schemas.android.com/repository/android/generic/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/addon2/02 to old ns http://schemas.android.com/sdk/android/repo/addon2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/addon2/03 to old ns http://schemas.android.com/sdk/android/repo/addon2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/repository2/02 to old ns http://schemas.android.com/sdk/android/repo/repository2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/repository2/03 to old ns http://schemas.android.com/sdk/android/repo/repository2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/sys-img2/03 to old ns http://schemas.android.com/sdk/android/repo/sys-img2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/sys-img2/02 to old ns http://schemas.android.com/sdk/android/repo/sys-img2/01
+Parsing C:\Users\Happy\AppData\Local\Android\Sdk\build-tools\36.1.0\package.xml
+Mapping new ns http://schemas.android.com/repository/android/common/02 to old ns http://schemas.android.com/repository/android/common/01
+Mapping new ns http://schemas.android.com/repository/android/generic/02 to old ns http://schemas.android.com/repository/android/generic/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/addon2/02 to old ns http://schemas.android.com/sdk/android/repo/addon2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/addon2/03 to old ns http://schemas.android.com/sdk/android/repo/addon2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/repository2/02 to old ns http://schemas.android.com/sdk/android/repo/repository2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/repository2/03 to old ns http://schemas.android.com/sdk/android/repo/repository2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/sys-img2/03 to old ns http://schemas.android.com/sdk/android/repo/sys-img2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/sys-img2/02 to old ns http://schemas.android.com/sdk/android/repo/sys-img2/01
+Parsing C:\Users\Happy\AppData\Local\Android\Sdk\build-tools\37.0.0\package.xml
+Mapping new ns http://schemas.android.com/repository/android/common/02 to old ns http://schemas.android.com/repository/android/common/01
+Mapping new ns http://schemas.android.com/repository/android/generic/02 to old ns http://schemas.android.com/repository/android/generic/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/addon2/02 to old ns http://schemas.android.com/sdk/android/repo/addon2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/addon2/03 to old ns http://schemas.android.com/sdk/android/repo/addon2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/repository2/02 to old ns http://schemas.android.com/sdk/android/repo/repository2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/repository2/03 to old ns http://schemas.android.com/sdk/android/repo/repository2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/sys-img2/03 to old ns http://schemas.android.com/sdk/android/repo/sys-img2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/sys-img2/02 to old ns http://schemas.android.com/sdk/android/repo/sys-img2/01
+Parsing C:\Users\Happy\AppData\Local\Android\Sdk\cmake\3.22.1\package.xml
+Mapping new ns http://schemas.android.com/repository/android/common/02 to old ns http://schemas.android.com/repository/android/common/01
+Mapping new ns http://schemas.android.com/repository/android/generic/02 to old ns http://schemas.android.com/repository/android/generic/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/addon2/02 to old ns http://schemas.android.com/sdk/android/repo/addon2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/addon2/03 to old ns http://schemas.android.com/sdk/android/repo/addon2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/repository2/02 to old ns http://schemas.android.com/sdk/android/repo/repository2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/repository2/03 to old ns http://schemas.android.com/sdk/android/repo/repository2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/sys-img2/03 to old ns http://schemas.android.com/sdk/android/repo/sys-img2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/sys-img2/02 to old ns http://schemas.android.com/sdk/android/repo/sys-img2/01
+Parsing legacy package: C:\Users\Happy\AppData\Local\Android\Sdk\cmdline-tools\latest
+Parsing C:\Users\Happy\AppData\Local\Android\Sdk\emulator\package.xml
+Mapping new ns http://schemas.android.com/repository/android/common/02 to old ns http://schemas.android.com/repository/android/common/01
+Mapping new ns http://schemas.android.com/repository/android/generic/02 to old ns http://schemas.android.com/repository/android/generic/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/addon2/02 to old ns http://schemas.android.com/sdk/android/repo/addon2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/addon2/03 to old ns http://schemas.android.com/sdk/android/repo/addon2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/repository2/02 to old ns http://schemas.android.com/sdk/android/repo/repository2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/repository2/03 to old ns http://schemas.android.com/sdk/android/repo/repository2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/sys-img2/03 to old ns http://schemas.android.com/sdk/android/repo/sys-img2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/sys-img2/02 to old ns http://schemas.android.com/sdk/android/repo/sys-img2/01
+Parsing legacy package: C:\Users\Happy\AppData\Local\Android\Sdk\ndk\27.0.12077973
+Parsing C:\Users\Happy\AppData\Local\Android\Sdk\platform-tools\package.xml
+Mapping new ns http://schemas.android.com/repository/android/common/02 to old ns http://schemas.android.com/repository/android/common/01
+Mapping new ns http://schemas.android.com/repository/android/generic/02 to old ns http://schemas.android.com/repository/android/generic/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/addon2/02 to old ns http://schemas.android.com/sdk/android/repo/addon2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/addon2/03 to old ns http://schemas.android.com/sdk/android/repo/addon2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/repository2/02 to old ns http://schemas.android.com/sdk/android/repo/repository2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/repository2/03 to old ns http://schemas.android.com/sdk/android/repo/repository2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/sys-img2/03 to old ns http://schemas.android.com/sdk/android/repo/sys-img2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/sys-img2/02 to old ns http://schemas.android.com/sdk/android/repo/sys-img2/01
+Parsing C:\Users\Happy\AppData\Local\Android\Sdk\platforms\android-28\package.xml
+Mapping new ns http://schemas.android.com/repository/android/common/02 to old ns http://schemas.android.com/repository/android/common/01
+Mapping new ns http://schemas.android.com/repository/android/generic/02 to old ns http://schemas.android.com/repository/android/generic/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/addon2/02 to old ns http://schemas.android.com/sdk/android/repo/addon2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/addon2/03 to old ns http://schemas.android.com/sdk/android/repo/addon2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/repository2/02 to old ns http://schemas.android.com/sdk/android/repo/repository2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/repository2/03 to old ns http://schemas.android.com/sdk/android/repo/repository2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/sys-img2/03 to old ns http://schemas.android.com/sdk/android/repo/sys-img2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/sys-img2/02 to old ns http://schemas.android.com/sdk/android/repo/sys-img2/01
+�����Ԫ�� (uri:"", local:"base-extension")������Ԫ��Ϊ<{}codename>,<{}layoutlib>,<{}api-level>
+Parsing C:\Users\Happy\AppData\Local\Android\Sdk\platforms\android-33\package.xml
+Mapping new ns http://schemas.android.com/repository/android/common/02 to old ns http://schemas.android.com/repository/android/common/01
+Mapping new ns http://schemas.android.com/repository/android/generic/02 to old ns http://schemas.android.com/repository/android/generic/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/addon2/02 to old ns http://schemas.android.com/sdk/android/repo/addon2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/addon2/03 to old ns http://schemas.android.com/sdk/android/repo/addon2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/repository2/02 to old ns http://schemas.android.com/sdk/android/repo/repository2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/repository2/03 to old ns http://schemas.android.com/sdk/android/repo/repository2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/sys-img2/03 to old ns http://schemas.android.com/sdk/android/repo/sys-img2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/sys-img2/02 to old ns http://schemas.android.com/sdk/android/repo/sys-img2/01
+�����Ԫ�� (uri:"", local:"extension-level")������Ԫ��Ϊ<{}codename>,<{}layoutlib>,<{}api-level>
+�����Ԫ�� (uri:"", local:"base-extension")������Ԫ��Ϊ<{}codename>,<{}layoutlib>,<{}api-level>
+Parsing C:\Users\Happy\AppData\Local\Android\Sdk\platforms\android-36-ext19\package.xml
+Mapping new ns http://schemas.android.com/repository/android/common/02 to old ns http://schemas.android.com/repository/android/common/01
+Mapping new ns http://schemas.android.com/repository/android/generic/02 to old ns http://schemas.android.com/repository/android/generic/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/addon2/02 to old ns http://schemas.android.com/sdk/android/repo/addon2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/addon2/03 to old ns http://schemas.android.com/sdk/android/repo/addon2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/repository2/02 to old ns http://schemas.android.com/sdk/android/repo/repository2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/repository2/03 to old ns http://schemas.android.com/sdk/android/repo/repository2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/sys-img2/03 to old ns http://schemas.android.com/sdk/android/repo/sys-img2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/sys-img2/02 to old ns http://schemas.android.com/sdk/android/repo/sys-img2/01
+Not a number: 36x:
+java.lang.NumberFormatException: Not a number: 36x
+	at com.sun.xml.bind.DatatypeConverterImpl._parseInt(DatatypeConverterImpl.java:124)
+	at com.sun.xml.bind.v2.model.impl.RuntimeBuiltinLeafInfoImpl$17.parse(RuntimeBuiltinLeafInfoImpl.java:738)
+	at com.sun.xml.bind.v2.model.impl.RuntimeBuiltinLeafInfoImpl$17.parse(RuntimeBuiltinLeafInfoImpl.java:736)
+	at com.sun.xml.bind.v2.runtime.unmarshaller.TextLoader.text(TextLoader.java:69)
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallingContext.text(UnmarshallingContext.java:589)
+	at com.sun.xml.bind.v2.runtime.unmarshaller.SAXConnector.processText(SAXConnector.java:213)
+	at com.sun.xml.bind.v2.runtime.unmarshaller.SAXConnector.endElement(SAXConnector.java:176)
+	at java.xml/org.xml.sax.helpers.XMLFilterImpl.endElement(XMLFilterImpl.java:570)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.endElement(AbstractSAXParser.java:610)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanEndElement(XMLDocumentFragmentScannerImpl.java:1718)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl$FragmentContentDriver.next(XMLDocumentFragmentScannerImpl.java:2883)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl.next(XMLDocumentScannerImpl.java:605)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLNSDocumentScannerImpl.next(XMLNSDocumentScannerImpl.java:112)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanDocument(XMLDocumentFragmentScannerImpl.java:534)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:888)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:824)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XMLParser.parse(XMLParser.java:141)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.parse(AbstractSAXParser.java:1216)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl$JAXPSAXParser.parse(SAXParserImpl.java:635)
+	at java.xml/org.xml.sax.helpers.XMLFilterImpl.parse(XMLFilterImpl.java:357)
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallerImpl.unmarshal0(UnmarshallerImpl.java:258)
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallerImpl.unmarshal(UnmarshallerImpl.java:229)
+	at javax.xml.bind.helpers.AbstractUnmarshallerImpl.unmarshal(AbstractUnmarshallerImpl.java:155)
+	at javax.xml.bind.helpers.AbstractUnmarshallerImpl.unmarshal(AbstractUnmarshallerImpl.java:138)
+	at com.android.repository.impl.meta.SchemaModuleUtil.unmarshal(SchemaModuleUtil.java:192)
+	at com.android.repository.impl.manager.LocalRepoLoaderImpl.parsePackage(LocalRepoLoaderImpl.java:313)
+	at com.android.repository.impl.manager.LocalRepoLoaderImpl.parsePackages(LocalRepoLoaderImpl.java:160)
+	at com.android.repository.impl.manager.LocalRepoLoaderImpl.getPackages(LocalRepoLoaderImpl.java:125)
+	at com.android.repository.impl.manager.RepoManagerImpl$LoadTask.run(RepoManagerImpl.java:521)
+	at com.android.repository.api.RepoManager$DummyProgressRunner.runSyncWithProgress(RepoManager.java:397)
+	at com.android.repository.impl.manager.RepoManagerImpl.load(RepoManagerImpl.java:365)
+	at com.android.repository.api.RepoManager.loadSynchronously(RepoManager.java:290)
+	at com.android.sdklib.repository.AndroidSdkHandler$RepoConfig.createRepoManager(AndroidSdkHandler.java:731)
+	at com.android.sdklib.repository.AndroidSdkHandler.getSdkManager(AndroidSdkHandler.java:297)
+	at com.android.builder.sdk.DefaultSdkLoader.init(DefaultSdkLoader.java:386)
+	at com.android.builder.sdk.DefaultSdkLoader.getSdkInfo(DefaultSdkLoader.java:367)
+	at com.android.build.gradle.internal.SdkHandler.initTarget(SdkHandler.java:114)
+	at com.android.build.gradle.internal.SdkFullLoadingStrategy.init(SdkFullLoadingStrategy.kt:52)
+	at com.android.build.gradle.internal.SdkFullLoadingStrategy.getTargetBootClasspath(SdkFullLoadingStrategy.kt:73)
+	at com.android.build.gradle.internal.SdkLoadingStrategy.getTargetBootClasspath(SdkLoadingStrategy.kt:35)
+	at com.android.build.gradle.internal.SdkComponents$targetBootClasspathProvider$1.call(SdkComponents.kt:116)
+	at com.android.build.gradle.internal.SdkComponents$targetBootClasspathProvider$1.call(SdkComponents.kt:39)
+	at org.gradle.api.internal.provider.DefaultProvider.getOrNull(DefaultProvider.java:41)
+	at org.gradle.api.internal.provider.AbstractReadOnlyProvider.get(AbstractReadOnlyProvider.java:27)
+	at org.gradle.api.internal.provider.AbstractMappingProvider.get(AbstractMappingProvider.java:49)
+	at org.gradle.api.internal.provider.AbstractMinimalProvider.visitDependencies(AbstractMinimalProvider.java:76)
+	at org.gradle.api.internal.tasks.CachingTaskDependencyResolveContext$TaskGraphImpl.getNodeValues(CachingTaskDependencyResolveContext.java:106)
+	at org.gradle.internal.graph.CachingDirectedGraphWalker$GraphWithEmptyEdges.getNodeValues(CachingDirectedGraphWalker.java:211)
+	at org.gradle.internal.graph.CachingDirectedGraphWalker.doSearch(CachingDirectedGraphWalker.java:121)
+	at org.gradle.internal.graph.CachingDirectedGraphWalker.findValues(CachingDirectedGraphWalker.java:73)
+	at org.gradle.api.internal.tasks.CachingTaskDependencyResolveContext.getDependencies(CachingTaskDependencyResolveContext.java:66)
+	at org.gradle.execution.plan.TaskDependencyResolver.resolveDependenciesFor(TaskDependencyResolver.java:46)
+	at org.gradle.execution.plan.LocalTaskNode.getDependencies(LocalTaskNode.java:106)
+	at org.gradle.execution.plan.LocalTaskNode.resolveDependencies(LocalTaskNode.java:79)
+	at org.gradle.execution.plan.DefaultExecutionPlan.addEntryTasks(DefaultExecutionPlan.java:175)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.addEntryTasks(DefaultTaskExecutionGraph.java:139)
+	at org.gradle.execution.TaskNameResolvingBuildConfigurationAction.configure(TaskNameResolvingBuildConfigurationAction.java:48)
+	at org.gradle.execution.DefaultBuildConfigurationActionExecuter.configure(DefaultBuildConfigurationActionExecuter.java:57)
+	at org.gradle.execution.DefaultBuildConfigurationActionExecuter.access$200(DefaultBuildConfigurationActionExecuter.java:26)
+	at org.gradle.execution.DefaultBuildConfigurationActionExecuter$2.proceed(DefaultBuildConfigurationActionExecuter.java:63)
+	at org.gradle.execution.DefaultTasksBuildExecutionAction.configure(DefaultTasksBuildExecutionAction.java:44)
+	at org.gradle.execution.DefaultBuildConfigurationActionExecuter.configure(DefaultBuildConfigurationActionExecuter.java:57)
+	at org.gradle.execution.DefaultBuildConfigurationActionExecuter.access$200(DefaultBuildConfigurationActionExecuter.java:26)
+	at org.gradle.execution.DefaultBuildConfigurationActionExecuter$2.proceed(DefaultBuildConfigurationActionExecuter.java:63)
+	at org.gradle.execution.ExcludedTaskFilteringBuildConfigurationAction.configure(ExcludedTaskFilteringBuildConfigurationAction.java:47)
+	at org.gradle.execution.DefaultBuildConfigurationActionExecuter.configure(DefaultBuildConfigurationActionExecuter.java:57)
+	at org.gradle.execution.DefaultBuildConfigurationActionExecuter.access$200(DefaultBuildConfigurationActionExecuter.java:26)
+	at org.gradle.execution.DefaultBuildConfigurationActionExecuter$1.run(DefaultBuildConfigurationActionExecuter.java:43)
+	at org.gradle.internal.Factories$1.create(Factories.java:25)
+	at org.gradle.api.internal.project.DefaultProjectStateRegistry.withLenientState(DefaultProjectStateRegistry.java:132)
+	at org.gradle.api.internal.project.DefaultProjectStateRegistry.withLenientState(DefaultProjectStateRegistry.java:124)
+	at org.gradle.execution.DefaultBuildConfigurationActionExecuter.select(DefaultBuildConfigurationActionExecuter.java:39)
+	at org.gradle.initialization.DefaultTaskExecutionPreparer.prepareForTaskExecution(DefaultTaskExecutionPreparer.java:38)
+	at org.gradle.initialization.NotifyingTaskExecutionPreparer$CalculateTaskGraph.populateTaskGraph(NotifyingTaskExecutionPreparer.java:82)
+	at org.gradle.initialization.NotifyingTaskExecutionPreparer$CalculateTaskGraph.run(NotifyingTaskExecutionPreparer.java:57)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor$RunnableBuildOperationWorker.execute(DefaultBuildOperationExecutor.java:402)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor$RunnableBuildOperationWorker.execute(DefaultBuildOperationExecutor.java:394)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor$1.execute(DefaultBuildOperationExecutor.java:165)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.execute(DefaultBuildOperationExecutor.java:250)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.execute(DefaultBuildOperationExecutor.java:158)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.run(DefaultBuildOperationExecutor.java:92)
+	at org.gradle.internal.operations.DelegatingBuildOperationExecutor.run(DelegatingBuildOperationExecutor.java:31)
+	at org.gradle.initialization.NotifyingTaskExecutionPreparer.prepareForTaskExecution(NotifyingTaskExecutionPreparer.java:45)
+	at org.gradle.initialization.DefaultGradleLauncher.prepareTaskExecution(DefaultGradleLauncher.java:205)
+	at org.gradle.initialization.DefaultGradleLauncher.doClassicBuildStages(DefaultGradleLauncher.java:141)
+	at org.gradle.initialization.DefaultGradleLauncher.doBuildStages(DefaultGradleLauncher.java:125)
+	at org.gradle.initialization.DefaultGradleLauncher.executeTasks(DefaultGradleLauncher.java:105)
+	at org.gradle.internal.invocation.GradleBuildController$1.execute(GradleBuildController.java:58)
+	at org.gradle.internal.invocation.GradleBuildController$1.execute(GradleBuildController.java:55)
+	at org.gradle.internal.invocation.GradleBuildController$3.create(GradleBuildController.java:82)
+	at org.gradle.internal.invocation.GradleBuildController$3.create(GradleBuildController.java:75)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocks(DefaultWorkerLeaseService.java:183)
+	at org.gradle.internal.work.StopShieldingWorkerLeaseService.withLocks(StopShieldingWorkerLeaseService.java:40)
+	at org.gradle.internal.invocation.GradleBuildController.doBuild(GradleBuildController.java:75)
+	at org.gradle.internal.invocation.GradleBuildController.run(GradleBuildController.java:55)
+	at org.gradle.tooling.internal.provider.ExecuteBuildActionRunner.run(ExecuteBuildActionRunner.java:31)
+	at org.gradle.launcher.exec.ChainingBuildActionRunner.run(ChainingBuildActionRunner.java:35)
+	at org.gradle.launcher.exec.BuildOutcomeReportingBuildActionRunner.run(BuildOutcomeReportingBuildActionRunner.java:58)
+	at org.gradle.tooling.internal.provider.ValidatingBuildActionRunner.run(ValidatingBuildActionRunner.java:32)
+	at org.gradle.launcher.exec.BuildCompletionNotifyingBuildActionRunner.run(BuildCompletionNotifyingBuildActionRunner.java:39)
+	at org.gradle.launcher.exec.RunAsBuildOperationBuildActionRunner$3.call(RunAsBuildOperationBuildActionRunner.java:51)
+	at org.gradle.launcher.exec.RunAsBuildOperationBuildActionRunner$3.call(RunAsBuildOperationBuildActionRunner.java:45)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor$CallableBuildOperationWorker.execute(DefaultBuildOperationExecutor.java:416)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor$CallableBuildOperationWorker.execute(DefaultBuildOperationExecutor.java:406)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor$1.execute(DefaultBuildOperationExecutor.java:165)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.execute(DefaultBuildOperationExecutor.java:250)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.execute(DefaultBuildOperationExecutor.java:158)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.call(DefaultBuildOperationExecutor.java:102)
+	at org.gradle.internal.operations.DelegatingBuildOperationExecutor.call(DelegatingBuildOperationExecutor.java:36)
+	at org.gradle.launcher.exec.RunAsBuildOperationBuildActionRunner.run(RunAsBuildOperationBuildActionRunner.java:45)
+	at org.gradle.launcher.exec.InProcessBuildActionExecuter$1.transform(InProcessBuildActionExecuter.java:49)
+	at org.gradle.launcher.exec.InProcessBuildActionExecuter$1.transform(InProcessBuildActionExecuter.java:46)
+	at org.gradle.composite.internal.DefaultRootBuildState.run(DefaultRootBuildState.java:78)
+	at org.gradle.launcher.exec.InProcessBuildActionExecuter.execute(InProcessBuildActionExecuter.java:46)
+	at org.gradle.launcher.exec.InProcessBuildActionExecuter.execute(InProcessBuildActionExecuter.java:31)
+	at org.gradle.launcher.exec.BuildTreeScopeBuildActionExecuter.execute(BuildTreeScopeBuildActionExecuter.java:42)
+	at org.gradle.launcher.exec.BuildTreeScopeBuildActionExecuter.execute(BuildTreeScopeBuildActionExecuter.java:28)
+	at org.gradle.tooling.internal.provider.ContinuousBuildActionExecuter.execute(ContinuousBuildActionExecuter.java:78)
+	at org.gradle.tooling.internal.provider.ContinuousBuildActionExecuter.execute(ContinuousBuildActionExecuter.java:52)
+	at org.gradle.tooling.internal.provider.SubscribableBuildActionExecuter.execute(SubscribableBuildActionExecuter.java:59)
+	at org.gradle.tooling.internal.provider.SubscribableBuildActionExecuter.execute(SubscribableBuildActionExecuter.java:36)
+	at org.gradle.tooling.internal.provider.SessionScopeBuildActionExecuter.execute(SessionScopeBuildActionExecuter.java:68)
+	at org.gradle.tooling.internal.provider.SessionScopeBuildActionExecuter.execute(SessionScopeBuildActionExecuter.java:38)
+	at org.gradle.tooling.internal.provider.GradleThreadBuildActionExecuter.execute(GradleThreadBuildActionExecuter.java:37)
+	at org.gradle.tooling.internal.provider.GradleThreadBuildActionExecuter.execute(GradleThreadBuildActionExecuter.java:26)
+	at org.gradle.tooling.internal.provider.ParallelismConfigurationBuildActionExecuter.execute(ParallelismConfigurationBuildActionExecuter.java:43)
+	at org.gradle.tooling.internal.provider.ParallelismConfigurationBuildActionExecuter.execute(ParallelismConfigurationBuildActionExecuter.java:29)
+	at org.gradle.tooling.internal.provider.StartParamsValidatingActionExecuter.execute(StartParamsValidatingActionExecuter.java:60)
+	at org.gradle.tooling.internal.provider.StartParamsValidatingActionExecuter.execute(StartParamsValidatingActionExecuter.java:32)
+	at org.gradle.tooling.internal.provider.SessionFailureReportingActionExecuter.execute(SessionFailureReportingActionExecuter.java:55)
+	at org.gradle.tooling.internal.provider.SessionFailureReportingActionExecuter.execute(SessionFailureReportingActionExecuter.java:41)
+	at org.gradle.tooling.internal.provider.SetupLoggingActionExecuter.execute(SetupLoggingActionExecuter.java:48)
+	at org.gradle.tooling.internal.provider.SetupLoggingActionExecuter.execute(SetupLoggingActionExecuter.java:32)
+	at org.gradle.launcher.daemon.server.exec.ExecuteBuild.doBuild(ExecuteBuild.java:67)
+	at org.gradle.launcher.daemon.server.exec.BuildCommandOnly.execute(BuildCommandOnly.java:36)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.WatchForDisconnection.execute(WatchForDisconnection.java:37)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.ResetDeprecationLogger.execute(ResetDeprecationLogger.java:26)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.RequestStopIfSingleUsedDaemon.execute(RequestStopIfSingleUsedDaemon.java:34)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.ForwardClientInput$2.call(ForwardClientInput.java:74)
+	at org.gradle.launcher.daemon.server.exec.ForwardClientInput$2.call(ForwardClientInput.java:72)
+	at org.gradle.util.Swapper.swap(Swapper.java:38)
+	at org.gradle.launcher.daemon.server.exec.ForwardClientInput.execute(ForwardClientInput.java:72)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.LogAndCheckHealth.execute(LogAndCheckHealth.java:50)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.LogToClient.doBuild(LogToClient.java:62)
+	at org.gradle.launcher.daemon.server.exec.BuildCommandOnly.execute(BuildCommandOnly.java:36)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.EstablishBuildEnvironment.doBuild(EstablishBuildEnvironment.java:81)
+	at org.gradle.launcher.daemon.server.exec.BuildCommandOnly.execute(BuildCommandOnly.java:36)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.StartBuildOrRespondWithBusy$1.run(StartBuildOrRespondWithBusy.java:50)
+	at org.gradle.launcher.daemon.server.DaemonStateCoordinator$1.run(DaemonStateCoordinator.java:295)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:63)
+	at org.gradle.internal.concurrent.ManagedExecutorImpl$1.run(ManagedExecutorImpl.java:46)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+	at org.gradle.internal.concurrent.ThreadFactoryImpl$ManagedThreadRunnable.run(ThreadFactoryImpl.java:55)
+	at java.base/java.lang.Thread.run(Thread.java:829)
+
+�����Ԫ�� (uri:"", local:"extension-level")������Ԫ��Ϊ<{}codename>,<{}layoutlib>,<{}api-level>
+�����Ԫ�� (uri:"", local:"base-extension")������Ԫ��Ϊ<{}codename>,<{}layoutlib>,<{}api-level>
+Parsing C:\Users\Happy\AppData\Local\Android\Sdk\system-images\android-33\google_apis\arm64-v8a\package.xml
+Mapping new ns http://schemas.android.com/repository/android/common/02 to old ns http://schemas.android.com/repository/android/common/01
+Mapping new ns http://schemas.android.com/repository/android/generic/02 to old ns http://schemas.android.com/repository/android/generic/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/addon2/02 to old ns http://schemas.android.com/sdk/android/repo/addon2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/addon2/03 to old ns http://schemas.android.com/sdk/android/repo/addon2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/repository2/02 to old ns http://schemas.android.com/sdk/android/repo/repository2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/repository2/03 to old ns http://schemas.android.com/sdk/android/repo/repository2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/sys-img2/03 to old ns http://schemas.android.com/sdk/android/repo/sys-img2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/sys-img2/02 to old ns http://schemas.android.com/sdk/android/repo/sys-img2/01
+�����Ԫ�� (uri:"", local:"base-extension")������Ԫ��Ϊ<{}vendor>,<{}codename>,<{}abi>,<{}api-level>,<{}tag>
+Parsing C:\Users\Happy\AppData\Local\Android\Sdk\system-images\android-36-ext19\google_apis\x86_64\package.xml
+Mapping new ns http://schemas.android.com/repository/android/common/02 to old ns http://schemas.android.com/repository/android/common/01
+Mapping new ns http://schemas.android.com/repository/android/generic/02 to old ns http://schemas.android.com/repository/android/generic/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/addon2/02 to old ns http://schemas.android.com/sdk/android/repo/addon2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/addon2/03 to old ns http://schemas.android.com/sdk/android/repo/addon2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/repository2/02 to old ns http://schemas.android.com/sdk/android/repo/repository2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/repository2/03 to old ns http://schemas.android.com/sdk/android/repo/repository2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/sys-img2/03 to old ns http://schemas.android.com/sdk/android/repo/sys-img2/01
+Mapping new ns http://schemas.android.com/sdk/android/repo/sys-img2/02 to old ns http://schemas.android.com/sdk/android/repo/sys-img2/01
+Not a number: 36x:
+java.lang.NumberFormatException: Not a number: 36x
+	at com.sun.xml.bind.DatatypeConverterImpl._parseInt(DatatypeConverterImpl.java:124)
+	at com.sun.xml.bind.v2.model.impl.RuntimeBuiltinLeafInfoImpl$17.parse(RuntimeBuiltinLeafInfoImpl.java:738)
+	at com.sun.xml.bind.v2.model.impl.RuntimeBuiltinLeafInfoImpl$17.parse(RuntimeBuiltinLeafInfoImpl.java:736)
+	at com.sun.xml.bind.v2.runtime.unmarshaller.TextLoader.text(TextLoader.java:69)
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallingContext.text(UnmarshallingContext.java:589)
+	at com.sun.xml.bind.v2.runtime.unmarshaller.SAXConnector.processText(SAXConnector.java:213)
+	at com.sun.xml.bind.v2.runtime.unmarshaller.SAXConnector.endElement(SAXConnector.java:176)
+	at java.xml/org.xml.sax.helpers.XMLFilterImpl.endElement(XMLFilterImpl.java:570)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.endElement(AbstractSAXParser.java:610)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanEndElement(XMLDocumentFragmentScannerImpl.java:1718)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl$FragmentContentDriver.next(XMLDocumentFragmentScannerImpl.java:2883)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl.next(XMLDocumentScannerImpl.java:605)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLNSDocumentScannerImpl.next(XMLNSDocumentScannerImpl.java:112)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanDocument(XMLDocumentFragmentScannerImpl.java:534)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:888)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:824)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XMLParser.parse(XMLParser.java:141)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.parse(AbstractSAXParser.java:1216)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl$JAXPSAXParser.parse(SAXParserImpl.java:635)
+	at java.xml/org.xml.sax.helpers.XMLFilterImpl.parse(XMLFilterImpl.java:357)
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallerImpl.unmarshal0(UnmarshallerImpl.java:258)
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallerImpl.unmarshal(UnmarshallerImpl.java:229)
+	at javax.xml.bind.helpers.AbstractUnmarshallerImpl.unmarshal(AbstractUnmarshallerImpl.java:155)
+	at javax.xml.bind.helpers.AbstractUnmarshallerImpl.unmarshal(AbstractUnmarshallerImpl.java:138)
+	at com.android.repository.impl.meta.SchemaModuleUtil.unmarshal(SchemaModuleUtil.java:192)
+	at com.android.repository.impl.manager.LocalRepoLoaderImpl.parsePackage(LocalRepoLoaderImpl.java:313)
+	at com.android.repository.impl.manager.LocalRepoLoaderImpl.parsePackages(LocalRepoLoaderImpl.java:160)
+	at com.android.repository.impl.manager.LocalRepoLoaderImpl.getPackages(LocalRepoLoaderImpl.java:125)
+	at com.android.repository.impl.manager.RepoManagerImpl$LoadTask.run(RepoManagerImpl.java:521)
+	at com.android.repository.api.RepoManager$DummyProgressRunner.runSyncWithProgress(RepoManager.java:397)
+	at com.android.repository.impl.manager.RepoManagerImpl.load(RepoManagerImpl.java:365)
+	at com.android.repository.api.RepoManager.loadSynchronously(RepoManager.java:290)
+	at com.android.sdklib.repository.AndroidSdkHandler$RepoConfig.createRepoManager(AndroidSdkHandler.java:731)
+	at com.android.sdklib.repository.AndroidSdkHandler.getSdkManager(AndroidSdkHandler.java:297)
+	at com.android.builder.sdk.DefaultSdkLoader.init(DefaultSdkLoader.java:386)
+	at com.android.builder.sdk.DefaultSdkLoader.getSdkInfo(DefaultSdkLoader.java:367)
+	at com.android.build.gradle.internal.SdkHandler.initTarget(SdkHandler.java:114)
+	at com.android.build.gradle.internal.SdkFullLoadingStrategy.init(SdkFullLoadingStrategy.kt:52)
+	at com.android.build.gradle.internal.SdkFullLoadingStrategy.getTargetBootClasspath(SdkFullLoadingStrategy.kt:73)
+	at com.android.build.gradle.internal.SdkLoadingStrategy.getTargetBootClasspath(SdkLoadingStrategy.kt:35)
+	at com.android.build.gradle.internal.SdkComponents$targetBootClasspathProvider$1.call(SdkComponents.kt:116)
+	at com.android.build.gradle.internal.SdkComponents$targetBootClasspathProvider$1.call(SdkComponents.kt:39)
+	at org.gradle.api.internal.provider.DefaultProvider.getOrNull(DefaultProvider.java:41)
+	at org.gradle.api.internal.provider.AbstractReadOnlyProvider.get(AbstractReadOnlyProvider.java:27)
+	at org.gradle.api.internal.provider.AbstractMappingProvider.get(AbstractMappingProvider.java:49)
+	at org.gradle.api.internal.provider.AbstractMinimalProvider.visitDependencies(AbstractMinimalProvider.java:76)
+	at org.gradle.api.internal.tasks.CachingTaskDependencyResolveContext$TaskGraphImpl.getNodeValues(CachingTaskDependencyResolveContext.java:106)
+	at org.gradle.internal.graph.CachingDirectedGraphWalker$GraphWithEmptyEdges.getNodeValues(CachingDirectedGraphWalker.java:211)
+	at org.gradle.internal.graph.CachingDirectedGraphWalker.doSearch(CachingDirectedGraphWalker.java:121)
+	at org.gradle.internal.graph.CachingDirectedGraphWalker.findValues(CachingDirectedGraphWalker.java:73)
+	at org.gradle.api.internal.tasks.CachingTaskDependencyResolveContext.getDependencies(CachingTaskDependencyResolveContext.java:66)
+	at org.gradle.execution.plan.TaskDependencyResolver.resolveDependenciesFor(TaskDependencyResolver.java:46)
+	at org.gradle.execution.plan.LocalTaskNode.getDependencies(LocalTaskNode.java:106)
+	at org.gradle.execution.plan.LocalTaskNode.resolveDependencies(LocalTaskNode.java:79)
+	at org.gradle.execution.plan.DefaultExecutionPlan.addEntryTasks(DefaultExecutionPlan.java:175)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.addEntryTasks(DefaultTaskExecutionGraph.java:139)
+	at org.gradle.execution.TaskNameResolvingBuildConfigurationAction.configure(TaskNameResolvingBuildConfigurationAction.java:48)
+	at org.gradle.execution.DefaultBuildConfigurationActionExecuter.configure(DefaultBuildConfigurationActionExecuter.java:57)
+	at org.gradle.execution.DefaultBuildConfigurationActionExecuter.access$200(DefaultBuildConfigurationActionExecuter.java:26)
+	at org.gradle.execution.DefaultBuildConfigurationActionExecuter$2.proceed(DefaultBuildConfigurationActionExecuter.java:63)
+	at org.gradle.execution.DefaultTasksBuildExecutionAction.configure(DefaultTasksBuildExecutionAction.java:44)
+	at org.gradle.execution.DefaultBuildConfigurationActionExecuter.configure(DefaultBuildConfigurationActionExecuter.java:57)
+	at org.gradle.execution.DefaultBuildConfigurationActionExecuter.access$200(DefaultBuildConfigurationActionExecuter.java:26)
+	at org.gradle.execution.DefaultBuildConfigurationActionExecuter$2.proceed(DefaultBuildConfigurationActionExecuter.java:63)
+	at org.gradle.execution.ExcludedTaskFilteringBuildConfigurationAction.configure(ExcludedTaskFilteringBuildConfigurationAction.java:47)
+	at org.gradle.execution.DefaultBuildConfigurationActionExecuter.configure(DefaultBuildConfigurationActionExecuter.java:57)
+	at org.gradle.execution.DefaultBuildConfigurationActionExecuter.access$200(DefaultBuildConfigurationActionExecuter.java:26)
+	at org.gradle.execution.DefaultBuildConfigurationActionExecuter$1.run(DefaultBuildConfigurationActionExecuter.java:43)
+	at org.gradle.internal.Factories$1.create(Factories.java:25)
+	at org.gradle.api.internal.project.DefaultProjectStateRegistry.withLenientState(DefaultProjectStateRegistry.java:132)
+	at org.gradle.api.internal.project.DefaultProjectStateRegistry.withLenientState(DefaultProjectStateRegistry.java:124)
+	at org.gradle.execution.DefaultBuildConfigurationActionExecuter.select(DefaultBuildConfigurationActionExecuter.java:39)
+	at org.gradle.initialization.DefaultTaskExecutionPreparer.prepareForTaskExecution(DefaultTaskExecutionPreparer.java:38)
+	at org.gradle.initialization.NotifyingTaskExecutionPreparer$CalculateTaskGraph.populateTaskGraph(NotifyingTaskExecutionPreparer.java:82)
+	at org.gradle.initialization.NotifyingTaskExecutionPreparer$CalculateTaskGraph.run(NotifyingTaskExecutionPreparer.java:57)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor$RunnableBuildOperationWorker.execute(DefaultBuildOperationExecutor.java:402)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor$RunnableBuildOperationWorker.execute(DefaultBuildOperationExecutor.java:394)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor$1.execute(DefaultBuildOperationExecutor.java:165)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.execute(DefaultBuildOperationExecutor.java:250)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.execute(DefaultBuildOperationExecutor.java:158)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.run(DefaultBuildOperationExecutor.java:92)
+	at org.gradle.internal.operations.DelegatingBuildOperationExecutor.run(DelegatingBuildOperationExecutor.java:31)
+	at org.gradle.initialization.NotifyingTaskExecutionPreparer.prepareForTaskExecution(NotifyingTaskExecutionPreparer.java:45)
+	at org.gradle.initialization.DefaultGradleLauncher.prepareTaskExecution(DefaultGradleLauncher.java:205)
+	at org.gradle.initialization.DefaultGradleLauncher.doClassicBuildStages(DefaultGradleLauncher.java:141)
+	at org.gradle.initialization.DefaultGradleLauncher.doBuildStages(DefaultGradleLauncher.java:125)
+	at org.gradle.initialization.DefaultGradleLauncher.executeTasks(DefaultGradleLauncher.java:105)
+	at org.gradle.internal.invocation.GradleBuildController$1.execute(GradleBuildController.java:58)
+	at org.gradle.internal.invocation.GradleBuildController$1.execute(GradleBuildController.java:55)
+	at org.gradle.internal.invocation.GradleBuildController$3.create(GradleBuildController.java:82)
+	at org.gradle.internal.invocation.GradleBuildController$3.create(GradleBuildController.java:75)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocks(DefaultWorkerLeaseService.java:183)
+	at org.gradle.internal.work.StopShieldingWorkerLeaseService.withLocks(StopShieldingWorkerLeaseService.java:40)
+	at org.gradle.internal.invocation.GradleBuildController.doBuild(GradleBuildController.java:75)
+	at org.gradle.internal.invocation.GradleBuildController.run(GradleBuildController.java:55)
+	at org.gradle.tooling.internal.provider.ExecuteBuildActionRunner.run(ExecuteBuildActionRunner.java:31)
+	at org.gradle.launcher.exec.ChainingBuildActionRunner.run(ChainingBuildActionRunner.java:35)
+	at org.gradle.launcher.exec.BuildOutcomeReportingBuildActionRunner.run(BuildOutcomeReportingBuildActionRunner.java:58)
+	at org.gradle.tooling.internal.provider.ValidatingBuildActionRunner.run(ValidatingBuildActionRunner.java:32)
+	at org.gradle.launcher.exec.BuildCompletionNotifyingBuildActionRunner.run(BuildCompletionNotifyingBuildActionRunner.java:39)
+	at org.gradle.launcher.exec.RunAsBuildOperationBuildActionRunner$3.call(RunAsBuildOperationBuildActionRunner.java:51)
+	at org.gradle.launcher.exec.RunAsBuildOperationBuildActionRunner$3.call(RunAsBuildOperationBuildActionRunner.java:45)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor$CallableBuildOperationWorker.execute(DefaultBuildOperationExecutor.java:416)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor$CallableBuildOperationWorker.execute(DefaultBuildOperationExecutor.java:406)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor$1.execute(DefaultBuildOperationExecutor.java:165)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.execute(DefaultBuildOperationExecutor.java:250)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.execute(DefaultBuildOperationExecutor.java:158)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.call(DefaultBuildOperationExecutor.java:102)
+	at org.gradle.internal.operations.DelegatingBuildOperationExecutor.call(DelegatingBuildOperationExecutor.java:36)
+	at org.gradle.launcher.exec.RunAsBuildOperationBuildActionRunner.run(RunAsBuildOperationBuildActionRunner.java:45)
+	at org.gradle.launcher.exec.InProcessBuildActionExecuter$1.transform(InProcessBuildActionExecuter.java:49)
+	at org.gradle.launcher.exec.InProcessBuildActionExecuter$1.transform(InProcessBuildActionExecuter.java:46)
+	at org.gradle.composite.internal.DefaultRootBuildState.run(DefaultRootBuildState.java:78)
+	at org.gradle.launcher.exec.InProcessBuildActionExecuter.execute(InProcessBuildActionExecuter.java:46)
+	at org.gradle.launcher.exec.InProcessBuildActionExecuter.execute(InProcessBuildActionExecuter.java:31)
+	at org.gradle.launcher.exec.BuildTreeScopeBuildActionExecuter.execute(BuildTreeScopeBuildActionExecuter.java:42)
+	at org.gradle.launcher.exec.BuildTreeScopeBuildActionExecuter.execute(BuildTreeScopeBuildActionExecuter.java:28)
+	at org.gradle.tooling.internal.provider.ContinuousBuildActionExecuter.execute(ContinuousBuildActionExecuter.java:78)
+	at org.gradle.tooling.internal.provider.ContinuousBuildActionExecuter.execute(ContinuousBuildActionExecuter.java:52)
+	at org.gradle.tooling.internal.provider.SubscribableBuildActionExecuter.execute(SubscribableBuildActionExecuter.java:59)
+	at org.gradle.tooling.internal.provider.SubscribableBuildActionExecuter.execute(SubscribableBuildActionExecuter.java:36)
+	at org.gradle.tooling.internal.provider.SessionScopeBuildActionExecuter.execute(SessionScopeBuildActionExecuter.java:68)
+	at org.gradle.tooling.internal.provider.SessionScopeBuildActionExecuter.execute(SessionScopeBuildActionExecuter.java:38)
+	at org.gradle.tooling.internal.provider.GradleThreadBuildActionExecuter.execute(GradleThreadBuildActionExecuter.java:37)
+	at org.gradle.tooling.internal.provider.GradleThreadBuildActionExecuter.execute(GradleThreadBuildActionExecuter.java:26)
+	at org.gradle.tooling.internal.provider.ParallelismConfigurationBuildActionExecuter.execute(ParallelismConfigurationBuildActionExecuter.java:43)
+	at org.gradle.tooling.internal.provider.ParallelismConfigurationBuildActionExecuter.execute(ParallelismConfigurationBuildActionExecuter.java:29)
+	at org.gradle.tooling.internal.provider.StartParamsValidatingActionExecuter.execute(StartParamsValidatingActionExecuter.java:60)
+	at org.gradle.tooling.internal.provider.StartParamsValidatingActionExecuter.execute(StartParamsValidatingActionExecuter.java:32)
+	at org.gradle.tooling.internal.provider.SessionFailureReportingActionExecuter.execute(SessionFailureReportingActionExecuter.java:55)
+	at org.gradle.tooling.internal.provider.SessionFailureReportingActionExecuter.execute(SessionFailureReportingActionExecuter.java:41)
+	at org.gradle.tooling.internal.provider.SetupLoggingActionExecuter.execute(SetupLoggingActionExecuter.java:48)
+	at org.gradle.tooling.internal.provider.SetupLoggingActionExecuter.execute(SetupLoggingActionExecuter.java:32)
+	at org.gradle.launcher.daemon.server.exec.ExecuteBuild.doBuild(ExecuteBuild.java:67)
+	at org.gradle.launcher.daemon.server.exec.BuildCommandOnly.execute(BuildCommandOnly.java:36)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.WatchForDisconnection.execute(WatchForDisconnection.java:37)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.ResetDeprecationLogger.execute(ResetDeprecationLogger.java:26)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.RequestStopIfSingleUsedDaemon.execute(RequestStopIfSingleUsedDaemon.java:34)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.ForwardClientInput$2.call(ForwardClientInput.java:74)
+	at org.gradle.launcher.daemon.server.exec.ForwardClientInput$2.call(ForwardClientInput.java:72)
+	at org.gradle.util.Swapper.swap(Swapper.java:38)
+	at org.gradle.launcher.daemon.server.exec.ForwardClientInput.execute(ForwardClientInput.java:72)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.LogAndCheckHealth.execute(LogAndCheckHealth.java:50)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.LogToClient.doBuild(LogToClient.java:62)
+	at org.gradle.launcher.daemon.server.exec.BuildCommandOnly.execute(BuildCommandOnly.java:36)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.EstablishBuildEnvironment.doBuild(EstablishBuildEnvironment.java:81)
+	at org.gradle.launcher.daemon.server.exec.BuildCommandOnly.execute(BuildCommandOnly.java:36)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.StartBuildOrRespondWithBusy$1.run(StartBuildOrRespondWithBusy.java:50)
+	at org.gradle.launcher.daemon.server.DaemonStateCoordinator$1.run(DaemonStateCoordinator.java:295)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:63)
+	at org.gradle.internal.concurrent.ManagedExecutorImpl$1.run(ManagedExecutorImpl.java:46)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+	at org.gradle.internal.concurrent.ThreadFactoryImpl$ManagedThreadRunnable.run(ThreadFactoryImpl.java:55)
+	at java.base/java.lang.Thread.run(Thread.java:829)
+
+�����Ԫ�� (uri:"", local:"extension-level")������Ԫ��Ϊ<{}vendor>,<{}codename>,<{}abi>,<{}api-level>,<{}tag>
+�����Ԫ�� (uri:"", local:"base-extension")������Ԫ��Ϊ<{}vendor>,<{}codename>,<{}abi>,<{}api-level>,<{}tag>
+SDK initialized in 271 ms
+Tasks to be executed: [task ':preBuild', task ':preReleaseBuild', task ':compileReleaseAidl', task ':compileReleaseRenderscript', task ':checkReleaseManifest', task ':generateReleaseBuildConfig', task ':javaPreCompileRelease', task ':mainApkListPersistenceRelease', task ':generateReleaseResValues', task ':generateReleaseResources', task ':mergeReleaseResources', task ':createReleaseCompatibleScreenManifests', task ':processReleaseManifest', task ':processReleaseResources', task ':compileReleaseJavaWithJavac', task ':compileReleaseSources', task ':prepareLintJar', task ':lintVitalRelease', task ':checkReleaseDuplicateClasses', task ':mergeExtDexRelease', task ':transformClassesWithDexBuilderForRelease', task ':mergeDexRelease', task ':mergeReleaseShaders', task ':compileReleaseShaders', task ':generateReleaseAssets', task ':mergeReleaseAssets', task ':processReleaseJavaRes', task ':mergeReleaseJavaResource', task ':signingConfigWriterRelease', task ':mergeReleaseJniLibFolders', task ':mergeReleaseNativeLibs', task ':stripReleaseDebugSymbols', task ':packageRelease', task ':assembleRelease']
+:preBuild (Thread[Daemon worker,5,main]) started.
+
+> Task :preBuild UP-TO-DATE
+Task :preBuild in android-build Starting
+Skipping task ':preBuild' as it has no actions.
+Task :preBuild in android-build Finished
+:preBuild (Thread[Daemon worker,5,main]) completed. Took 0.022 secs.
+:preReleaseBuild (Thread[Daemon worker,5,main]) started.
+
+> Task :preReleaseBuild UP-TO-DATE
+Task :preReleaseBuild in android-build Starting
+Skipping task ':preReleaseBuild' as it has no actions.
+Task :preReleaseBuild in android-build Finished
+:preReleaseBuild (Thread[Daemon worker,5,main]) completed. Took 0.0 secs.
+:compileReleaseAidl (Thread[Daemon worker,5,main]) started.
+Starting process 'command 'C:\Users\Happy\AppData\Local\Android\Sdk\build-tools\28.0.3\aidl.exe''. Working directory: C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build Command: C:\Users\Happy\AppData\Local\Android\Sdk\build-tools\28.0.3\aidl.exe -pC:\Users\Happy\AppData\Local\Android\Sdk\platforms\android-28\framework.aidl -oC:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\generated\aidl_source_output_dir\release\compileReleaseAidl\out -IC:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\src\release\aidl -IC:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\src -IC:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\aidl -IC:\Qt\5.14.2-android\5.14.2\android\src\android\java\src -dC:\Users\Happy\AppData\Local\Temp\aidl13245795227780299465.d C:\Qt\5.14.2-android\5.14.2\android\src\android\java\src\org\kde\necessitas\ministro\IMinistro.aidl
+Successfully started process 'command 'C:\Users\Happy\AppData\Local\Android\Sdk\build-tools\28.0.3\aidl.exe''
+Starting process 'command 'C:\Users\Happy\AppData\Local\Android\Sdk\build-tools\28.0.3\aidl.exe''. Working directory: C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build Command: C:\Users\Happy\AppData\Local\Android\Sdk\build-tools\28.0.3\aidl.exe -pC:\Users\Happy\AppData\Local\Android\Sdk\platforms\android-28\framework.aidl -oC:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\generated\aidl_source_output_dir\release\compileReleaseAidl\out -IC:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\src\release\aidl -IC:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\src -IC:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\aidl -IC:\Qt\5.14.2-android\5.14.2\android\src\android\java\src -dC:\Users\Happy\AppData\Local\Temp\aidl3411646431014760924.d C:\Qt\5.14.2-android\5.14.2\android\src\android\java\src\org\kde\necessitas\ministro\IMinistroCallback.aidl
+Successfully started process 'command 'C:\Users\Happy\AppData\Local\Android\Sdk\build-tools\28.0.3\aidl.exe''
+
+> Task :compileReleaseAidl
+Task :compileReleaseAidl in android-build Starting
+Caching disabled for task ':compileReleaseAidl' because:
+  Build cache is disabled
+Task ':compileReleaseAidl' is not up-to-date because:
+  No history is available.
+Task :compileReleaseAidl in android-build Finished
+:compileReleaseAidl (Thread[Daemon worker,5,main]) completed. Took 0.164 secs.
+:compileReleaseRenderscript (Thread[Daemon worker,5,main]) started.
+
+> Task :compileReleaseRenderscript NO-SOURCE
+Task :compileReleaseRenderscript in android-build Starting
+Skipping task ':compileReleaseRenderscript' as it has no source files and no previous output files.
+Task :compileReleaseRenderscript in android-build Finished
+:compileReleaseRenderscript (Thread[Daemon worker,5,main]) completed. Took 0.001 secs.
+:checkReleaseManifest (Thread[Daemon worker,5,main]) started.
+
+> Task :checkReleaseManifest
+Task :checkReleaseManifest in android-build Starting
+Caching disabled for task ':checkReleaseManifest' because:
+  Build cache is disabled
+Task ':checkReleaseManifest' is not up-to-date because:
+  No history is available.
+Task :checkReleaseManifest in android-build Finished
+:checkReleaseManifest (Thread[Daemon worker,5,main]) completed. Took 0.01 secs.
+:generateReleaseBuildConfig (Thread[Daemon worker,5,main]) started.
+
+> Task :generateReleaseBuildConfig
+Task :generateReleaseBuildConfig in android-build Starting
+Caching disabled for task ':generateReleaseBuildConfig' because:
+  Build cache is disabled
+Task ':generateReleaseBuildConfig' is not up-to-date because:
+  No history is available.
+Task :generateReleaseBuildConfig in android-build Finished
+:generateReleaseBuildConfig (Thread[Daemon worker,5,main]) completed. Took 0.017 secs.
+:javaPreCompileRelease (Thread[Daemon worker,5,main]) started.
+:mainApkListPersistenceRelease (Thread[Execution worker for ':' Thread 3,5,main]) started.
+
+> Task :mainApkListPersistenceRelease
+Task :mainApkListPersistenceRelease in android-build Starting
+Caching disabled for task ':mainApkListPersistenceRelease' because:
+  Build cache is disabled
+Task ':mainApkListPersistenceRelease' is not up-to-date because:
+  No history is available.
+Task :mainApkListPersistenceRelease in android-build Finished
+:mainApkListPersistenceRelease (Thread[Execution worker for ':' Thread 3,5,main]) completed. Took 0.007 secs.
+:generateReleaseResValues (Thread[Execution worker for ':' Thread 3,5,main]) started.
+
+> Task :generateReleaseResValues
+Task :generateReleaseResValues in android-build Starting
+Caching disabled for task ':generateReleaseResValues' because:
+  Build cache is disabled
+Task ':generateReleaseResValues' is not up-to-date because:
+  No history is available.
+Task :generateReleaseResValues in android-build Finished
+:generateReleaseResValues (Thread[Execution worker for ':' Thread 3,5,main]) completed. Took 0.008 secs.
+:generateReleaseResources (Thread[Execution worker for ':' Thread 3,5,main]) started.
+
+> Task :generateReleaseResources
+Task :generateReleaseResources in android-build Starting
+Skipping task ':generateReleaseResources' as it has no actions.
+Task :generateReleaseResources in android-build Finished
+:generateReleaseResources (Thread[Execution worker for ':' Thread 3,5,main]) completed. Took 0.0 secs.
+:mergeReleaseResources (Thread[Execution worker for ':' Thread 3,5,main]) started.
+
+> Task :javaPreCompileRelease
+Task :javaPreCompileRelease in android-build Starting
+Transforming file C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\QtAndroid.jar with IdentityTransform
+Caching disabled for IdentityTransform: C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\QtAndroid.jar because:
+  Build cache is disabled
+IdentityTransform: C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\QtAndroid.jar is not up-to-date because:
+  No history is available.
+Transforming file C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\QtAndroid.jar with IdentityTransform
+Caching disabled for task ':javaPreCompileRelease' because:
+  Build cache is disabled
+Task ':javaPreCompileRelease' is not up-to-date because:
+  No history is available.
+Transforming file C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\QtAndroid.jar with IdentityTransform
+Transforming file C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\QtAndroid.jar with IdentityTransform
+Task :javaPreCompileRelease in android-build Finished
+:javaPreCompileRelease (Thread[Daemon worker,5,main]) completed. Took 0.454 secs.
+:createReleaseCompatibleScreenManifests (Thread[Daemon worker,5,main]) started.
+
+> Task :createReleaseCompatibleScreenManifests
+Task :createReleaseCompatibleScreenManifests in android-build Starting
+Caching disabled for task ':createReleaseCompatibleScreenManifests' because:
+  Build cache is disabled
+Task ':createReleaseCompatibleScreenManifests' is not up-to-date because:
+  No history is available.
+Task :createReleaseCompatibleScreenManifests in android-build Finished
+:createReleaseCompatibleScreenManifests (Thread[Daemon worker,5,main]) completed. Took 0.021 secs.
+:processReleaseManifest (Thread[Daemon worker,5,main]) started.
+
+> Task :processReleaseManifest
+Task :processReleaseManifest in android-build Starting
+Caching disabled for task ':processReleaseManifest' because:
+  Build cache is disabled
+Task ':processReleaseManifest' is not up-to-date because:
+  No history is available.
+All input files are considered out-of-date for incremental task ':processReleaseManifest'.
+Unable do incremental execution: full task run
+Merging main manifest C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml
+
+Merging result: SUCCESS
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.xumou.xuvisionstudio"
+4    android:installLocation="auto"
+5    android:versionCode="1"
+6    android:versionName="1.0.0" > <!-- Android 9 (API 28) �𲽣�Ŀ�� API 28�������û�Ҫ�� -->
+7    <uses-sdk
+7-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:4:5-73
+8        android:minSdkVersion="28"
+8-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:4:15-41
+9        android:targetSdkVersion="28" />
+9-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:4:42-71
+10
+11    <!-- ���𹤾߻ᰴ Qt ģ�������Զ�����Ȩ�������� -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:7:5-67
+12-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:7:22-64
+13    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+13-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:8:5-81
+13-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:8:22-78
+14
+15    <supports-screens
+15-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:11:5-164
+16        android:anyDensity="true"
+16-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:11:80-105
+17        android:largeScreens="true"
+17-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:11:23-50
+18        android:normalScreens="true"
+18-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:11:51-79
+19        android:smallScreens="true"
+19-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:11:106-133
+20        android:xlargeScreens="true" />
+20-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:11:134-162
+21
+22    <application
+22-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:13:5-47:19
+23        android:name="org.qtproject.qt5.android.bindings.QtApplication"
+23-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:14:18-81
+24        android:extractNativeLibs="true"
+24-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:17:18-50
+25        android:hardwareAccelerated="true"
+25-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:13:18-52
+26        android:icon="@mipmap/ic_launcher"
+26-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:16:18-52
+27        android:label="XuVisionStudio" >
+27-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:15:18-48
+28        <activity
+28-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:18:9-46:20
+29            android:name="org.qtproject.qt5.android.bindings.QtActivity"
+29-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:19:19-79
+30            android:configChanges="orientation|uiMode|screenLayout|screenSize|smallestScreenSize|layoutDirection|locale|fontScale|keyboard|keyboardHidden|navigation|mcc|mnc|density"
+30-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:18:19-188
+31            android:label="XuVisionStudio"
+31-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:20:19-49
+32            android:launchMode="singleTop"
+32-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:22:19-49
+33            android:screenOrientation="sensorLandscape" >
+33-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:21:19-62
+34            <intent-filter>
+34-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:23:13-26:29
+35                <action android:name="android.intent.action.MAIN" />
+35-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:24:17-68
+35-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:24:25-66
+36
+37                <category android:name="android.intent.category.LAUNCHER" />
+37-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:25:17-76
+37-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:25:27-74
+38            </intent-filter>
+39
+40            <meta-data
+40-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:28:13-92
+41                android:name="android.app.lib_name"
+41-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:28:24-59
+42                android:value="XuVisionStudio" />
+42-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:28:60-90
+43            <meta-data
+43-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:29:13-112
+44                android:name="android.app.qt_sources_resource_id"
+44-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:29:24-73
+45                android:resource="@array/qt_sources" />
+45-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:29:74-110
+46            <meta-data
+46-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:30:13-87
+47                android:name="android.app.repository"
+47-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:30:24-61
+48                android:value="default" />
+48-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:30:62-85
+49            <meta-data
+49-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:31:13-106
+50                android:name="android.app.qt_libs_resource_id"
+50-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:31:24-70
+51                android:resource="@array/qt_libs" />
+51-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:31:71-104
+52            <meta-data
+52-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:32:13-116
+53                android:name="android.app.bundled_libs_resource_id"
+53-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:32:24-75
+54                android:resource="@array/bundled_libs" />
+54-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:32:76-114
+55            <meta-data
+55-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:33:13-91
+56                android:name="android.app.bundle_local_qt_libs"
+56-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:33:24-71
+57                android:value="1" />
+57-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:33:72-89
+58            <meta-data
+58-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:34:13-88
+59                android:name="android.app.use_local_qt_libs"
+59-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:34:24-68
+60                android:value="1" />
+60-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:34:69-86
+61            <meta-data
+61-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:35:13-100
+62                android:name="android.app.libs_prefix"
+62-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:35:24-62
+63                android:value="/data/local/tmp/qt/" />
+63-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:35:63-98
+64            <meta-data
+64-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:36:13-122
+65                android:name="android.app.load_local_libs_resource_id"
+65-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:36:24-78
+66                android:resource="@array/load_local_libs" />
+66-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:36:79-120
+67            <meta-data
+67-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:37:13-102
+68                android:name="android.app.load_local_jars"
+68-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:37:24-66
+69                android:value="jar/QtAndroid.jar" />
+69-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:37:67-100
+70            <meta-data
+70-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:38:13-89
+71                android:name="android.app.static_init_classes"
+71-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:38:24-70
+72                android:value="" />
+72-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:38:71-87
+73            <meta-data
+73-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:39:13-122
+74                android:name="android.app.ministro_not_found_msg"
+74-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:39:71-120
+75                android:value="@string/ministro_not_found_msg" />
+75-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:39:24-70
+76            <meta-data
+76-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:40:13-116
+77                android:name="android.app.ministro_needed_msg"
+77-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:40:68-114
+78                android:value="@string/ministro_needed_msg" />
+78-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:40:24-67
+79            <meta-data
+79-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:41:13-108
+80                android:name="android.app.fatal_error_msg"
+80-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:41:64-106
+81                android:value="@string/fatal_error_msg" />
+81-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:41:24-63
+82            <meta-data
+82-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:42:13-132
+83                android:name="android.app.unsupported_android_version"
+83-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:42:76-130
+84                android:value="@string/unsupported_android_version" />
+84-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:42:24-75
+85            <meta-data
+85-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:43:13-93
+86                android:name="android.app.background_running"
+86-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:43:24-69
+87                android:value="false" />
+87-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:43:70-91
+88            <meta-data
+88-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:44:13-99
+89                android:name="android.app.auto_screen_scale_factor"
+89-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:44:24-75
+90                android:value="false" />
+90-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:44:76-97
+91            <meta-data
+91-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:45:13-98
+92                android:name="android.app.extract_android_style"
+92-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:45:24-72
+93                android:value="default" />
+93-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\AndroidManifest.xml:45:73-96
+94        </activity>
+95    </application>
+96
+97</manifest>
+
+Merged manifest saved to C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\merged_manifests\release\AndroidManifest.xml
+Task :processReleaseManifest in android-build Finished
+:processReleaseManifest (Thread[Daemon worker,5,main]) completed. Took 0.148 secs.
+:prepareLintJar (Thread[Daemon worker,5,main]) started.
+
+> Task :prepareLintJar
+Task :prepareLintJar in android-build Starting
+Caching disabled for task ':prepareLintJar' because:
+  Build cache is disabled
+Task ':prepareLintJar' is not up-to-date because:
+  No history is available.
+Task :prepareLintJar in android-build Finished
+:prepareLintJar (Thread[Daemon worker,5,main]) completed. Took 0.004 secs.
+:checkReleaseDuplicateClasses (Thread[Daemon worker,5,main]) started.
+
+> Task :checkReleaseDuplicateClasses
+Task :checkReleaseDuplicateClasses in android-build Starting
+Transforming file C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\QtAndroid.jar with IdentityTransform
+Transforming file C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\QtAndroid.jar with IdentityTransform
+Caching disabled for task ':checkReleaseDuplicateClasses' because:
+  Build cache is disabled
+Task ':checkReleaseDuplicateClasses' is not up-to-date because:
+  No history is available.
+Transforming file C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\QtAndroid.jar with IdentityTransform
+Transforming file C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\QtAndroid.jar with IdentityTransform
+Task :checkReleaseDuplicateClasses in android-build Finished
+:checkReleaseDuplicateClasses (Thread[Daemon worker,5,main]) completed. Took 0.019 secs.
+:mergeExtDexRelease (Thread[Daemon worker,5,main]) started.
+
+> Task :mergeReleaseResources
+Task :mergeReleaseResources in android-build Starting
+Caching disabled for task ':mergeReleaseResources' because:
+  Build cache is disabled
+Task ':mergeReleaseResources' is not up-to-date because:
+  No history is available.
+All input files are considered out-of-date for incremental task ':mergeReleaseResources'.
+Unable do incremental execution: full task run
+Transforming artifact aapt2-windows.jar (com.android.tools.build:aapt2:3.5.0-5435860) with Aapt2Extractor
+Caching disabled for Aapt2Extractor: C:\Users\Happy\.gradle\caches\modules-2\files-2.1\com.android.tools.build\aapt2\3.5.0-5435860\e8565f11a238b905299000292dded060de0317ea\aapt2-3.5.0-5435860-windows.jar because:
+  Build cache is disabled
+Skipping Aapt2Extractor: C:\Users\Happy\.gradle\caches\modules-2\files-2.1\com.android.tools.build\aapt2\3.5.0-5435860\e8565f11a238b905299000292dded060de0317ea\aapt2-3.5.0-5435860-windows.jar as it is up-to-date.
+AAPT2 aapt2-3.5.0-5435860-windows Daemon #0: starting
+AAPT2 aapt2-3.5.0-5435860-windows Daemon #1: starting
+AAPT2 aapt2-3.5.0-5435860-windows Daemon #3: starting
+AAPT2 aapt2-3.5.0-5435860-windows Daemon #2: starting
+Task :mergeReleaseResources in android-build Finished
+:mergeReleaseResources (Thread[Execution worker for ':' Thread 3,5,main]) completed. Took 0.601 secs.
+:processReleaseResources (Thread[Execution worker for ':' Thread 3,5,main]) started.
+
+> Task :processReleaseResources
+Task :processReleaseResources in android-build Starting
+Caching disabled for task ':processReleaseResources' because:
+  Build cache is disabled
+Task ':processReleaseResources' is not up-to-date because:
+  No history is available.
+All input files are considered out-of-date for incremental task ':processReleaseResources'.
+Unable do incremental execution: full task run
+Transforming artifact aapt2-windows.jar (com.android.tools.build:aapt2:3.5.0-5435860) with Aapt2Extractor
+Aapt output file C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\processed_res\release\processReleaseResources\out\resources-release.ap_
+Task :processReleaseResources in android-build Finished
+:processReleaseResources (Thread[Execution worker for ':' Thread 3,5,main]) completed. Took 0.478 secs.
+:compileReleaseJavaWithJavac (Thread[Execution worker for ':' Thread 3,5,main]) started.
+
+> Task :mergeExtDexRelease
+Task :mergeExtDexRelease in android-build Starting
+Transforming file C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\QtAndroid.jar with IdentityTransform
+Transforming file C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\QtAndroid.jar with DexingNoClasspathTransform
+Caching disabled for DexingNoClasspathTransform: C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\QtAndroid.jar because:
+  Build cache is disabled
+Skipping DexingNoClasspathTransform: C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\QtAndroid.jar as it is up-to-date.
+Caching disabled for task ':mergeExtDexRelease' because:
+  Build cache is disabled
+Task ':mergeExtDexRelease' is not up-to-date because:
+  No history is available.
+Transforming file C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\QtAndroid.jar with IdentityTransform
+Transforming file C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\QtAndroid.jar with DexingNoClasspathTransform
+Merging to 'C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\external_libs_dex\release\mergeExtDexRelease\out' with D8 from C:\Users\Happy\.gradle\caches\transforms-2\files-2.1\cb2f438754636501a0198a66396a0613\QtAndroid
+
+> Task :compileReleaseJavaWithJavac
+Task :compileReleaseJavaWithJavac in android-build Starting
+Transforming file C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\QtAndroid.jar with IdentityTransform
+Transforming file C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\QtAndroid.jar with IdentityTransform
+Caching disabled for task ':compileReleaseJavaWithJavac' because:
+  Build cache is disabled
+Task ':compileReleaseJavaWithJavac' is not up-to-date because:
+  No history is available.
+All input files are considered out-of-date for incremental task ':compileReleaseJavaWithJavac'.
+Compiling with source level 1.7 and target level 1.7.
+Transforming file C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\QtAndroid.jar with IdentityTransform
+Transforming file C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\QtAndroid.jar with IdentityTransform
+Full recompilation is required because no incremental change information is available. This is usually caused by clean builds or changing compiler arguments.
+file or directory 'C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\src', not found
+file or directory 'C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\java', not found
+file or directory 'C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\src\release\java', not found
+file or directory 'C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\generated\renderscript_source_output_dir\release\compileReleaseRenderscript\out', not found
+Compiling with JDK Java compiler API.
+ע: ĳЩ�����ļ�ʹ�û򸲸����ѹ�ʱ�� API��
+
+
+ע: �й���ϸ��Ϣ, ��ʹ�� -Xlint:deprecation ���±��롣
+
+
+Created classpath snapshot for incremental compilation in 0.108 secs.
+Task :compileReleaseJavaWithJavac in android-build Finished
+:compileReleaseJavaWithJavac (Thread[Execution worker for ':' Thread 3,5,main]) completed. Took 1.869 secs.
+:compileReleaseSources (Thread[Execution worker for ':' Thread 3,5,main]) started.
+
+> Task :compileReleaseSources
+Task :compileReleaseSources in android-build Starting
+Skipping task ':compileReleaseSources' as it has no actions.
+Task :compileReleaseSources in android-build Finished
+:compileReleaseSources (Thread[Execution worker for ':' Thread 3,5,main]) completed. Took 0.0 secs.
+:lintVitalRelease (Thread[Execution worker for ':' Thread 3,5,main]) started.
+
+> Task :lintVitalRelease
+Task :lintVitalRelease in android-build Starting
+Caching disabled for task ':lintVitalRelease' because:
+  Build cache is disabled
+Task ':lintVitalRelease' is not up-to-date because:
+  Task has not declared any outputs despite executing actions.
+Transforming file C:\Users\Happy\AppData\Local\Android\Sdk\platforms\android-28\android.jar with MockableJarTransform
+Caching disabled for MockableJarTransform: C:\Users\Happy\AppData\Local\Android\Sdk\platforms\android-28\android.jar because:
+  Build cache is disabled
+Skipping MockableJarTransform: C:\Users\Happy\AppData\Local\Android\Sdk\platforms\android-28\android.jar as it is up-to-date.
+Transforming file C:\Users\Happy\AppData\Local\Android\Sdk\platforms\android-28\android.jar with MockableJarTransform
+Transforming file C:\Users\Happy\AppData\Local\Android\Sdk\platforms\android-28\android.jar with MockableJarTransform
+Transforming file C:\Users\Happy\AppData\Local\Android\Sdk\platforms\android-28\android.jar with MockableJarTransform
+Task :lintVitalRelease in android-build Finished
+:lintVitalRelease (Thread[Execution worker for ':' Thread 3,5,main]) completed. Took 12.127 secs.
+:transformClassesWithDexBuilderForRelease (Thread[Execution worker for ':' Thread 3,5,main]) started.
+
+> Task :transformClassesWithDexBuilderForRelease
+Task :transformClassesWithDexBuilderForRelease in android-build Starting
+Caching disabled for task ':transformClassesWithDexBuilderForRelease' because:
+  Build cache is disabled
+Task ':transformClassesWithDexBuilderForRelease' is not up-to-date because:
+  No history is available.
+All input files are considered out-of-date for incremental task ':transformClassesWithDexBuilderForRelease'.
+Task is incremental : false 
+Dir input C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\javac\release\classes
+Dexing C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\javac\release\classes
+Dexing 'C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\javac\release\classes' to 'file:/C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build/build/intermediates/transforms/dexBuilder/release/0/'
+Dexing 'C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\javac\release\classes' to 'file:/C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build/build/intermediates/transforms/dexBuilder/release/0/'
+Done with all dex archive conversions
+Task :transformClassesWithDexBuilderForRelease in android-build Finished
+:transformClassesWithDexBuilderForRelease (Thread[Execution worker for ':' Thread 3,5,main]) completed. Took 1.283 secs.
+:mergeReleaseShaders (Thread[Execution worker for ':' Thread 3,5,main]) started.
+
+> Task :mergeReleaseShaders
+Task :mergeReleaseShaders in android-build Starting
+Caching disabled for task ':mergeReleaseShaders' because:
+  Build cache is disabled
+Task ':mergeReleaseShaders' is not up-to-date because:
+  No history is available.
+All input files are considered out-of-date for incremental task ':mergeReleaseShaders'.
+Unable do incremental execution: full task run
+Task :mergeReleaseShaders in android-build Finished
+:mergeReleaseShaders (Thread[Execution worker for ':' Thread 3,5,main]) completed. Took 0.01 secs.
+:compileReleaseShaders (Thread[Execution worker for ':' Thread 3,5,main]) started.
+
+> Task :compileReleaseShaders
+Task :compileReleaseShaders in android-build Starting
+Caching disabled for task ':compileReleaseShaders' because:
+  Build cache is disabled
+Task ':compileReleaseShaders' is not up-to-date because:
+  No history is available.
+Task :compileReleaseShaders in android-build Finished
+:compileReleaseShaders (Thread[Execution worker for ':' Thread 3,5,main]) completed. Took 0.008 secs.
+:generateReleaseAssets (Thread[Execution worker for ':' Thread 3,5,main]) started.
+
+> Task :generateReleaseAssets
+Task :generateReleaseAssets in android-build Starting
+Skipping task ':generateReleaseAssets' as it has no actions.
+Task :generateReleaseAssets in android-build Finished
+:generateReleaseAssets (Thread[Execution worker for ':' Thread 3,5,main]) completed. Took 0.0 secs.
+:mergeReleaseAssets (Thread[Execution worker for ':' Thread 3,5,main]) started.
+
+> Task :mergeReleaseAssets
+Task :mergeReleaseAssets in android-build Starting
+Caching disabled for task ':mergeReleaseAssets' because:
+  Build cache is disabled
+Task ':mergeReleaseAssets' is not up-to-date because:
+  No history is available.
+All input files are considered out-of-date for incremental task ':mergeReleaseAssets'.
+Unable do incremental execution: full task run
+Task :mergeReleaseAssets in android-build Finished
+:mergeReleaseAssets (Thread[Execution worker for ':' Thread 3,5,main]) completed. Took 0.016 secs.
+:processReleaseJavaRes (Thread[Execution worker for ':' Thread 3,5,main]) started.
+
+> Task :processReleaseJavaRes NO-SOURCE
+Task :processReleaseJavaRes in android-build Starting
+Skipping task ':processReleaseJavaRes' as it has no source files and no previous output files.
+Task :processReleaseJavaRes in android-build Finished
+:processReleaseJavaRes (Thread[Execution worker for ':' Thread 3,5,main]) completed. Took 0.001 secs.
+:mergeReleaseJavaResource (Thread[Execution worker for ':' Thread 3,5,main]) started.
+:signingConfigWriterRelease (Thread[Execution worker for ':',5,main]) started.
+
+> Task :signingConfigWriterRelease
+Task :signingConfigWriterRelease in android-build Starting
+Caching disabled for task ':signingConfigWriterRelease' because:
+  Build cache is disabled
+Task ':signingConfigWriterRelease' is not up-to-date because:
+  No history is available.
+Task :signingConfigWriterRelease in android-build Finished
+:signingConfigWriterRelease (Thread[Execution worker for ':',5,main]) completed. Took 0.021 secs.
+:mergeReleaseJniLibFolders (Thread[Execution worker for ':',5,main]) started.
+
+> Task :mergeReleaseJniLibFolders
+Task :mergeReleaseJniLibFolders in android-build Starting
+Caching disabled for task ':mergeReleaseJniLibFolders' because:
+  Build cache is disabled
+Task ':mergeReleaseJniLibFolders' is not up-to-date because:
+  No history is available.
+All input files are considered out-of-date for incremental task ':mergeReleaseJniLibFolders'.
+Unable do incremental execution: full task run
+Task :mergeReleaseJniLibFolders in android-build Finished
+:mergeReleaseJniLibFolders (Thread[Execution worker for ':',5,main]) completed. Took 0.48 secs.
+:mergeReleaseNativeLibs (Thread[Execution worker for ':',5,main]) started.
+
+> Task :mergeReleaseJavaResource
+Task :mergeReleaseJavaResource in android-build Starting
+Transforming file C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\QtAndroid.jar with IdentityTransform
+Transforming file C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\QtAndroid.jar with IdentityTransform
+Caching disabled for task ':mergeReleaseJavaResource' because:
+  Build cache is disabled
+Task ':mergeReleaseJavaResource' is not up-to-date because:
+  No history is available.
+All input files are considered out-of-date for incremental task ':mergeReleaseJavaResource'.
+Unable do incremental execution: full task run
+Transforming file C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\QtAndroid.jar with IdentityTransform
+Transforming file C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\QtAndroid.jar with IdentityTransform
+Task :mergeReleaseJavaResource in android-build Finished
+:mergeReleaseJavaResource (Thread[Execution worker for ':' Thread 3,5,main]) completed. Took 0.627 secs.
+
+> Task :mergeExtDexRelease
+Task :mergeExtDexRelease in android-build Finished
+:mergeExtDexRelease (Thread[Daemon worker,5,main]) completed. Took 16.491 secs.
+:mergeDexRelease (Thread[Daemon worker,5,main]) started.
+
+> Task :mergeDexRelease
+Task :mergeDexRelease in android-build Starting
+Caching disabled for task ':mergeDexRelease' because:
+  Build cache is disabled
+Task ':mergeDexRelease' is not up-to-date because:
+  No history is available.
+Merging to 'C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\dex\release\mergeDexRelease\out' with D8 from C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\transforms\dexBuilder\release\0, C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\external_libs_dex\release\mergeExtDexRelease\out
+Task :mergeDexRelease in android-build Finished
+:mergeDexRelease (Thread[Daemon worker,5,main]) completed. Took 0.275 secs.
+
+> Task :mergeReleaseNativeLibs
+Task :mergeReleaseNativeLibs in android-build Starting
+Transforming file C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\QtAndroid.jar with IdentityTransform
+Transforming file C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\QtAndroid.jar with IdentityTransform
+Caching disabled for task ':mergeReleaseNativeLibs' because:
+  Build cache is disabled
+Task ':mergeReleaseNativeLibs' is not up-to-date because:
+  No history is available.
+All input files are considered out-of-date for incremental task ':mergeReleaseNativeLibs'.
+Unable do incremental execution: full task run
+Transforming file C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\QtAndroid.jar with IdentityTransform
+Transforming file C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\QtAndroid.jar with IdentityTransform
+Task :mergeReleaseNativeLibs in android-build Finished
+:mergeReleaseNativeLibs (Thread[Execution worker for ':',5,main]) completed. Took 0.527 secs.
+:stripReleaseDebugSymbols (Thread[Daemon worker,5,main]) started.
+Starting process 'command 'C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip''. Working directory: C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build Command: C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip --strip-unneeded -o C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\stripped_native_libs\release\out\lib\arm64-v8a\libc++_shared.so C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\merged_native_libs\release\out\lib\arm64-v8a\libc++_shared.so
+Successfully started process 'command 'C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip''
+Starting process 'command 'C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip''. Working directory: C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build Command: C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip --strip-unneeded -o C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\stripped_native_libs\release\out\lib\arm64-v8a\libplugins_imageformats_qgif_arm64-v8a.so C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\merged_native_libs\release\out\lib\arm64-v8a\libplugins_imageformats_qgif_arm64-v8a.so
+Successfully started process 'command 'C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip''
+Starting process 'command 'C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip''. Working directory: C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build Command: C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip --strip-unneeded -o C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\stripped_native_libs\release\out\lib\arm64-v8a\libplugins_imageformats_qico_arm64-v8a.so C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\merged_native_libs\release\out\lib\arm64-v8a\libplugins_imageformats_qico_arm64-v8a.so
+Successfully started process 'command 'C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip''
+
+> Task :stripReleaseDebugSymbols
+Task :stripReleaseDebugSymbols in android-build Starting
+android.ndkVersion from module build.gradle is not set
+ndk.dir in local.properties is C:/Android/android-ndk-r21e
+ANDROID_NDK_HOME environment variable is not set
+sdkFolder is C:\Users\Happy\AppData\Local\Android\Sdk
+Considering C:\Android\android-ndk-r21e by ndk.dir
+Considering C:\Users\Happy\AppData\Local\Android\Sdk\ndk-bundle in SDK ndk-bundle folder
+Considering C:\Users\Happy\AppData\Local\Android\Sdk\ndk\27.0.12077973 in SDK ndk folder
+Rejected C:\Users\Happy\AppData\Local\Android\Sdk\ndk-bundle in SDK ndk-bundle folder because that location has no source.properties
+Found requested ndk.dir (C:\Android\android-ndk-r21e) which has version 21.4.7075529
+Caching disabled for task ':stripReleaseDebugSymbols' because:
+  Build cache is disabled
+Task ':stripReleaseDebugSymbols' is not up-to-date because:
+  No history is available.
+All input files are considered out-of-date for incremental task ':stripReleaseDebugSymbols'.
+Unable do incremental execution: full task run
+Starting process 'command 'C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip''. Working directory: C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build Command: C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip --strip-unneeded -o C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\stripped_native_libs\release\out\lib\arm64-v8a\libplugins_imageformats_qicns_arm64-v8a.so C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\merged_native_libs\release\out\lib\arm64-v8a\libplugins_imageformats_qicns_arm64-v8a.so
+Successfully started process 'command 'C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip''
+Starting process 'command 'C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip''. Working directory: C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build Command: C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip --strip-unneeded -o C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\stripped_native_libs\release\out\lib\arm64-v8a\libplugins_imageformats_qjpeg_arm64-v8a.so C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\merged_native_libs\release\out\lib\arm64-v8a\libplugins_imageformats_qjpeg_arm64-v8a.so
+Successfully started process 'command 'C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip''
+Starting process 'command 'C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip''. Working directory: C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build Command: C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip --strip-unneeded -o C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\stripped_native_libs\release\out\lib\arm64-v8a\libplugins_imageformats_qtga_arm64-v8a.so C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\merged_native_libs\release\out\lib\arm64-v8a\libplugins_imageformats_qtga_arm64-v8a.so
+Successfully started process 'command 'C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip''
+Starting process 'command 'C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip''. Working directory: C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build Command: C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip --strip-unneeded -o C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\stripped_native_libs\release\out\lib\arm64-v8a\libplugins_imageformats_qtiff_arm64-v8a.so C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\merged_native_libs\release\out\lib\arm64-v8a\libplugins_imageformats_qtiff_arm64-v8a.so
+Successfully started process 'command 'C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip''
+Starting process 'command 'C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip''. Working directory: C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build Command: C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip --strip-unneeded -o C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\stripped_native_libs\release\out\lib\arm64-v8a\libplugins_imageformats_qwbmp_arm64-v8a.so C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\merged_native_libs\release\out\lib\arm64-v8a\libplugins_imageformats_qwbmp_arm64-v8a.so
+Successfully started process 'command 'C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip''
+Starting process 'command 'C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip''. Working directory: C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build Command: C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip --strip-unneeded -o C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\stripped_native_libs\release\out\lib\arm64-v8a\libplugins_imageformats_qwebp_arm64-v8a.so C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\merged_native_libs\release\out\lib\arm64-v8a\libplugins_imageformats_qwebp_arm64-v8a.so
+Successfully started process 'command 'C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip''
+Starting process 'command 'C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip''. Working directory: C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build Command: C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip --strip-unneeded -o C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\stripped_native_libs\release\out\lib\arm64-v8a\libplugins_platforms_qtforandroid_arm64-v8a.so C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\merged_native_libs\release\out\lib\arm64-v8a\libplugins_platforms_qtforandroid_arm64-v8a.so
+Successfully started process 'command 'C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip''
+Starting process 'command 'C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip''. Working directory: C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build Command: C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip --strip-unneeded -o C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\stripped_native_libs\release\out\lib\arm64-v8a\libplugins_styles_qandroidstyle_arm64-v8a.so C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\merged_native_libs\release\out\lib\arm64-v8a\libplugins_styles_qandroidstyle_arm64-v8a.so
+Successfully started process 'command 'C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip''
+Starting process 'command 'C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip''. Working directory: C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build Command: C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip --strip-unneeded -o C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\stripped_native_libs\release\out\lib\arm64-v8a\libQt5Concurrent_arm64-v8a.so C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\merged_native_libs\release\out\lib\arm64-v8a\libQt5Concurrent_arm64-v8a.so
+Successfully started process 'command 'C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip''
+Starting process 'command 'C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip''. Working directory: C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build Command: C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip --strip-unneeded -o C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\stripped_native_libs\release\out\lib\arm64-v8a\libQt5Core_arm64-v8a.so C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\merged_native_libs\release\out\lib\arm64-v8a\libQt5Core_arm64-v8a.so
+Successfully started process 'command 'C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip''
+Starting process 'command 'C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip''. Working directory: C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build Command: C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip --strip-unneeded -o C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\stripped_native_libs\release\out\lib\arm64-v8a\libQt5Gui_arm64-v8a.so C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\merged_native_libs\release\out\lib\arm64-v8a\libQt5Gui_arm64-v8a.so
+Successfully started process 'command 'C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip''
+Starting process 'command 'C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip''. Working directory: C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build Command: C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip --strip-unneeded -o C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\stripped_native_libs\release\out\lib\arm64-v8a\libQt5Widgets_arm64-v8a.so C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\merged_native_libs\release\out\lib\arm64-v8a\libQt5Widgets_arm64-v8a.so
+Successfully started process 'command 'C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip''
+
+Starting process 'command 'C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip''. Working directory: C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build Command: C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip --strip-unneeded -o C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\stripped_native_libs\release\out\lib\arm64-v8a\libXuVisionStudio_arm64-v8a.so C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\build\intermediates\merged_native_libs\release\out\lib\arm64-v8a\libXuVisionStudio_arm64-v8a.so
+Successfully started process 'command 'C:\Android\android-ndk-r21e\toolchains\aarch64-linux-android-4.9\prebuilt\windows-x86_64\bin\aarch64-linux-android-strip''
+
+> Task :stripReleaseDebugSymbols
+Task :stripReleaseDebugSymbols in android-build Finished
+:stripReleaseDebugSymbols (Thread[Daemon worker,5,main]) completed. Took 6.005 secs.
+:packageRelease (Thread[Daemon worker,5,main]) started.
+
+> Task :packageRelease
+Task :packageRelease in android-build Starting
+Caching disabled for task ':packageRelease' because:
+  Build cache is disabled
+Task ':packageRelease' is not up-to-date because:
+  No history is available.
+All input files are considered out-of-date for incremental task ':packageRelease'.
+Task :packageRelease in android-build Finished
+:packageRelease (Thread[Daemon worker,5,main]) completed. Took 8.525 secs.
+:assembleRelease (Thread[Daemon worker,5,main]) started.
+
+> Task :assembleRelease
+Task :assembleRelease in android-build Starting
+Skipping task ':assembleRelease' as it has no actions.
+Task :assembleRelease in android-build Finished
+:assembleRelease (Thread[Daemon worker,5,main]) completed. Took 0.0 secs.
+AAPT2 aapt2-3.5.0-5435860-windows Daemon #0: shutdown
+AAPT2 aapt2-3.5.0-5435860-windows Daemon #1: shutdown
+
+BUILD SUCCESSFUL in 39s
+26 actionable tasks: 26 executed
+AAPT2 aapt2-3.5.0-5435860-windows Daemon #2: shutdown
+AAPT2 aapt2-3.5.0-5435860-windows Daemon #3: shutdown
+Verifying alignment of C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build//build/outputs/apk/release/android-build-release-signed.apk (4)...
+      49 AndroidManifest.xml (OK - compressed)
+    1857 META-INF/MANIFEST.MF (OK - compressed)
+    1979 classes.dex (OK - compressed)
+   78209 lib/arm64-v8a/libQt5Concurrent_arm64-v8a.so (OK - compressed)
+   87654 lib/arm64-v8a/libQt5Core_arm64-v8a.so (OK - compressed)
+ 2601186 lib/arm64-v8a/libQt5Gui_arm64-v8a.so (OK - compressed)
+ 4458070 lib/arm64-v8a/libQt5Widgets_arm64-v8a.so (OK - compressed)
+ 6872580 lib/arm64-v8a/libXuVisionStudio_arm64-v8a.so (OK - compressed)
+ 8069949 lib/arm64-v8a/libc++_shared.so (OK - compressed)
+ 8341554 lib/arm64-v8a/libplugins_imageformats_qgif_arm64-v8a.so (OK - compressed)
+ 8352609 lib/arm64-v8a/libplugins_imageformats_qicns_arm64-v8a.so (OK - compressed)
+ 8365776 lib/arm64-v8a/libplugins_imageformats_qico_arm64-v8a.so (OK - compressed)
+ 8375748 lib/arm64-v8a/libplugins_imageformats_qjpeg_arm64-v8a.so (OK - compressed)
+ 8487223 lib/arm64-v8a/libplugins_imageformats_qtga_arm64-v8a.so (OK - compressed)
+ 8493548 lib/arm64-v8a/libplugins_imageformats_qtiff_arm64-v8a.so (OK - compressed)
+ 8636131 lib/arm64-v8a/libplugins_imageformats_qwbmp_arm64-v8a.so (OK - compressed)
+ 8642071 lib/arm64-v8a/libplugins_imageformats_qwebp_arm64-v8a.so (OK - compressed)
+ 8896573 lib/arm64-v8a/libplugins_platforms_qtforandroid_arm64-v8a.so (OK - compressed)
+ 9441291 lib/arm64-v8a/libplugins_styles_qandroidstyle_arm64-v8a.so (OK - compressed)
+ 9470841 res/layout/splash.xml (OK - compressed)
+ 9471096 res/mipmap-hdpi-v4/ic_launcher.png (OK)
+ 9484000 res/mipmap-xhdpi-v4/ic_launcher.png (OK)
+ 9505184 res/mipmap-xxhdpi-v4/ic_launcher.png (OK)
+ 9547600 res/mipmap-xxxhdpi-v4/ic_launcher.png (OK)
+ 9615800 resources.arsc (OK)
+Verification succesful
+Android package built successfully in 44.637 ms.
+  -- File: C:/Users/Happy/Pictures/watermark/ImageProcessor-202611302156-kuapingtai1/build_android_arm64b/android-build//build/outputs/apk/release/android-build-release-signed.apk

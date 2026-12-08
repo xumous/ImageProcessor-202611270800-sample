@@ -1,0 +1,14 @@
+﻿C:/Qt/Tools/mingw1310_64/bin/mingw32-make -f Makefile INSTALL_ROOT=C:/Users/Happy/Pictures/watermark/ImageProcessor-202612070928-kuapingtai2/build_android_verify_arm64/android-build install
+mingw32-make[1]: Entering directory 'C:/Users/Happy/Pictures/watermark/ImageProcessor-202612070928-kuapingtai2/build_android_verify_arm64'
+mingw32-make.exe : The syntax of the command is incorrect.
+At line:15 char:2458
++ ... +$env:Path; & C:\Qt\Tools\mingw1310_64\bin\mingw32-make.exe apk 2>&1  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (The syntax of the command is incorrect.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+mingw32-make[1]: *** [Makefile:4100: install_target] Error 1
+
+mingw32-make[1]: Leaving directory 'C:/Users/Happy/Pictures/watermark/ImageProcessor-202612070928-kuapingtai2/build_android_verify_arm64'
+mingw32-make: *** [Makefile:178: apk_install_target] Error 2
+

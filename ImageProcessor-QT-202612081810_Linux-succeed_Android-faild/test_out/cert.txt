@@ -1,0 +1,26 @@
+Alias name: xumou
+Creation date: Dec 7, 2026
+Entry type: PrivateKeyEntry
+Certificate chain length: 1
+Certificate[1]:
+Owner: CN=XuMou, OU=XuVisionStudio, O=XuMou Studio, L=Shanghai, ST=Shanghai, C=CN
+Issuer: CN=XuMou, OU=XuVisionStudio, O=XuMou Studio, L=Shanghai, ST=Shanghai, C=CN
+Serial number: 37347477
+Valid from: Mon Dec 07 01:51:54 CST 2026 until: Sun Apr 09 01:51:54 CST 3026
+Certificate fingerprints:
+	 SHA1: F7:9E:56:3E:B0:C8:F5:AC:3F:B9:42:3D:4B:AD:6E:C3:D5:0A:86:60
+	 SHA256: 59:AD:43:A1:39:D8:D9:23:45:3C:05:6F:A2:FB:D3:EE:3F:74:FF:C3:03:AD:A6:FC:1F:4C:8D:7A:D3:E4:36:4E
+Signature algorithm name: SHA384withRSA
+Subject Public Key Algorithm: 4096-bit RSA key
+Version: 3
+
+Extensions: 
+
+#1: ObjectId: 2.5.29.14 Criticality=false
+SubjectKeyIdentifier [
+KeyIdentifier [
+0000: D3 9A E8 70 32 3D 41 99   95 03 B6 6B 9B 02 5D 23  ...p2=A....k..]#
+0010: CE 18 1F 24                                        ...$
+]
+]
+

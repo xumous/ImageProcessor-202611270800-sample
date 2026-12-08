@@ -1,0 +1,19 @@
+[
+  {
+    "outputType": {
+      "type": "APK"
+    },
+    "apkData": {
+      "type": "MAIN",
+      "splits": [],
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "enabled": true,
+      "outputFile": "android-build-release-unsigned.apk",
+      "fullName": "release",
+      "baseName": "release"
+    },
+    "path": "android-build-release-unsigned.apk",
+    "properties": {}
+  }
+]

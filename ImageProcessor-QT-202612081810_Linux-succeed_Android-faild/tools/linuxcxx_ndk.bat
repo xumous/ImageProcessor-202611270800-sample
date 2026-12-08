@@ -1,0 +1,2 @@
+@echo off
+"C:\Android\android-ndk-r21e\toolchains\llvm\prebuilt\windows-x86_64\bin\clang++.exe" --target=x86_64-linux-musl --sysroot=C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl -nostdinc++ -isystem C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/include/c++/11.2.1 -isystem C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/include/c++/11.2.1/x86_64-linux-musl -B C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib -L C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib %*

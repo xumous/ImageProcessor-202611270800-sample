@@ -1,0 +1,27 @@
+QMAKE_CXX.QT_COMPILER_STDCXX = 201703L
+QMAKE_CXX.QMAKE_CLANG_MAJOR_VERSION = 18
+QMAKE_CXX.QMAKE_CLANG_MINOR_VERSION = 0
+QMAKE_CXX.QMAKE_CLANG_PATCH_VERSION = 1
+QMAKE_CXX.QMAKE_GCC_MAJOR_VERSION = 4
+QMAKE_CXX.QMAKE_GCC_MINOR_VERSION = 2
+QMAKE_CXX.QMAKE_GCC_PATCH_VERSION = 1
+QMAKE_CXX.COMPILER_MACROS = \
+    QT_COMPILER_STDCXX \
+    QMAKE_CLANG_MAJOR_VERSION \
+    QMAKE_CLANG_MINOR_VERSION \
+    QMAKE_CLANG_PATCH_VERSION \
+    QMAKE_GCC_MAJOR_VERSION \
+    QMAKE_GCC_MINOR_VERSION \
+    QMAKE_GCC_PATCH_VERSION
+QMAKE_CXX.INCDIRS = \
+    C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/include \
+    C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/include/c++/11.2.1 \
+    C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/include/c++/11.2.1/x86_64-linux-musl \
+    C:/Users/Happy/AppData/Local/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/18/include \
+    C:/Users/Happy/AppData/Local/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/18/include \
+    C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/include/c++/11.2.1 \
+    C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/include/c++/11.2.1/x86_64-linux-musl \
+    C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/include
+QMAKE_CXX.LIBDIRS = \
+    C:/linux-toolchain/x86_64-linux-musl-cross/x86_64-linux-musl/lib \
+    C:/linux-toolchain/x86_64-linux-musl-cross/lib/gcc/x86_64-linux-musl/11.2.1

@@ -1,0 +1,16 @@
+﻿Generating Android Package
+  Input file: android-XuVisionStudio-deployment-settings.json
+  Output directory: C:/Users/Happy/Pictures/watermark/ImageProcessor-202612070928-kuapingtai2/build_android_verify_arm64/android-build/
+  Application binary: XuVisionStudio
+  Android build platform: android-36-ext19
+  Install to device: No
+androiddeployqt.exe : C:/xu-tools/elfinfo-real.exe: error: unknown argument '--libs'
+At line:15 char:2352
++ ... +$env:Path; & C:\Qt\5.14.2-android\5.14.2\android\bin\androiddeployqt ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:/xu-tools/elf...gument '--libs':String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Skipping createRCC
+No platform plugin, neither libqtforandroid.so or libqtforandroidGL.so, included in package. Please include one.
+

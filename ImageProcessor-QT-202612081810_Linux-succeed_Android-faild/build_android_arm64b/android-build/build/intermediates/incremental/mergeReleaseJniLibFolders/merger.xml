@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merger version="3">
+    <dataSet config="main" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~">
+        <source path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs">
+            <file name="arm64-v8a/libc++_shared.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\arm64-v8a\libc++_shared.so"/>
+            <file name="arm64-v8a/libplugins_imageformats_qgif_arm64-v8a.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\arm64-v8a\libplugins_imageformats_qgif_arm64-v8a.so"/>
+            <file name="arm64-v8a/libplugins_imageformats_qicns_arm64-v8a.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\arm64-v8a\libplugins_imageformats_qicns_arm64-v8a.so"/>
+            <file name="arm64-v8a/libplugins_imageformats_qico_arm64-v8a.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\arm64-v8a\libplugins_imageformats_qico_arm64-v8a.so"/>
+            <file name="arm64-v8a/libplugins_imageformats_qjpeg_arm64-v8a.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\arm64-v8a\libplugins_imageformats_qjpeg_arm64-v8a.so"/>
+            <file name="arm64-v8a/libplugins_imageformats_qtga_arm64-v8a.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\arm64-v8a\libplugins_imageformats_qtga_arm64-v8a.so"/>
+            <file name="arm64-v8a/libplugins_imageformats_qtiff_arm64-v8a.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\arm64-v8a\libplugins_imageformats_qtiff_arm64-v8a.so"/>
+            <file name="arm64-v8a/libplugins_imageformats_qwbmp_arm64-v8a.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\arm64-v8a\libplugins_imageformats_qwbmp_arm64-v8a.so"/>
+            <file name="arm64-v8a/libplugins_imageformats_qwebp_arm64-v8a.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\arm64-v8a\libplugins_imageformats_qwebp_arm64-v8a.so"/>
+            <file name="arm64-v8a/libplugins_platforms_qtforandroid_arm64-v8a.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\arm64-v8a\libplugins_platforms_qtforandroid_arm64-v8a.so"/>
+            <file name="arm64-v8a/libplugins_styles_qandroidstyle_arm64-v8a.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\arm64-v8a\libplugins_styles_qandroidstyle_arm64-v8a.so"/>
+            <file name="arm64-v8a/libQt5Concurrent_arm64-v8a.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\arm64-v8a\libQt5Concurrent_arm64-v8a.so"/>
+            <file name="arm64-v8a/libQt5Core_arm64-v8a.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\arm64-v8a\libQt5Core_arm64-v8a.so"/>
+            <file name="arm64-v8a/libQt5Gui_arm64-v8a.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\arm64-v8a\libQt5Gui_arm64-v8a.so"/>
+            <file name="arm64-v8a/libQt5Widgets_arm64-v8a.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\arm64-v8a\libQt5Widgets_arm64-v8a.so"/>
+            <file name="arm64-v8a/libXuVisionStudio_arm64-v8a.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\arm64-v8a\libXuVisionStudio_arm64-v8a.so"/>
+            <file name="QtAndroid.jar"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\QtAndroid.jar"/>
+            <file name="QtAndroidExtras.jar"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\QtAndroidExtras.jar"/>
+            <file name="arm64-v8a/libQt5AndroidExtras_arm64-v8a.so"
+                  path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\libs\arm64-v8a\libQt5AndroidExtras_arm64-v8a.so"/>
+        </source>
+    </dataSet>
+    <dataSet config="release"
+             ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~">
+        <source path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202611302156-kuapingtai1\build_android_arm64b\android-build\src\release\jniLibs"/>
+    </dataSet>
+</merger>

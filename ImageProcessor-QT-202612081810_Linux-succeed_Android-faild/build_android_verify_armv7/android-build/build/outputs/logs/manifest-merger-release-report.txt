@@ -1,0 +1,199 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:2:1-63:12
+INJECTED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:2:1-63:12
+INJECTED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:2:1-63:12
+INJECTED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:2:1-63:12
+INJECTED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:2:1-63:12
+	package
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:2:70-104
+	android:versionName
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:3:11-38
+		INJECTED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml
+		INJECTED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:2:11-69
+	android:versionCode
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:3:39-62
+		INJECTED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml
+		INJECTED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml
+	android:installLocation
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:4:11-41
+uses-sdk
+ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:6:5-73
+	android:targetSdkVersion
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:6:42-71
+	android:minSdkVersion
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:6:15-41
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:9:5-79
+	android:name
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:9:22-77
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:10:5-80
+	android:name
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:10:22-78
+uses-permission#android.permission.READ_MEDIA_IMAGES
+ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:12:5-75
+	android:name
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:12:22-73
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:15:5-67
+	android:name
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:15:22-64
+supports-screens
+ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:19:5-20:81
+	android:largeScreens
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:19:23-50
+	android:smallScreens
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:20:23-50
+	android:normalScreens
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:19:51-79
+	android:xlargeScreens
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:20:51-79
+	android:anyDensity
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:19:80-105
+application
+ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:22:5-62:19
+	android:extractNativeLibs
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:27:18-50
+	android:label
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:24:18-38
+	android:hardwareAccelerated
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:22:18-52
+	android:largeHeap
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:26:18-42
+	android:icon
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:25:18-52
+	android:name
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:23:18-81
+activity#org.qtproject.qt5.android.bindings.QtActivity
+ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:28:9-61:20
+	android:screenOrientation
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:32:17-60
+	android:label
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:31:17-37
+	android:launchMode
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:33:17-47
+	android:configChanges
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:29:17-186
+	android:name
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:30:17-77
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:34:13-37:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:35:17-68
+	android:name
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:35:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:36:17-76
+	android:name
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:36:27-74
+meta-data#android.app.lib_name
+ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:39:13-92
+	android:value
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:39:60-90
+	android:name
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:39:24-59
+meta-data#android.app.qt_sources_resource_id
+ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:40:13-112
+	android:resource
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:40:74-110
+	android:name
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:40:24-73
+meta-data#android.app.repository
+ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:41:13-87
+	android:value
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:41:62-85
+	android:name
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:41:24-61
+meta-data#android.app.qt_libs_resource_id
+ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:42:13-106
+	android:resource
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:42:71-104
+	android:name
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:42:24-70
+meta-data#android.app.bundled_libs_resource_id
+ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:43:13-116
+	android:resource
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:43:76-114
+	android:name
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:43:24-75
+meta-data#android.app.bundle_local_qt_libs
+ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:44:13-91
+	android:value
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:44:72-89
+	android:name
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:44:24-71
+meta-data#android.app.use_local_qt_libs
+ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:45:13-88
+	android:value
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:45:69-86
+	android:name
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:45:24-68
+meta-data#android.app.libs_prefix
+ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:46:13-100
+	android:value
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:46:63-98
+	android:name
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:46:24-62
+meta-data#android.app.load_local_libs_resource_id
+ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:47:13-48:67
+	android:resource
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:48:24-65
+	android:name
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:47:24-78
+meta-data#android.app.load_local_jars
+ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:49:13-126
+	android:value
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:49:67-124
+	android:name
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:49:24-66
+meta-data#android.app.static_init_classes
+ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:50:13-89
+	android:value
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:50:71-87
+	android:name
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:50:24-70
+meta-data#android.app.ministro_not_found_msg
+ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:51:13-52:75
+	android:value
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:51:24-70
+	android:name
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:52:24-73
+meta-data#android.app.ministro_needed_msg
+ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:53:13-116
+	android:value
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:53:24-67
+	android:name
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:53:68-114
+meta-data#android.app.fatal_error_msg
+ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:54:13-108
+	android:value
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:54:24-63
+	android:name
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:54:64-106
+meta-data#android.app.unsupported_android_version
+ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:55:13-56:80
+	android:value
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:55:24-75
+	android:name
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:56:24-78
+meta-data#android.app.background_running
+ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:57:13-93
+	android:value
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:57:70-91
+	android:name
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:57:24-69
+meta-data#android.app.auto_screen_scale_factor
+ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:59:13-98
+	android:value
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:59:76-96
+	android:name
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:59:24-75
+meta-data#android.app.extract_android_style
+ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:60:13-98
+	android:value
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:60:73-96
+	android:name
+		ADDED from C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_armv7\android-build\AndroidManifest.xml:60:24-72

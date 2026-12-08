@@ -1,0 +1,49 @@
+// 中文关键字与基本类型宏：让 C++ 代码可以用中文书写
+// 作者：徐某
+#ifndef XU_CN_KEYWORDS_H
+#define XU_CN_KEYWORDS_H
+#define 中断 break
+#define 使用 using
+#define 保护 protected
+#define 假 false
+#define 公有 public
+#define 内联 inline
+#define 切换 switch
+#define 删除 delete
+#define 单精度 float
+#define 双精度 double
+#define 否则 else
+#define 命名空间 namespace
+#define 如果 if
+#define 字符 char
+#define 对于 for
+#define 尝试 try
+#define 布尔 bool
+#define 常量 const
+#define 常量表达式 constexpr
+#define 当 while
+#define 情况 case
+#define 执行 do
+#define 抛出 throw
+#define 捕获 catch
+#define 整数 int
+#define 新 new
+#define 无符号 unsigned
+#define 显式 explicit
+#define 枚举 enum
+#define 真 true
+#define 短整型 short
+#define 私有 private
+#define 空 nullptr
+#define 空类型 void
+#define 类 class
+#define 结构体 struct
+#define 继续 continue
+#define 自动 auto
+#define 虚拟 virtual
+#define 覆盖 override
+#define 返回 return
+#define 长整型 long
+#define 静态 static
+#define 默认 default
+#endif // XU_CN_KEYWORDS_H

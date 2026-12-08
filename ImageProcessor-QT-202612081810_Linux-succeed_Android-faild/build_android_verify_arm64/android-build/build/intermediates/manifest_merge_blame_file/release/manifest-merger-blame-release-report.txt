@@ -1,0 +1,196 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.xumou.xuvisionstudio"
+4    android:installLocation="auto"
+5    android:versionCode="1"
+6    android:versionName="1.0.0" > <!-- Android 9 (API 28) 起步；目标 API 28，满足用户要求 -->
+7    <uses-sdk
+7-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:6:5-73
+8        android:minSdkVersion="28"
+8-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:6:15-41
+9        android:targetSdkVersion="28" />
+9-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:6:42-71
+10
+11    <!-- 读取相册与导出照片所需的存储权限（API 28 及以下） -->
+12    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+12-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:9:5-79
+12-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:9:22-77
+13    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+13-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:10:5-80
+13-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:10:22-78
+14    <!-- Android 13+ 的分媒体权限；targetSdk 28 时系统会忽略，但保留可让新系统也能读相册 -->
+15    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+15-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:12:5-75
+15-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:12:22-73
+16
+17    <!-- 部署工具会按 Qt 模块依赖自动插入权限与特性 -->
+18    <uses-permission android:name="android.permission.INTERNET" />
+18-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:15:5-67
+18-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:15:22-64
+19    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+19-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:10:5-80
+19-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:10:22-78
+20
+21    <supports-screens
+21-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:19:5-20:81
+22        android:anyDensity="true"
+22-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:19:80-105
+23        android:largeScreens="true"
+23-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:19:23-50
+24        android:normalScreens="true"
+24-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:19:51-79
+25        android:smallScreens="true"
+25-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:20:23-50
+26        android:xlargeScreens="true" />
+26-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:20:51-79
+27
+28    <application
+28-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:22:5-62:19
+29        android:name="org.qtproject.qt5.android.bindings.QtApplication"
+29-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:23:18-81
+30        android:extractNativeLibs="true"
+30-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:27:18-50
+31        android:hardwareAccelerated="true"
+31-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:22:18-52
+32        android:icon="@mipmap/ic_launcher"
+32-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:25:18-52
+33        android:label="光影工坊"
+33-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:24:18-38
+34        android:largeHeap="true" >
+34-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:26:18-42
+35        <activity
+35-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:28:9-61:20
+36            android:name="org.qtproject.qt5.android.bindings.QtActivity"
+36-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:30:17-77
+37            android:configChanges="orientation|uiMode|screenLayout|screenSize|smallestScreenSize|layoutDirection|locale|fontScale|keyboard|keyboardHidden|navigation|mcc|mnc|density"
+37-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:29:17-186
+38            android:label="光影工坊"
+38-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:31:17-37
+39            android:launchMode="singleTop"
+39-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:33:17-47
+40            android:screenOrientation="sensorLandscape" >
+40-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:32:17-60
+41            <intent-filter>
+41-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:34:13-37:29
+42                <action android:name="android.intent.action.MAIN" />
+42-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:35:17-68
+42-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:35:25-66
+43
+44                <category android:name="android.intent.category.LAUNCHER" />
+44-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:36:17-76
+44-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:36:27-74
+45            </intent-filter>
+46
+47            <meta-data
+47-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:39:13-92
+48                android:name="android.app.lib_name"
+48-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:39:24-59
+49                android:value="XuVisionStudio" />
+49-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:39:60-90
+50            <meta-data
+50-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:40:13-112
+51                android:name="android.app.qt_sources_resource_id"
+51-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:40:24-73
+52                android:resource="@array/qt_sources" />
+52-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:40:74-110
+53            <meta-data
+53-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:41:13-87
+54                android:name="android.app.repository"
+54-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:41:24-61
+55                android:value="default" />
+55-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:41:62-85
+56            <meta-data
+56-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:42:13-106
+57                android:name="android.app.qt_libs_resource_id"
+57-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:42:24-70
+58                android:resource="@array/qt_libs" />
+58-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:42:71-104
+59            <meta-data
+59-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:43:13-116
+60                android:name="android.app.bundled_libs_resource_id"
+60-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:43:24-75
+61                android:resource="@array/bundled_libs" />
+61-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:43:76-114
+62            <meta-data
+62-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:44:13-91
+63                android:name="android.app.bundle_local_qt_libs"
+63-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:44:24-71
+64                android:value="1" />
+64-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:44:72-89
+65            <meta-data
+65-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:45:13-88
+66                android:name="android.app.use_local_qt_libs"
+66-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:45:24-68
+67                android:value="1" />
+67-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:45:69-86
+68            <meta-data
+68-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:46:13-100
+69                android:name="android.app.libs_prefix"
+69-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:46:24-62
+70                android:value="/data/local/tmp/qt/" />
+70-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:46:63-98
+71            <meta-data
+71-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:47:13-48:67
+72                android:name="android.app.load_local_libs_resource_id"
+72-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:47:24-78
+73                android:resource="@array/load_local_libs" />
+73-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:48:24-65
+74            <meta-data
+74-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:49:13-126
+75                android:name="android.app.load_local_jars"
+75-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:49:24-66
+76                android:value="jar/QtAndroid.jar:jar/QtAndroidExtras.jar" />
+76-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:49:67-124
+77            <meta-data
+77-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:50:13-89
+78                android:name="android.app.static_init_classes"
+78-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:50:24-70
+79                android:value="" />
+79-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:50:71-87
+80            <meta-data
+80-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:51:13-52:75
+81                android:name="android.app.ministro_not_found_msg"
+81-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:52:24-73
+82                android:value="@string/ministro_not_found_msg" />
+82-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:51:24-70
+83            <meta-data
+83-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:53:13-116
+84                android:name="android.app.ministro_needed_msg"
+84-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:53:68-114
+85                android:value="@string/ministro_needed_msg" />
+85-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:53:24-67
+86            <meta-data
+86-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:54:13-108
+87                android:name="android.app.fatal_error_msg"
+87-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:54:64-106
+88                android:value="@string/fatal_error_msg" />
+88-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:54:24-63
+89            <meta-data
+89-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:55:13-56:80
+90                android:name="android.app.unsupported_android_version"
+90-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:56:24-78
+91                android:value="@string/unsupported_android_version" />
+91-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:55:24-75
+92            <meta-data
+92-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:57:13-93
+93                android:name="android.app.background_running"
+93-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:57:24-69
+94                android:value="false" />
+94-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:57:70-91
+95            <!-- 关键修复：开启 Qt 的屏幕密度自动缩放，否则高 DPI 手机上整个界面会非常小且无法放大 -->
+96            <meta-data
+96-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:59:13-98
+97                android:name="android.app.auto_screen_scale_factor"
+97-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:59:24-75
+98                android:value="true" />
+98-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:59:76-96
+99            <meta-data
+99-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:60:13-98
+100                android:name="android.app.extract_android_style"
+100-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:60:24-72
+101                android:value="default" />
+101-->C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\AndroidManifest.xml:60:73-96
+102        </activity>
+103    </application>
+104
+105</manifest>

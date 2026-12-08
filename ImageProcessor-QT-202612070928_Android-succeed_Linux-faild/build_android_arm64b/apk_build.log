@@ -1,0 +1,7 @@
+﻿androiddeployqt.exe : Cannot find application binary XuVisionStudio.
+At line:15 char:2598
++ ... +$env:Path; & C:\Qt\5.14.2-android\5.14.2\android\bin\androiddeployqt ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Cannot find app...XuVisionStudio.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

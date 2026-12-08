@@ -1,0 +1,5 @@
+android.bundle.enableUncompressedNativeLibs=false
+androidBuildToolsVersion=28.0.3
+androidCompileSdkVersion=28
+buildDir=build
+qt5AndroidDir=C:/Qt/5.14.2-android/5.14.2/android/src/android/java

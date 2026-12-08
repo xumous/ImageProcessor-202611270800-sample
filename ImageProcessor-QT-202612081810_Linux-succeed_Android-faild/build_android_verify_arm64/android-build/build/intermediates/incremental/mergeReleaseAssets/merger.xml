@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merger version="3">
+    <dataSet config="main" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~">
+        <source path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\assets"/>
+        <source path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\build\intermediates\shader_assets\release\compileReleaseShaders\out"/>
+    </dataSet>
+    <dataSet config="release"
+             ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~">
+        <source path="C:\Users\Happy\Pictures\watermark\ImageProcessor-202612070928-kuapingtai2\build_android_verify_arm64\android-build\src\release\assets"/>
+    </dataSet>
+</merger>
