@@ -1,0 +1,53 @@
+﻿[2026-11-24 03:32:13] ===== XuVision Studio JSP 版构建开始（作者：徐某） =====
+[2026-11-24 03:32:14] 工作区：C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite
+[2026-11-24 03:32:14] JDK：C:\jdk17-tmp\jdk-17.0.21+9
+[2026-11-24 03:32:14] 编译模型与控制器 …
+[2026-11-24 03:32:24] 编译完成：14 个 Java 文件
+[2026-11-24 03:32:24] 组装 webapp/WEB-INF/classes …
+[2026-11-24 03:32:24] 类文件已就位
+[2026-11-24 03:32:24] 打包 WAR …
+[2026-11-24 03:32:25] WAR 大小：513557 字节
+[2026-11-24 03:32:25] 配置开发 Tomcat（HTTP 18080，禁用 AJP）…
+[2026-11-24 03:32:25] 组装 dist 发布目录 …
+[2026-11-24 03:32:25] 复制 Tomcat 到发布目录 …
+[2026-11-24 03:32:25] 用 jlink 裁剪运行时 …
+[2026-11-24 03:32:45] 运行时大小：44.3 MB
+[2026-11-24 03:32:45] 编译 C# 启动器 …
+[2026-11-24 03:32:45] 启动器大小：322560 字节
+[2026-11-24 03:32:45] 启动开发 Tomcat 做真实 HTTP 自检 …
+[2026-11-24 03:32:51] Tomcat 已就绪，开始接口验证
+[2026-11-24 03:32:56] HTTP 首页：200，字符数 16024，含标题=True
+[2026-11-24 03:32:58] HTTP 上传：id=733e781a8f1c4bde
+[2026-11-24 03:32:58] HTTP /api/preview：32461 字节，JPEG=True
+[2026-11-24 03:33:06] HTTP /api/export JPG：54861 字节
+[2026-11-24 03:33:06] HTTP /api/export PNG：683112 字节
+[2026-11-24 03:33:06] HTTP /api/export TIFF16：5760152 字节
+[2026-11-24 03:33:06] HTTP /api/export cube：970388 字节，含 LUT_3D_SIZE 33=True
+[2026-11-24 03:33:07] HTTP /api/preset 保存：True，列表含预设=True，取回参数=True
+[2026-11-24 03:33:07] HTTP /api/state：99007 字符，ok=True
+[2026-11-24 03:33:09] 运行启动器 --self-test / --lut-test / --server-test …
+[2026-11-24 03:33:13] --self-test 输出：SELF_TEST_OK input=C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v10_jsp_mvc\webapp\data\demo.png output=C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v10_jsp_mvc\build\selftest_jsp.jpg source=1200x800 result=1200x800 bytes=188681 ms=3038 bit16=false（退出码 0）
+[2026-11-24 03:33:16] --self-test --16bit 输出：SELF_TEST_OK input=C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v10_jsp_mvc\webapp\data\demo.png output=C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v10_jsp_mvc\build\selftest_jsp16.tif source=1200x800 result=1200x800 bytes=5760152 ms=2795 bit16=true（退出码 0）
+[2026-11-24 03:33:18] --lut-test 输出：LUT_TEST_OK output=C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v10_jsp_mvc\build\selftest_jsp.cube size=33 entries=35937 bytes=970388 ms=1635（退出码 0）
+[2026-11-24 03:33:30] --server-test 输出：SERVER_TEST 启动 Tomcat，端口 18380 …
+SERVER_TEST_OK preview=25670B png=683112B tiff16=5760152B cube=970388B preset=roundtrip（退出码 0）
+[2026-11-24 03:33:30] 清理发布目录中的运行痕迹 …
+[2026-11-24 03:33:31] 打包 dist/XuVisionStudio_JSP.zip …
+[2026-11-24 03:33:52] ZIP 大小：45179204 字节
+[2026-11-24 03:33:52] ===== 构建完成 =====
+[2026-11-24 03:33:52] EXE：C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\dist\XuVisionStudio_JSP.exe
+[2026-11-24 03:33:52] 发布目录：C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\dist\XuVisionStudio_JSP_release
+[2026-11-24 03:33:52] ZIP：C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\dist\XuVisionStudio_JSP.zip
+[2026-11-24 03:34:45] 补充验证：demo id=c10d844215194e97
+[2026-11-24 03:34:45] 补充验证：/api/batch -> 302 字符，含结果=True
+[2026-11-24 03:34:46] 补充验证：/api/batch?zip=1 -> 380014 字节，PK=True
+[2026-11-24 03:34:46] 补充验证：/api/autowb -> {"ok":true,"wbShiftR":1.24,"wbShiftG":0.94,"wbShiftB":-2.14,"gainR":1.01,"gainG":1.01,"gainB":0.98}
+
+[2026-11-24 03:34:46] 补充验证：/api/preset export -> 41352 字节
+[2026-11-24 03:34:46] 补充验证：/api/preset import/delete -> True/True
+[2026-11-24 03:34:47] 补充验证：/api/image thumb -> 4854 字节，JPEG=True
+[2026-11-24 03:34:47] API_EXTRA_OK
+[2026-11-24 03:34:47] 启动器双击路径验证：Start-Process dist\XuVisionStudio_JSP.exe --no-browser --port 18080 → 首页 HTTP 200（16024 字符）→ /api/health HTTP 200
+[2026-11-24 03:34:47] 浏览器 UI 验证：10 页签控件齐全；胶片页 24 张卡片；调参后渲染正常；撤销可用；Edge+Playwright 截图 docs/assets/main.png
+[2026-11-24 03:34:51] 进程树已结束，端口释放=True
+[2026-11-24 03:34:51] 发布目录二次清理完成，只保留 war 与运行所需文件

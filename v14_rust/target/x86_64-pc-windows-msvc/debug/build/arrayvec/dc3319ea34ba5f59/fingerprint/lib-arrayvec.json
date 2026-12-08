@@ -1,0 +1,23 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"default\", \"std\"]",
+  "declared_features": "[\"borsh\", \"default\", \"serde\", \"std\", \"zeroize\"]",
+  "target": 12564975964323158710,
+  "profile": 9807709284459815652,
+  "path": 6510586212661148127,
+  "deps": [],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\arrayvec/dc3319ea34ba5f59\\fingerprint\\dep-lib-arrayvec",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

@@ -1,0 +1,229 @@
+{
+  "name": "自检预设",
+  "author": "徐某",
+  "params": {
+    "quarterTurns": 1,
+    "straighten": 0,
+    "flipH": true,
+    "flipV": false,
+    "cropEnabled": false,
+    "cropX": 0,
+    "cropY": 0,
+    "cropW": 1,
+    "cropH": 1,
+    "resizeEnabled": false,
+    "resizeWidth": 0,
+    "resizeHeight": 0,
+    "resizeKeepAspect": true,
+    "colorSpace": "sRGB",
+    "temperature": 6500,
+    "tint": 0,
+    "wbEnabled": true,
+    "wbShiftR": 0,
+    "wbShiftG": 0,
+    "wbShiftB": 0,
+    "exposure": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0,
+    "blacks": 0,
+    "brightness": 0,
+    "gamma": 1,
+    "blackPoint": 0,
+    "whitePoint": 1,
+    "curve": {
+      "enabled": false,
+      "rgb": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 1
+        }
+      ],
+      "red": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 1
+        }
+      ],
+      "green": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 1
+        }
+      ],
+      "blue": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 1
+        }
+      ]
+    },
+    "saturation": 0,
+    "vibrance": 0,
+    "hueShift": 0,
+    "colorBalanceShadow": [
+      0,
+      0,
+      0
+    ],
+    "colorBalanceMid": [
+      0,
+      0,
+      0
+    ],
+    "colorBalanceHigh": [
+      0,
+      0,
+      0
+    ],
+    "splitToneEnabled": false,
+    "splitShadowHue": 220,
+    "splitShadowSat": 0,
+    "splitHighlightHue": 45,
+    "splitHighlightSat": 0,
+    "splitBalance": 0,
+    "hsl": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "clarity": 0,
+    "dehaze": 0,
+    "texture": 0,
+    "sharpenAmount": 0,
+    "sharpenRadius": 1,
+    "sharpenThreshold": 0,
+    "denoiseLuma": 0,
+    "denoiseChroma": 0,
+    "filmStock": "none",
+    "filmStrength": 1,
+    "filmExposure": 0,
+    "autoExposure": false,
+    "printStock": "none",
+    "printExposure": 0,
+    "printY": 0,
+    "printM": 0,
+    "preflash": 0,
+    "grainEnabled": false,
+    "grainAmount": 25,
+    "grainSize": 1,
+    "grainRoughness": 50,
+    "grainColor": 0,
+    "halationEnabled": false,
+    "halationAmount": 40,
+    "halationScale": 1,
+    "halationProtect": 4,
+    "glareEnabled": false,
+    "glareAmount": 20,
+    "glareThreshold": 70,
+    "diffusionEnabled": false,
+    "diffusionType": 0,
+    "diffusionStrength": 35,
+    "contrastMaskEnabled": false,
+    "contrastMaskHighlights": 0,
+    "contrastMaskShadows": 0,
+    "sceneLatitudeEnabled": false,
+    "sceneHighRoom": 0,
+    "sceneShadowRoom": 0,
+    "sceneRolloff": 2,
+    "lensBlur": 0,
+    "edrEnabled": false,
+    "vignetteEnabled": false,
+    "vignetteAmount": 0,
+    "vignetteMidpoint": 50,
+    "vignetteFeather": 60,
+    "effectType": 11,
+    "effectAmount": 50,
+    "effectRadius": 8,
+    "effectAngle": 0,
+    "posterizeLevels": 8,
+    "thresholdValue": 128,
+    "thresholdAdaptive": false,
+    "sobelOverlay": false,
+    "pixelSize": 12,
+    "duotoneShadow": 4279246912,
+    "duotoneHighlight": 4293972096,
+    "softGlowThreshold": 60,
+    "cvEnabled": false,
+    "cvUseGray": true,
+    "grayWeightR": 1,
+    "grayWeightG": 1,
+    "grayWeightB": 1,
+    "meanRadius": 0,
+    "cvGamma": 1,
+    "cvToneFunction": 0,
+    "cvToneParam": 50,
+    "faceDetectEnabled": false,
+    "faceEnhance": false,
+    "wmEnabled": true,
+    "wmText": "XuVision 徐某",
+    "wmFontFamily": "Microsoft YaHei",
+    "wmSize": 6,
+    "wmColor": 3539992575,
+    "wmOpacity": 70,
+    "wmPosition": 8,
+    "wmRotation": 0,
+    "wmMargin": 3,
+    "wmTile": false,
+    "wmImagePath": "C:\\Users\\Happy\\Pictures\\watermark\\ImageProcessor-202611232146-rewrite\\versions\\v03_c_win32\\sample.jpg",
+    "wmImageScale": 12,
+    "exportQuality": 95,
+    "exportFormat": "jpg",
+    "exportKeepMetadata": true,
+    "exportFileNamePattern": "%name%_%film%"
+  }
+}

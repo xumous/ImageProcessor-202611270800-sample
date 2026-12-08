@@ -1,0 +1,49 @@
+﻿[2026-11-24 08:00:28] ===== XuVision Studio JavaEE 版构建开始（作者：徐某） =====
+[2026-11-24 08:00:28] 工作区：C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite
+[2026-11-24 08:00:28] JDK：C:\jdk17-tmp\jdk-17.0.21+9
+[2026-11-24 08:00:28] 编译模型与控制器 …
+[2026-11-24 08:00:45] 编译完成：26 个 Java 文件
+[2026-11-24 08:00:45] 组装 webapp/WEB-INF/classes …
+[2026-11-24 08:00:46] 类文件已就位
+[2026-11-24 08:00:46] 打包 WAR …
+[2026-11-24 08:00:47] WAR 大小：2482781 字节
+[2026-11-24 08:00:47] 配置开发 Tomcat（HTTP 18080，禁用 AJP）…
+[2026-11-24 08:00:47] 组装 dist 发布目录 …
+[2026-11-24 08:00:48] 复制 Tomcat 到发布目录 …
+[2026-11-24 08:00:49] 用 jlink 裁剪运行时 …
+[2026-11-24 08:01:18] 运行时大小：44.3 MB
+[2026-11-24 08:01:18] 编译 C# 启动器 …
+[2026-11-24 08:01:19] 启动器大小：322560 字节
+[2026-11-24 08:01:19] 启动开发 Tomcat 做真实 HTTP 自检 …
+[2026-11-24 08:01:32] Tomcat 已就绪，开始接口验证
+[2026-11-24 08:01:35] HTTP 首页：200，字符数 13950，含标题=True
+[2026-11-24 08:01:38] HTTP /api/upload：200，id=5e72b67496d84edd
+[2026-11-24 08:01:39] HTTP /api/preview：200，138006 字节，JPEG=True
+[2026-11-24 08:01:54] HTTP /api/export JPG：200，222572 字节
+[2026-11-24 08:01:54] HTTP /api/export PNG：200，2280552 字节
+[2026-11-24 08:01:54] HTTP /api/export TIFF16：200，5760152 字节
+[2026-11-24 08:01:54] HTTP /api/export cube：200，970388 字节，含 LUT_3D_SIZE 33=True
+[2026-11-24 08:01:55] HTTP /api/preset：200，保存=True，列表含预设=True，取回参数=True
+[2026-11-24 08:01:55] HTTP /api/state：200，317853 字符，ok=True
+[2026-11-24 08:01:55] HTTP /api/image：200，16562 字节，JPEG=True
+[2026-11-24 08:01:56] HTTP /api/batch：200，ok=True，含结果=True
+[2026-11-24 08:01:59] 运行启动器 --self-test / --lut-test / --server-test …
+[2026-11-24 08:02:12] --self-test 输出：SELF_TEST_OK input=C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v11_javaee_mvc\webapp\data\demo.png output=C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v11_javaee_mvc\build\selftest_javaee.jpg source=1200x800 result=1200x800 bytes=440921 ms=9793 bit16=false（退出码 0）
+[2026-11-24 08:02:21] --self-test --16bit 输出：SELF_TEST_OK input=C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v11_javaee_mvc\webapp\data\demo.png output=C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v11_javaee_mvc\build\selftest_javaee16.tif source=1200x800 result=1200x800 bytes=5760152 ms=5609 bit16=true（退出码 0）
+[2026-11-24 08:02:27] --lut-test 输出：LUT_TEST_OK output=C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v11_javaee_mvc\build\selftest_javaee.cube size=33 entries=35937 bytes=970388 ms=3022（退出码 0）
+[2026-11-24 08:02:57] --server-test 输出：SERVER_TEST 启动 Tomcat，端口 18380 …
+SERVER_TEST_OK preview=105908B png=2280552B tiff16=5760152B cube=970388B preset=roundtrip（退出码 0）
+[2026-11-24 08:02:57] 等待发布版 Tomcat 完全退出后清理运行痕迹 …
+[2026-11-24 08:03:02] 发布目录 webapps 清理后：XuVisionStudio.war
+[2026-11-24 08:03:02] 打包 dist/XuVisionStudio_JavaEE.zip …
+[2026-11-24 08:04:26] ZIP 大小：53021229 字节
+[2026-11-24 08:04:26] ===== 构建完成 =====
+[2026-11-24 08:04:26] EXE：C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\dist\XuVisionStudio_JavaEE.exe
+[2026-11-24 08:04:26] 发布目录：C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\dist\XuVisionStudio_JavaEE_release
+[2026-11-24 08:04:26] ZIP：C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\dist\XuVisionStudio_JavaEE.zip
+[2026-11-24 08:06:19] 发布版 EXE 启动验证：Start-Process dist\XuVisionStudio_JavaEE.exe --no-browser --port 18081 -> EXE PID 9424
+[2026-11-24 08:06:19] HTTP /api/health：200（Tomcat 10.1.62 / Servlet 6.0）；HTTP 首页：200，字符数 13950，data-tab=10
+[2026-11-24 08:06:19] 发布版 EXE 进程树已结束，端口 18081 释放=True
+[2026-11-24 08:06:19] 截图：Playwright + Edge -> versions/v11_javaee_mvc/docs/assets/main.png（1600x1000，真实浏览器）
+[2026-11-24 08:06:19] 产物 SHA-256：XuVisionStudio_JavaEE.exe=8C9F1A40FCB7A4495AEB27BC965C6C19D90B952BC49302C3CC75F7950C58F4AB
+[2026-11-24 08:06:19] 产物 SHA-256：XuVisionStudio_JavaEE.zip=457CC85BC6F05038743E474010A8A57F948322403BDD2F7B6E046D8B8108605F

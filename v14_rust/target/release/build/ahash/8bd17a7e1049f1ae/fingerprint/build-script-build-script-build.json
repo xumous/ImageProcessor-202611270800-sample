@@ -1,0 +1,27 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"no-rng\", \"std\"]",
+  "declared_features": "[\"atomic-polyfill\", \"compile-time-rng\", \"const-random\", \"default\", \"getrandom\", \"nightly-arm-aes\", \"no-rng\", \"runtime-rng\", \"serde\", \"std\"]",
+  "target": 17883862002600103897,
+  "profile": 16706159572256498396,
+  "path": 8427844971615212318,
+  "deps": [
+    [
+      5398981501050481332,
+      "version_check",
+      false,
+      7541288967139258664
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "release\\build\\ahash/8bd17a7e1049f1ae\\fingerprint\\dep-build-script-build-script-build",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [],
+  "config": 9396254390672932401,
+  "compile_kind": 0
+}

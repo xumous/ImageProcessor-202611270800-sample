@@ -1,0 +1,49 @@
+# =============================================================================
+# Cargo.toml —— 光影工坊 XuVision Studio · Rust 版工程清单
+# 作者：徐某
+# 徐某把这当成整本书的“目录”：依赖写清楚，版本钉死，别人拿到就能一键 cargo build。
+# =============================================================================
+[package]
+name = "xuvision_studio"                       # 包名，编译出来的默认可执行文件名
+version = "1.0.0"                              # 语义化版本，与关于对话框保持一致
+edition = "2021"                               # 2021 版语法，稳定且生态兼容最好
+authors = ["徐某"]                              # 署名：徐某
+description = "光影工坊 XuVision Studio —— Rust/egui 单文件专业图像处理器"
+license = "GPL-3.0-or-later"                   # 与统一规格一致的开源许可
+
+[dependencies]
+# GUI 框架：eframe 是 egui 的桌面壳。徐某同时编入 wgpu（DX12）与 glow（OpenGL）两套后端，
+# 启动时先试 wgpu，失败自动退回 glow，尽量覆盖新老显卡与虚拟机。
+eframe = { version = "0.31", default-features = false, features = ["wgpu", "glow", "default_fonts"] }
+# 图像读写：image crate 负责 JPG/PNG/BMP/GIF/TIFF/ICO/TGA/PNM/WEBP 的解码与编码。
+image = { version = "0.25", default-features = false, features = [
+    "jpeg", "png", "bmp", "gif", "tiff", "ico", "webp", "tga", "pnm"
+] }
+# 参数表、预设、设置全部要 JSON；serde 负责结构体自动序列化，徐某省下成百上千行手写解析。
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"                               # JSON 读写具体实现
+# 文件/文件夹对话框：rfd 在 Windows 上直接调系统原生对话框，零额外运行库。
+rfd = "0.15"
+# 字体栅格化：水印文字要画到像素图上，fontdue 轻量、纯 Rust、无需系统 GDI。
+fontdue = "0.9"
+# EXIF 读取：显示相机、镜头、曝光等拍摄信息，满足规格里的 EXIF 展示要求。
+# 注意：crates.io 上的包名是 kamadak-exif，导入时 crate 名仍叫 exif。
+exif = { package = "kamadak-exif", version = "0.6" }
+# 行并行：像素循环用 rayon 自动分到多核，预览渲染才不至于卡住界面。
+rayon = "1.10"
+# 本地日期时间：文件名模板 %date%/%time% 与日志时间戳都靠它，避免自己算闰年。
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+# 剪贴板：规格要求“从剪贴板粘贴图片”，arboard 在 Windows 上直接读系统剪贴板。
+arboard = "3"
+# 极简异步执行器：启动时同步创建 wgpu 适配器/设备（尤其是 WARP 软件光栅）需要它。
+pollster = "0.4"
+
+[profile.release]
+opt-level = 3                                  # 最高优化，像素算法全靠它
+lto = "thin"                                   # 轻量链接时优化，兼顾编译时间与体积
+codegen-units = 1                              # 单代码单元，进一步压榨运行时性能
+strip = true                                   # 去掉符号表，EXE 更小
+panic = "abort"                                # 发布版不展开栈，减小体积（自检仍能返回错误码）
+
+[profile.dev]
+opt-level = 1                                  # 调试版也开一点优化，否则预览慢到没法调参

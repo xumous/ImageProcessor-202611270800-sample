@@ -1,0 +1,48 @@
+{
+  "name": "xuvisionstudio-node",
+  "version": "1.0.0",
+  "description": "光影工坊 XuVision Studio · Node/Electron 桌面版（作者：徐某）",
+  "main": "main.js",
+  "author": "徐某",
+  "license": "GPL-3.0-or-later",
+  "scripts": {
+    "start": "electron .",
+    "selftest": "node selftest.js",
+    "build": "electron-builder --win portable --x64"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8",
+    "jpeg-js": "^0.4.4",
+    "pngjs": "^7.0.0"
+  },
+  "build": {
+    "appId": "com.xumou.xuvisionstudio.node",
+    "productName": "XuVisionStudio_Node",
+    "copyright": "Copyright © 2026 徐某",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer/**/*",
+      "core.js",
+      "package.json"
+    ],
+    "win": {
+      "icon": "../../app.ico",
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "portable": {
+      "artifactName": "XuVisionStudio_Node.exe"
+    }
+  }
+}

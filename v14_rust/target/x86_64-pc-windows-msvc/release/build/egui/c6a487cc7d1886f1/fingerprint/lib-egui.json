@@ -1,0 +1,66 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"bytemuck\", \"default_fonts\", \"log\"]",
+  "declared_features": "[\"_override_unity\", \"accesskit\", \"bytemuck\", \"callstack\", \"cint\", \"color-hex\", \"deadlock_detection\", \"default\", \"default_fonts\", \"document-features\", \"log\", \"mint\", \"persistence\", \"rayon\", \"ron\", \"serde\", \"unity\"]",
+  "target": 6373107703847643157,
+  "profile": 15412551926812177552,
+  "path": 2822162563450594021,
+  "deps": [
+    [
+      966925859616469517,
+      "ahash",
+      false,
+      9528061756454211850
+    ],
+    [
+      1448102795077227916,
+      "emath",
+      false,
+      7003409238837323550
+    ],
+    [
+      5931649091606299019,
+      "nohash_hasher",
+      false,
+      2073171228863718182
+    ],
+    [
+      7264839661287455353,
+      "log",
+      false,
+      16278634269631499123
+    ],
+    [
+      12567418643760272543,
+      "bitflags",
+      false,
+      4864564145781718401
+    ],
+    [
+      13086846001212542748,
+      "profiling",
+      false,
+      4032169398925569229
+    ],
+    [
+      14793413054968655613,
+      "epaint",
+      false,
+      14814698258741870179
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\release\\build\\egui/c6a487cc7d1886f1\\fingerprint\\dep-lib-egui",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

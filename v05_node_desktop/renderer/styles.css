@@ -1,0 +1,528 @@
+/* =============================================================================
+ * styles.css —— Node/Electron 版界面样式（作者：徐某）
+ * 说明：用 CSS 变量做 8 套主题；布局是 header / main(左中右) / footer 的弹性结构。
+ * ============================================================================= */
+:root {
+    --bg: #10141d; /* 页面背景 */
+    --panel: #1a2230; /* 面板 */
+    --panel2: #222c3d; /* 次级面板 */
+    --text: #e8f0fa; /* 主文字 */
+    --muted: #93a4ba; /* 次要文字 */
+    --accent: #78beff; /* 强调色 */
+    --line: #2c3a4e; /* 分隔线 */
+    --canvas: #0b0e14; /* 画布底 */
+}
+
+body[data-theme="light"] {
+    --bg: #eef4fa;
+    --panel: #ffffff;
+    --panel2: #f1f5fa;
+    --text: #202c3c;
+    --muted: #5a6a7c;
+    --accent: #2f7fd0;
+    --line: #d3ddea;
+    --canvas: #e8eef6;
+}
+
+body[data-theme="simple"] {
+    --bg: #f4f7fb;
+    --panel: #ffffff;
+    --panel2: #eef3f8;
+    --text: #212d3a;
+    --muted: #607080;
+    --accent: #467dbb;
+    --line: #d6dee8;
+    --canvas: #e9eff6;
+}
+
+body[data-theme="rose"] {
+    --bg: #fcf4f7;
+    --panel: #fffafc;
+    --panel2: #f8edf2;
+    --text: #342228;
+    --muted: #7a5a66;
+    --accent: #d67084;
+    --line: #ecd5dd;
+    --canvas: #f4e9ef;
+}
+
+body[data-theme="emerald"] {
+    --bg: #12201a;
+    --panel: #182a22;
+    --panel2: #20362c;
+    --text: #e8f8f0;
+    --muted: #96bca8;
+    --accent: #2ec48a;
+    --line: #2b463a;
+    --canvas: #0c1612;
+}
+
+body[data-theme="white"] {
+    --bg: #fafafc;
+    --panel: #ffffff;
+    --panel2: #f2f4f8;
+    --text: #20242a;
+    --muted: #606874;
+    --accent: #007acc;
+    --line: #e0e4ea;
+    --canvas: #eef0f4;
+}
+
+body[data-theme="space"] {
+    --bg: #181a1e;
+    --panel: #1c1e22;
+    --panel2: #24262c;
+    --text: #e6eaf0;
+    --muted: #96a0ac;
+    --accent: #5aa0ff;
+    --line: #2e3238;
+    --canvas: #121418;
+}
+
+body[data-theme="neon"] {
+    --bg: #161226;
+    --panel: #1e1834;
+    --panel2: #2a2248;
+    --text: #e2dcff;
+    --muted: #a096c8;
+    --accent: #8a7dff;
+    --line: #352c58;
+    --canvas: #100d1c;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* 统一盒模型 */
+html, body {
+    margin: 0;
+    height: 100%;
+}
+
+/* 去默认边距 */
+body {
+    display: flex; /* 纵向布局 */
+    flex-direction: column;
+    background: var(--bg); /* 背景 */
+    color: var(--text); /* 文字 */
+    font-family: "Microsoft YaHei", "PingFang SC", sans-serif; /* 字体 */
+    font-size: 13px; /* 基础字号 */
+    overflow: hidden; /* 不出现系统滚动条 */
+}
+
+/* 顶部工具栏 */
+.toolbar {
+    display: flex; /* 横排 */
+    align-items: center; /* 垂直居中 */
+    gap: 8px; /* 间距 */
+    padding: 8px 12px; /* 内边距 */
+    background: var(--panel); /* 面板色 */
+    border-bottom: 1px solid var(--line); /* 下边框 */
+}
+
+.brand {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--text);
+    white-space: nowrap;
+}
+
+/* 品牌 */
+.brand span {
+    color: var(--accent);
+}
+
+/* 英文名强调 */
+.tools {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+/* 工具按钮组 */
+button, select, input[type="text"], input[type="number"] {
+    background: var(--panel2); /* 底色 */
+    color: var(--text); /* 文字 */
+    border: 1px solid var(--line); /* 边框 */
+    border-radius: 8px; /* 圆角 */
+    padding: 6px 12px; /* 内边距 */
+    font-size: 12px; /* 字号 */
+    cursor: pointer; /* 手型 */
+}
+
+button:hover {
+    border-color: var(--accent);
+}
+
+/* 悬停高亮 */
+button.primary {
+    background: #3a6092;
+    border-color: #4a78b0;
+    color: #fff;
+}
+
+/* 主按钮 */
+.sep {
+    width: 1px;
+    height: 22px;
+    background: var(--line);
+    margin: 0 4px;
+}
+
+/* 分隔 */
+.themeLabel {
+    color: var(--muted);
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+/* 主题 */
+
+/* 主区三栏 */
+.main {
+    flex: 1;
+    display: flex;
+    min-height: 0;
+}
+
+/* 占满剩余 */
+.left {
+    width: 336px; /* 左栏宽 */
+    display: flex;
+    flex-direction: column; /* 页签 + 面板 */
+    background: var(--panel); /* 面板色 */
+    border-right: 1px solid var(--line); /* 右边框 */
+    min-height: 0; /* 允许内部滚动 */
+}
+
+.tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    padding: 8px;
+    border-bottom: 1px solid var(--line);
+}
+
+/* 页签 */
+.tab {
+    padding: 5px 10px;
+    border-radius: 8px;
+    background: var(--panel2); /* 页签样式 */
+    color: var(--muted);
+    border: 1px solid var(--line);
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.tab.on {
+    background: #2b4160;
+    color: #fff;
+    border-color: var(--accent);
+}
+
+/* 当前页 */
+.panel {
+    flex: 1;
+    overflow-y: auto;
+    padding: 6px 10px 20px;
+}
+
+/* 参数面板滚动 */
+
+/* 中间查看器 */
+.center {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    background: var(--canvas);
+}
+
+/* 中间 */
+.viewerWrap {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 画布容器 */
+#viewer {
+    display: block;
+    cursor: default;
+}
+
+/* 画布 */
+.emptyHint {
+    position: absolute;
+    color: var(--muted);
+    font-size: 15px;
+    pointer-events: none;
+}
+
+/* 空提示 */
+.filmstrip {
+    height: 86px;
+    background: var(--panel);
+    border-top: 1px solid var(--line);
+}
+
+/* 胶片条 */
+
+/* 右栏 */
+.right {
+    width: 310px;
+    background: var(--panel);
+    border-left: 1px solid var(--line); /* 右栏 */
+    display: flex;
+    flex-direction: column;
+    padding: 8px;
+    gap: 6px;
+    overflow-y: auto;
+}
+
+.sectionTitle {
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+/* 小标题 */
+.hist {
+    width: 100%;
+    height: 120px;
+    background: #0d1118;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+}
+
+/* 直方图 */
+.channels {
+    display: flex;
+    gap: 4px;
+}
+
+/* 通道按钮 */
+.channels button {
+    flex: 1;
+    padding: 4px 0;
+}
+
+/* 等分 */
+.channels button.on {
+    background: #2b4160;
+    color: #fff;
+    border-color: var(--accent);
+}
+
+/* 当前通道 */
+.curve {
+    width: 100%;
+    height: 190px;
+    background: #0d1118;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    cursor: crosshair;
+}
+
+/* 曲线 */
+.info {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.7;
+    white-space: pre-wrap;
+}
+
+/* 信息 */
+
+/* 参数控件 */
+.ctl {
+    margin: 6px 0 10px;
+}
+
+/* 单个滑块 */
+.ctlTop {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 2px;
+}
+
+/* 标签+数值 */
+.ctlLabel {
+    color: var(--text);
+    font-size: 12px;
+}
+
+/* 标签 */
+.ctlVal {
+    color: var(--accent);
+    font-size: 12px;
+}
+
+/* 数值 */
+.ctl input[type="range"] {
+    width: 100%;
+    accent-color: var(--accent);
+}
+
+/* 滑块 */
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 7px 0;
+    border-bottom: 1px dashed var(--line);
+}
+
+/* 开关/下拉行 */
+.rowLabel {
+    color: var(--text);
+    font-size: 12px;
+}
+
+/* 行标签 */
+.row select {
+    max-width: 180px;
+}
+
+/* 下拉宽度 */
+.section {
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 12px;
+    margin: 12px 0 4px;
+}
+
+/* 分组标题 */
+.hintText {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+/* 说明文字 */
+
+/* 状态栏 */
+.status {
+    height: 28px;
+    line-height: 28px;
+    padding: 0 12px;
+    background: var(--panel);
+    color: var(--muted);
+    font-size: 12px;
+    border-top: 1px solid var(--line);
+}
+
+/* 状态 */
+
+/* 模态框 */
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 50;
+}
+
+/* 遮罩 */
+.modal.hidden, .toast.hidden {
+    display: none;
+}
+
+/* 隐藏 */
+.modalBox {
+    width: 520px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+}
+
+/* 对话框 */
+.modalBox h3 {
+    margin: 0 0 12px;
+    font-size: 17px;
+}
+
+/* 标题 */
+.formRow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 8px 0;
+}
+
+/* 表单行 */
+.formRow label {
+    width: 110px;
+    color: var(--muted);
+}
+
+/* 标签 */
+.formRow input[type="range"] {
+    flex: 1;
+    accent-color: var(--accent);
+}
+
+/* 滑块 */
+.formRow input[type="text"], .formRow input[type="number"], .formRow select {
+    flex: 1;
+}
+
+/* 输入 */
+.modalActions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+/* 按钮区 */
+.muted {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* 次要文字 */
+.toast {
+    position: fixed;
+    left: 50%;
+    bottom: 60px;
+    transform: translateX(-50%);
+    background: #2b4160;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 10px;
+    z-index: 80;
+}
+
+/* 提示 */
+
+/* 滚动条 */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+/* 宽 */
+::-webkit-scrollbar-thumb {
+    background: #3a4a60;
+    border-radius: 5px;
+}
+
+/* 滑块 */
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+/* 轨道 */

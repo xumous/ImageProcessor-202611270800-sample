@@ -1,0 +1,27 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"default\"]",
+  "declared_features": "[\"default\", \"self-test\"]",
+  "target": 4282619336790389174,
+  "profile": 11926785003450549200,
+  "path": 47107684790139672,
+  "deps": [
+    [
+      3870857214132855453,
+      "litrs",
+      false,
+      2117742649451190960
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "debug\\build\\document-features/5e3b3e8a65cdc7bd\\fingerprint\\dep-lib-document_features",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [],
+  "config": 9396254390672932401,
+  "compile_kind": 0
+}

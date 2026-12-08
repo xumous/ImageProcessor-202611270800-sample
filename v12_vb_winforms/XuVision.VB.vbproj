@@ -1,0 +1,55 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- 徐某说明：这一份工程文件是 VB 版的“户口本”。界面全部用代码写死，
+       不用设计器，所以这里只声明 SDK、目标框架、图标与嵌入资源。 -->
+  <PropertyGroup>
+    <!-- 输出类型：WinExe 表示 Windows 图形程序，双击不弹黑框控制台。 -->
+    <OutputType>WinExe</OutputType>
+    <!-- 目标框架：.NET 10 的 Windows 桌面运行时；本机已装 10.0.202 SDK，可离线编译。 -->
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <!-- 打开 WinForms 支持，等价于自动引用 System.Windows.Forms 与 System.Drawing。 -->
+    <UseWindowsForms>true</UseWindowsForms>
+    <!-- 程序集名：单文件发布后的 EXE 名跟它一致。 -->
+    <AssemblyName>XuVisionStudio_VB</AssemblyName>
+    <!-- 根命名空间：所有类统一放在 XuVision 下，便于跨文件调用。 -->
+    <RootNamespace>XuVision</RootNamespace>
+    <!-- 启动对象：VB 用 Module Program 里的 Main，而不走 My.Application 应用框架。 -->
+    <StartupObject>XuVision.Program</StartupObject>
+    <!-- 程序图标：直接复用仓库根目录的 app.ico，徐某不另外画图标。 -->
+    <ApplicationIcon>..\..\app.ico</ApplicationIcon>
+    <!-- 版本号：显示在“关于”窗口，也写进程序集元数据。 -->
+    <Version>1.0.0</Version>
+    <!-- 作者署名：徐某要求程序集信息里必须出现他本人。 -->
+    <Authors>徐某</Authors>
+    <!-- 产品名：任务管理器与文件属性里可见。 -->
+    <Product>光影工坊 XuVision Studio（VB 版）</Product>
+    <!-- 关掉隐式 Import，每个文件显式写 Imports，方便教学阅读。 -->
+    <ImplicitUsings>disable</ImplicitUsings>
+    <!-- 可空引用类型关闭：VB 世界不必再给初学者加心智负担。 -->
+    <Nullable>disable</Nullable>
+    <!-- Option Strict 关闭：宽松转换让 C# 逐句翻译时少写大量 CType。 -->
+    <OptionStrict>Off</OptionStrict>
+    <!-- Option Explicit 打开：变量必须先声明，防止手误导致幽灵变量。 -->
+    <OptionExplicit>On</OptionExplicit>
+    <!-- Option Infer 打开：Lambda 参数类型可自动推断，写法更接近 C# 参考实现。 -->
+    <OptionInfer>On</OptionInfer>
+    <!-- 不生成调试符号，减小单文件体积。 -->
+    <DebugType>none</DebugType>
+    <!-- 关闭 ReadyToRun，避免发布体积失控；徐某更在意“能跑”和“单文件”。 -->
+    <PublishReadyToRun>false</PublishReadyToRun>
+    <!-- 单文件发布时把原生库一起解压，否则 GDI+ 初始化会失败。 -->
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <!-- 自包含发布：目标机器无需安装 .NET 运行时。 -->
+    <SelfContained>true</SelfContained>
+    <!-- 静默 WinForms 设计器序列化分析器警告（本工程不用设计器）。 -->
+    <NoWarn>$(NoWarn);WFO1000</NoWarn>
+  </PropertyGroup>
+
+  <!-- 把共享资料作为嵌入资源打进 EXE，保证目标机器零依赖、不缺文件。 -->
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\shared\data\films.json" Link="data\films.json" />
+    <EmbeddedResource Include="..\..\shared\data\presets.json" Link="data\presets.json" />
+    <EmbeddedResource Include="..\..\app.ico" Link="app.ico" />
+  </ItemGroup>
+
+</Project>

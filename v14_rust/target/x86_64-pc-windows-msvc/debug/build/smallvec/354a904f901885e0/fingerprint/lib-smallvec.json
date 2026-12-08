@@ -1,0 +1,23 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"const_generics\"]",
+  "declared_features": "[\"arbitrary\", \"bincode\", \"const_generics\", \"const_new\", \"drain_filter\", \"drain_keep_rest\", \"impl_bincode\", \"malloc_size_of\", \"may_dangle\", \"serde\", \"specialization\", \"union\", \"unty\", \"write\"]",
+  "target": 9091769176333489034,
+  "profile": 9807709284459815652,
+  "path": 17966398979332938130,
+  "deps": [],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\smallvec/354a904f901885e0\\fingerprint\\dep-lib-smallvec",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

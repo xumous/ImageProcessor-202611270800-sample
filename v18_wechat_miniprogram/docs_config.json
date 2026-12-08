@@ -1,0 +1,50 @@
+{
+  "title": "光影工坊 XuVision Studio — 微信小程序版",
+  "title_en": "XuVision Studio — WeChat Mini Program Edition",
+  "title_ja": "光影工坊 XuVision Studio — WeChat ミニプログラム版",
+  "title_fr": "XuVision Studio — Édition mini-programme WeChat",
+  "title_ko": "XuVision Studio — 위챗 미니프로그램 에디션",
+  "title_de": "XuVision Studio — WeChat-Mini-Programm-Edition",
+  "title_ru": "XuVision Studio — версия мини-программы WeChat",
+  "tech": "微信小程序 / JavaScript / Canvas 2D / WXML / WXSS",
+  "exe": "XuVisionStudio_MiniProgram.zip",
+  "tagline": "手机端参数化图像处理器 · 使用、构建与发布手册",
+  "tagline_en": "Mobile parametric image processor — usage, build and release manual",
+  "caption": "小程序主界面示意：顶部工具栏、画布、直方图、横向页签、参数滑块与状态栏",
+  "caption_en": "Mini Program UI: toolbar, canvas, histogram, horizontal tabs, parameter sliders and status bar",
+  "assets_dir": "docs/assets",
+  "build": [
+    "# 用微信开发者工具（稳定版）导入本目录，AppID 可选“测试号”或 touristappid",
+    "# 无需 npm、无需编译；基础库建议 3.6.5 以上（Canvas 2D / createOffscreenCanvas）",
+    "node --check utils\\xu_core.js",
+    "node --check pages\\index\\index.js",
+    "Compress-Archive -Path app.js,app.json,app.wxss,sitemap.json,project.config.json,pages,utils -DestinationPath ..\\..\\dist\\XuVisionStudio_MiniProgram.zip -Force"
+  ],
+  "verify": [
+    "# 在微信开发者工具中点击“预览”，手机扫码运行",
+    "# 选择图片 → 拖动参数 → 点“看原图/看效果”对比 → 保存到相册",
+    "node --check utils\\xu_core.js   # 已实际通过",
+    "node --check pages\\index\\index.js  # 已实际通过"
+  ],
+  "config_notes": [
+    "参数自动缓存到 wx.setStorageSync('xu_params')，下次进入自动恢复。",
+    "错误日志写入 wx.setStorageSync('xu_logs')，最多保留 50 条。",
+    "预览长边限制 900 像素，保证手机端交互流畅；保存时使用当前画布像素。",
+    "相册写入需要 scope.writePhotosAlbum 授权，被拒绝时会引导到设置页。"
+  ],
+  "dirs": [
+    "v18_wechat_miniprogram/",
+    "├─ app.json / app.js / app.wxss   全局配置与主题",
+    "├─ project.config.json            微信开发者工具工程配置（touristappid）",
+    "├─ sitemap.json                   页面索引",
+    "├─ pages/index/index.wxml         主页面结构（工具栏/画布/直方图/页签/参数）",
+    "├─ pages/index/index.wxss         深色玻璃样式",
+    "├─ pages/index/index.js           页面逻辑：选图、几何、渲染、水印、保存",
+    "├─ utils/xu_core.js               全部像素算法 + 15 胶片 + 7 相纸 + 8 预设",
+    "├─ docs/assets/main.png           小程序界面示意图",
+    "├─ docs/assets/arch.png           模块与调用关系图",
+    "└─ README*.md/.docx/.ppt(x)       七语文档"
+  ],
+  "notes": "小程序版受运行环境限制：不支持 RAW 直接解码（可用手机相册导出的 JPEG/PNG），预览长边 900 像素；曲线以 5 个常用形状（线性/柔和 S/强 S/提亮/褪色）代替触屏难以精确操作的曲线编辑器；其余参数、胶片/相纸、特效、水印、直方图、对比、保存均完整实现。所有 JS 已通过 node --check 语法检查，工程可直接用微信开发者工具导入运行。",
+  "notes_en": "Mini Program limitations: RAW is not decoded directly (use JPEG/PNG exported from the phone), preview is capped at 900 px, and the curve editor is replaced by five useful shapes (linear/soft S/strong S/brighten/fade) because precise touch editing is impractical. All other parameters, films/papers, effects, watermark, histogram, compare and save are fully implemented. Every JS file passes node --check and the project imports directly into WeChat DevTools."
+}

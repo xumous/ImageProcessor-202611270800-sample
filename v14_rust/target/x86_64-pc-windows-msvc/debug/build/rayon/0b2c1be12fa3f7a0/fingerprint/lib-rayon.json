@@ -1,0 +1,36 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[]",
+  "declared_features": "[\"web_spin_lock\"]",
+  "target": 4732152328429177609,
+  "profile": 9807709284459815652,
+  "path": 17700892286893855900,
+  "deps": [
+    [
+      3746573929696391749,
+      "rayon_core",
+      false,
+      11136048171290484184
+    ],
+    [
+      6394779132449814695,
+      "either",
+      false,
+      2971668671967468960
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\rayon/0b2c1be12fa3f7a0\\fingerprint\\dep-lib-rayon",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

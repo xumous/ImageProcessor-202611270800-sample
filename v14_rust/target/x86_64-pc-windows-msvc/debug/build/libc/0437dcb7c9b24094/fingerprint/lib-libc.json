@@ -1,0 +1,30 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"default\", \"std\"]",
+  "declared_features": "[\"align\", \"const-extern-fn\", \"default\", \"extra_traits\", \"rustc-dep-of-std\", \"rustc-std-workspace-core\", \"std\", \"use_std\"]",
+  "target": 17682796336736096309,
+  "profile": 2752744264118623174,
+  "path": 18333777516127409754,
+  "deps": [
+    [
+      18070707816531966863,
+      "build_script_build",
+      false,
+      7184130683761900951
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\libc/0437dcb7c9b24094\\fingerprint\\dep-lib-libc",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

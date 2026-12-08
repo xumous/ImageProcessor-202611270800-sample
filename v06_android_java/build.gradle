@@ -1,0 +1,4 @@
+// 徐某的根构建脚本：只声明插件版本，具体配置放到 app/build.gradle。
+plugins { // 插件块
+    id 'com.android.application' version '8.1.4' apply false // Android 应用插件
+} // 结束

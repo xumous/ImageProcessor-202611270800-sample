@@ -1,0 +1,20 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"ashpd\", \"async-std\", \"default\", \"pollster\", \"urlencoding\", \"xdg-portal\"]",
+  "declared_features": "[\"ashpd\", \"async-std\", \"common-controls-v6\", \"default\", \"file-handle-inner\", \"glib-sys\", \"gobject-sys\", \"gtk-sys\", \"gtk3\", \"pollster\", \"tokio\", \"urlencoding\", \"xdg-portal\"]",
+  "target": 5408242616063297496,
+  "profile": 11926785003450549200,
+  "path": 286895096410150670,
+  "deps": [],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "debug\\build\\rfd/9a65ac0523e1a0ba\\fingerprint\\dep-build-script-build-script-build",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [],
+  "config": 9396254390672932401,
+  "compile_kind": 0
+}

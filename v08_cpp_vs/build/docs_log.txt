@@ -1,0 +1,7 @@
+﻿generated zh for versions/v08_cpp_vs
+generated en for versions/v08_cpp_vs
+generated ja for versions/v08_cpp_vs
+generated fr for versions/v08_cpp_vs
+generated ko for versions/v08_cpp_vs
+generated de for versions/v08_cpp_vs
+generated ru for versions/v08_cpp_vs

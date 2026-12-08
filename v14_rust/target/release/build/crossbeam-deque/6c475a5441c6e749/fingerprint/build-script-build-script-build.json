@@ -1,0 +1,20 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"default\", \"std\"]",
+  "declared_features": "[\"default\", \"std\"]",
+  "target": 5408242616063297496,
+  "profile": 16104484261820658858,
+  "path": 2750994606221103170,
+  "deps": [],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "release\\build\\crossbeam-deque/6c475a5441c6e749\\fingerprint\\dep-build-script-build-script-build",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [],
+  "config": 9396254390672932401,
+  "compile_kind": 0
+}

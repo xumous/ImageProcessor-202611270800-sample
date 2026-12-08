@@ -1,0 +1,10 @@
+C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v14_rust\target\x86_64-pc-windows-msvc\debug\build\litemap/d889fb4b2dc697d3\out\litemap-d889fb4b2dc697d3.d: C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\litemap-0.8.3\src\lib.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\litemap-0.8.3\src\map.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\litemap-0.8.3\src\store\mod.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\litemap-0.8.3\src\store\slice_impl.rs
+
+C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v14_rust\target\x86_64-pc-windows-msvc\debug\build\litemap/d889fb4b2dc697d3\out\liblitemap-d889fb4b2dc697d3.rlib: C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\litemap-0.8.3\src\lib.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\litemap-0.8.3\src\map.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\litemap-0.8.3\src\store\mod.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\litemap-0.8.3\src\store\slice_impl.rs
+
+C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\versions\v14_rust\target\x86_64-pc-windows-msvc\debug\build\litemap/d889fb4b2dc697d3\out\liblitemap-d889fb4b2dc697d3.rmeta: C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\litemap-0.8.3\src\lib.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\litemap-0.8.3\src\map.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\litemap-0.8.3\src\store\mod.rs C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\litemap-0.8.3\src\store\slice_impl.rs
+
+C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\litemap-0.8.3\src\lib.rs:
+C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\litemap-0.8.3\src\map.rs:
+C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\litemap-0.8.3\src\store\mod.rs:
+C:\Users\Happy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\litemap-0.8.3\src\store\slice_impl.rs:

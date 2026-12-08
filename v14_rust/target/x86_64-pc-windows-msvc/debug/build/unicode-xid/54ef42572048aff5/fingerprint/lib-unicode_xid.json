@@ -1,0 +1,23 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"default\"]",
+  "declared_features": "[\"bench\", \"default\", \"no_std\"]",
+  "target": 5619579867478607190,
+  "profile": 9807709284459815652,
+  "path": 6763510333978405806,
+  "deps": [],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\unicode-xid/54ef42572048aff5\\fingerprint\\dep-lib-unicode_xid",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

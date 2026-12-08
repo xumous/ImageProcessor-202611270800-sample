@@ -1,0 +1,54 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"default\", \"std\"]",
+  "declared_features": "[\"alloc\", \"arbitrary_precision\", \"default\", \"float_roundtrip\", \"indexmap\", \"preserve_order\", \"raw_value\", \"std\", \"unbounded_depth\"]",
+  "target": 9592559880233824070,
+  "profile": 6746928394341769436,
+  "path": 15273523742507005484,
+  "deps": [
+    [
+      5037372466785579007,
+      "itoa",
+      false,
+      1887325909857890813
+    ],
+    [
+      8160210889872729633,
+      "build_script_build",
+      false,
+      4956298646985643961
+    ],
+    [
+      11029742160753049355,
+      "serde_core",
+      false,
+      4258337988567868886
+    ],
+    [
+      12613788554453945248,
+      "memchr",
+      false,
+      8716226552435792288
+    ],
+    [
+      16226529040278277557,
+      "zmij",
+      false,
+      16930926413491108732
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\release\\build\\serde_json/fdd601dcfed0e0ee\\fingerprint\\dep-lib-serde_json",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

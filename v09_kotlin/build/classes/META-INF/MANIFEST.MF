@@ -1,0 +1,8 @@
+Manifest-Version: 1.0
+Implementation-Vendor: JetBrains
+Implementation-Title: kotlin-stdlib
+Implementation-Version: 2.1.20-release-217
+Kotlin-Runtime-Component: Main
+Kotlin-Version: 2.1
+Multi-Release: true
+

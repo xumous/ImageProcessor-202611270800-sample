@@ -1,0 +1,20 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[]",
+  "declared_features": "[]",
+  "target": 7845153393992308883,
+  "profile": 16706159572256498396,
+  "path": 984049582316226687,
+  "deps": [],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "release\\build\\xml-rs/62e81f04c0924b1c\\fingerprint\\dep-lib-xml",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [],
+  "config": 9396254390672932401,
+  "compile_kind": 0
+}

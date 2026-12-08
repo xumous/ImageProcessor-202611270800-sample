@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- =====================================================================
+     web.xml —— 光影工坊 XuVision Studio JSP 版的部署描述符（作者：徐某）
+    徐某在 2026 年的一个深夜写下这份文件：MVC 里 Servlet 是 C，JSP 是 V，
+    这份 XML 负责把两者与静态资源安顿好，一个字节都不交给系统目录。
+     ===================================================================== -->
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+         version="3.1" metadata-complete="true">
+    <!-- 应用显示名：Tomcat 管理页与日志里能看到 -->
+    <display-name>XuVision Studio JSP</display-name>
+
+    <!-- 控制器 Servlet：所有 /api/* 请求都进这里 -->
+    <servlet>
+        <!-- Servlet 名称，与 mapping 对应 -->
+        <servlet-name>XuApiServlet</servlet-name>
+        <!-- 控制器类：只做协议与调度，算法在模型层 -->
+        <servlet-class>xuvision.web.XuApiServlet</servlet-class>
+        <!-- 应用启动即创建，第一次请求不用等类加载 -->
+        <load-on-startup>1</load-on-startup>
+        <!-- 上传大小限制：单文件 64MB，整个请求 256MB -->
+        <multipart-config>
+            <!-- 单文件上限与模型层保持一致 -->
+            <max-file-size>67108864</max-file-size>
+            <!-- 多个文件一次上传的总上限 -->
+            <max-request-size>268435456</max-request-size>
+            <!-- 超过阈值的上传先落临时文件，避免吃满堆内存 -->
+            <file-size-threshold>2097152</file-size-threshold>
+            <!-- 临时目录留空，由容器按实例目录分配 -->
+            <location></location>
+        </multipart-config>
+    </servlet>
+    <!-- 把 /api/* 全部交给控制器 -->
+    <servlet-mapping>
+        <!-- 对应上面的 Servlet 名称 -->
+        <servlet-name>XuApiServlet</servlet-name>
+        <!-- 统一前缀，前端好记也好拦 -->
+        <url-pattern>/api/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- 欢迎页：直接访问应用根路径时进入 JSP 视图 -->
+    <welcome-file-list>
+        <!-- 视图层入口，JSTL/EL 渲染 10 个页签骨架 -->
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+
+    <!-- 会话：30 分钟无操作回收，上传缓存随之释放 -->
+    <session-config>
+        <!-- 分钟数，够一次完整修图 -->
+        <session-timeout>30</session-timeout>
+        <!-- Cookie 只走 HTTP，前端脚本读不到，减少被窃风险 -->
+        <cookie-config>
+            <!-- 禁止 JS 读取会话 Cookie -->
+            <http-only>true</http-only>
+        </cookie-config>
+    </session-config>
+
+    <!-- 静态资源 MIME：确保浏览器按图片/脚本解析 -->
+    <mime-mapping>
+        <!-- PNG 演示图 -->
+        <extension>png</extension>
+        <!-- 正确 MIME -->
+        <mime-type>image/png</mime-type>
+    </mime-mapping>
+    <!-- 图标格式 -->
+    <mime-mapping>
+        <!-- ICO -->
+        <extension>ico</extension>
+        <!-- 正确 MIME -->
+        <mime-type>image/x-icon</mime-type>
+    </mime-mapping>
+
+    <!-- 错误页：任何未捕获异常都回到首页，不暴露堆栈 -->
+    <error-page>
+        <!-- 500 服务端错误 -->
+        <error-code>500</error-code>
+        <!-- 统一跳首页 -->
+        <location>/index.jsp</location>
+    </error-page>
+    <!-- 404 不存在的静态路径 -->
+    <error-page>
+        <!-- 404 -->
+        <error-code>404</error-code>
+        <!-- 回到首页 -->
+        <location>/index.jsp</location>
+    </error-page>
+</web-app>

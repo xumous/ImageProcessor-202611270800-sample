@@ -1,0 +1,39 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[]",
+  "declared_features": "[\"unstable_generator_utils\"]",
+  "target": 15798113755487949458,
+  "profile": 16706159572256498396,
+  "path": 8553202398967350407,
+  "deps": [
+    [
+      4891955779658748086,
+      "khronos_api",
+      false,
+      12718891685935338298
+    ],
+    [
+      7264839661287455353,
+      "log",
+      false,
+      1625883947363820498
+    ],
+    [
+      16405965418965363768,
+      "xml",
+      false,
+      13436143242683132834
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "release\\build\\gl_generator/f80436df4460ebed\\fingerprint\\dep-lib-gl_generator",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [],
+  "config": 9396254390672932401,
+  "compile_kind": 0
+}

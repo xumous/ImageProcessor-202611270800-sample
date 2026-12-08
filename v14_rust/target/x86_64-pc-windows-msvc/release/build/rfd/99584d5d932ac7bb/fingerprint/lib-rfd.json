@@ -1,0 +1,48 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"ashpd\", \"async-std\", \"default\", \"pollster\", \"urlencoding\", \"xdg-portal\"]",
+  "declared_features": "[\"ashpd\", \"async-std\", \"common-controls-v6\", \"default\", \"file-handle-inner\", \"glib-sys\", \"gobject-sys\", \"gtk-sys\", \"gtk3\", \"pollster\", \"tokio\", \"urlencoding\", \"xdg-portal\"]",
+  "target": 4644090373205775831,
+  "profile": 6746928394341769436,
+  "path": 6848096060010418414,
+  "deps": [
+    [
+      4143744114649553716,
+      "raw_window_handle",
+      false,
+      10838168063158206054
+    ],
+    [
+      7264839661287455353,
+      "log",
+      false,
+      16278634269631499123
+    ],
+    [
+      9623115042005598317,
+      "build_script_build",
+      false,
+      3852347384541664906
+    ],
+    [
+      10281541584571964250,
+      "windows_sys",
+      false,
+      10508964527587830481
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\release\\build\\rfd/99584d5d932ac7bb\\fingerprint\\dep-lib-rfd",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

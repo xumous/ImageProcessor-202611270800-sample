@@ -1,0 +1,23 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[]",
+  "declared_features": "[\"macro\", \"pollster-macro\"]",
+  "target": 5384305960837894986,
+  "profile": 9807709284459815652,
+  "path": 12632607242023917450,
+  "deps": [],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\pollster/3f17adfaad42e33c\\fingerprint\\dep-lib-pollster",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

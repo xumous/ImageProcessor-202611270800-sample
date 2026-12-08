@@ -1,0 +1,42 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"default\", \"derive\", \"serde_derive\", \"std\"]",
+  "declared_features": "[\"alloc\", \"default\", \"derive\", \"rc\", \"serde_derive\", \"std\", \"unstable\"]",
+  "target": 11327258112168116673,
+  "profile": 6746928394341769436,
+  "path": 12413523936997273180,
+  "deps": [
+    [
+      6557439603276904804,
+      "build_script_build",
+      false,
+      13067045784436287887
+    ],
+    [
+      11029742160753049355,
+      "serde_core",
+      false,
+      4258337988567868886
+    ],
+    [
+      13312204359551525516,
+      "serde_derive",
+      false,
+      5135890825362546324
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\release\\build\\serde/9dc411eeb1500af0\\fingerprint\\dep-lib-serde",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

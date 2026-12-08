@@ -1,0 +1,60 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"default\", \"deflate\", \"fax\", \"jpeg\", \"lzw\"]",
+  "declared_features": "[\"default\", \"deflate\", \"fax\", \"jpeg\", \"lzw\", \"webp\", \"zstd\"]",
+  "target": 10928575248072372035,
+  "profile": 12717590301794316402,
+  "path": 7354307738237657510,
+  "deps": [
+    [
+      817367157515107446,
+      "quick_error",
+      false,
+      7209616151353986999
+    ],
+    [
+      9611671303330848560,
+      "zune_jpeg",
+      false,
+      8491390571855680887
+    ],
+    [
+      11785453286896518004,
+      "fax34",
+      false,
+      9050455006100323091
+    ],
+    [
+      12780750701670541126,
+      "weezl",
+      false,
+      8962338867134481841
+    ],
+    [
+      16451031974877080987,
+      "flate2",
+      false,
+      4400985924151257760
+    ],
+    [
+      16598877151661132269,
+      "half",
+      false,
+      17112460410798183823
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\tiff/8c1d07917403fb5c\\fingerprint\\dep-lib-tiff",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

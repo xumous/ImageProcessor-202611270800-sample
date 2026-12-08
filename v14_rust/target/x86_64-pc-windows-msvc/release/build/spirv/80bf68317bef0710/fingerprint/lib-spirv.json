@@ -1,0 +1,30 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[]",
+  "declared_features": "[\"deserialize\", \"serde\", \"serialize\"]",
+  "target": 13941575175434333899,
+  "profile": 6746928394341769436,
+  "path": 11408449224921201642,
+  "deps": [
+    [
+      12567418643760272543,
+      "bitflags",
+      false,
+      4864564145781718401
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\release\\build\\spirv/80bf68317bef0710\\fingerprint\\dep-lib-spirv",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

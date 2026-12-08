@@ -1,0 +1,193 @@
+/* =============================================================================
+ * index.wxss —— 主页面样式（作者：徐某）
+ * 说明：纵向弹性布局：工具栏 → 画布 → 直方图 → 页签 → 参数 → 状态栏。
+ *       所有颜色引用 app.wxss 里的 CSS 变量，保持主题一致。
+ * ============================================================================= */
+.page {
+    display: flex; /* 弹性布局 */
+    flex-direction: column; /* 纵向排列 */
+    height: 100vh; /* 占满屏幕 */
+    background: var(--bg); /* 背景 */
+}
+
+/* 顶部工具栏 */
+.topbar {
+    display: flex; /* 横排 */
+    flex-wrap: nowrap; /* 不换行 */
+    gap: 8rpx; /* 间距 */
+    padding: 10rpx 12rpx; /* 内边距 */
+    background: var(--panel); /* 面板色 */
+    border-bottom: 1rpx solid var(--line); /* 分隔线 */
+    overflow-x: auto; /* 小屏可横滚 */
+}
+
+/* 通用按钮 */
+.btn {
+    flex: 0 0 auto; /* 不伸缩 */
+    margin: 0; /* 去掉默认外边距 */
+    padding: 0 18rpx; /* 横向内边距 */
+    height: 62rpx; /* 高度 */
+    line-height: 62rpx; /* 文字垂直居中 */
+    font-size: 24rpx; /* 字号 */
+    color: var(--text); /* 文字 */
+    background: var(--panel2); /* 底色 */
+    border: 1rpx solid var(--line); /* 边框 */
+    border-radius: 14rpx; /* 圆角 */
+}
+
+.btn.primary { /* 主按钮 */
+    background: #3a6092; /* 蓝底 */
+    border-color: #4a78b0; /* 蓝边 */
+}
+
+.btn.small { /* 小按钮 */
+    padding: 0 14rpx; /* 更窄 */
+}
+
+.btn.wide { /* 宽按钮 */
+    width: 92%; /* 占满 */
+    margin: 14rpx auto; /* 居中 */
+}
+
+/* 画布容器 */
+.canvasWrap {
+    position: relative; /* 供空提示绝对定位 */
+    flex: 1 1 auto; /* 占据剩余空间 */
+    min-height: 300rpx; /* 最小高度 */
+    margin: 10rpx 12rpx; /* 外边距 */
+    background: #0b0e14; /* 深底 */
+    border: 1rpx solid var(--line); /* 边框 */
+    border-radius: 14rpx; /* 圆角 */
+    overflow: hidden; /* 裁剪 */
+}
+
+.preview {
+    width: 100%; /* 画布宽度 */
+    height: 100%; /* 画布高度 */
+}
+
+.empty {
+    position: absolute; /* 覆盖画布 */
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    display: flex; /* 居中 */
+    align-items: center; /* 垂直居中 */
+    justify-content: center; /* 水平居中 */
+    color: var(--muted); /* 次要文字 */
+    font-size: 26rpx; /* 字号 */
+}
+
+/* 直方图 */
+.hist {
+    width: calc(100% - 24rpx); /* 留边 */
+    height: 110rpx; /* 高度 */
+    margin: 0 12rpx; /* 外边距 */
+    background: #0d1118; /* 背景 */
+    border: 1rpx solid var(--line); /* 边框 */
+    border-radius: 12rpx; /* 圆角 */
+}
+
+/* 横向页签 */
+.tabs {
+    white-space: nowrap; /* 单行 */
+    padding: 10rpx 8rpx; /* 内边距 */
+}
+
+.tab {
+    display: inline-block; /* 行内块 */
+    padding: 10rpx 22rpx; /* 内边距 */
+    margin: 0 6rpx; /* 外边距 */
+    border-radius: 14rpx; /* 圆角 */
+    background: var(--panel); /* 底色 */
+    border: 1rpx solid var(--line); /* 边框 */
+    color: var(--muted); /* 文字 */
+    font-size: 24rpx; /* 字号 */
+}
+
+.tab.on { /* 当前页 */
+    background: #2b4160; /* 高亮底 */
+    color: #ffffff; /* 白字 */
+    border-color: var(--accent); /* 强调边 */
+}
+
+/* 参数面板 */
+.panel {
+    flex: 0 0 44%; /* 占屏幕约 44% */
+    background: var(--panel); /* 底色 */
+    border-top: 1rpx solid var(--line); /* 上边框 */
+    padding: 6rpx 12rpx 20rpx 12rpx; /* 内边距 */
+}
+
+/* 单行（开关/下拉） */
+.row {
+    display: flex; /* 横排 */
+    align-items: center; /* 垂直居中 */
+    justify-content: space-between; /* 两端对齐 */
+    padding: 10rpx 4rpx; /* 内边距 */
+    border-bottom: 1rpx dashed #263244; /* 虚分隔 */
+}
+
+.rowLabel {
+    color: var(--text); /* 文字 */
+    font-size: 25rpx; /* 字号 */
+}
+
+.picker {
+    min-width: 240rpx; /* 最小宽度 */
+    padding: 8rpx 16rpx; /* 内边距 */
+    background: var(--panel2); /* 底色 */
+    border: 1rpx solid var(--line); /* 边框 */
+    border-radius: 10rpx; /* 圆角 */
+    color: var(--text); /* 文字 */
+    font-size: 24rpx; /* 字号 */
+    text-align: right; /* 右对齐 */
+}
+
+.input {
+    flex: 1; /* 占剩余 */
+    margin-left: 16rpx; /* 左间距 */
+    padding: 8rpx 12rpx; /* 内边距 */
+    background: var(--panel2); /* 底色 */
+    border: 1rpx solid var(--line); /* 边框 */
+    border-radius: 10rpx; /* 圆角 */
+    color: var(--text); /* 文字 */
+    font-size: 24rpx; /* 字号 */
+}
+
+/* 滑块行 */
+.ctl {
+    padding: 4rpx 2rpx 2rpx 2rpx; /* 内边距 */
+}
+
+.ctlTop {
+    display: flex; /* 横排 */
+    justify-content: space-between; /* 两端 */
+    padding: 0 6rpx; /* 内边距 */
+}
+
+.ctlLabel {
+    color: var(--text); /* 文字 */
+    font-size: 24rpx; /* 字号 */
+}
+
+.ctlVal {
+    color: var(--accent); /* 强调色 */
+    font-size: 24rpx; /* 字号 */
+}
+
+.slider {
+    margin: 0 4rpx; /* 外边距 */
+}
+
+/* 状态栏 */
+.status {
+    height: 44rpx; /* 高度 */
+    line-height: 44rpx; /* 居中 */
+    padding: 0 14rpx; /* 内边距 */
+    color: var(--muted); /* 文字 */
+    font-size: 22rpx; /* 字号 */
+    background: #0c1017; /* 底色 */
+    border-top: 1rpx solid var(--line); /* 上边框 */
+}

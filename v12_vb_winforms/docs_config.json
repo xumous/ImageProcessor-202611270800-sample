@@ -1,0 +1,69 @@
+{
+  "title": "光影工坊 XuVision Studio — VB.NET / .NET 10 WinForms 版",
+  "title_en": "XuVision Studio — VB.NET / .NET 10 WinForms Edition",
+  "title_ja": "光影工坊 XuVision Studio — VB.NET / .NET 10 WinForms 版",
+  "title_fr": "XuVision Studio — Édition VB.NET / .NET 10 WinForms",
+  "title_ko": "XuVision Studio — VB.NET / .NET 10 WinForms 에디션",
+  "title_de": "XuVision Studio — VB.NET/.NET-10-WinForms-Edition",
+  "title_ru": "XuVision Studio — версия VB.NET / .NET 10 WinForms",
+  "tech": "VB.NET 16 / .NET 10 / WinForms / GDI+",
+  "exe": "XuVisionStudio_VB.exe",
+  "tagline": "静态单文件专业图像处理器 · 使用、构建与发布手册",
+  "tagline_en": "Single-file professional image processor — usage, build and release manual",
+  "caption": "主界面：左侧 10 个参数页签、中央查看器与胶片条、右侧直方图与曲线",
+  "caption_en": "Main window: ten parameter tabs on the left, viewer and filmstrip in the center, histogram and curves on the right",
+  "caption_ja": "メイン画面：左に 10 個のパラメータタブ、中央にビューアとフィルムストリップ、右にヒストグラムとトーンカーブ",
+  "caption_fr": "Fenêtre principale : dix onglets de paramètres à gauche, visionneuse et pellicule au centre, histogramme et courbes à droite",
+  "caption_ko": "메인 창: 왼쪽 10개 매개변수 탭, 중앙 뷰어와 필름스트립, 오른쪽 히스토그램과 커브",
+  "caption_de": "Hauptfenster: links zehn Parameter-Tabs, in der Mitte Viewer und Filmstreifen, rechts Histogramm und Kurven",
+  "caption_ru": "Главное окно: слева десять вкладок параметров, в центре просмотрщик и плёнка, справа гистограмма и кривые",
+  "assets_dir": "docs/assets",
+  "build": [
+    "dotnet build -c Release",
+    "dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:EnableCompressionInSingleFile=true -o publish",
+    "# 输出：publish\\XuVisionStudio_VB.exe（52,752,844 字节，自包含单文件）"
+  ],
+  "verify": [
+    "Get-Item .\\publish\\XuVisionStudio_VB.exe | Select-Object Name,Length",
+    ".\\publish\\XuVisionStudio_VB.exe --self-test .\\sample.jpg .\\out.jpg",
+    ".\\publish\\XuVisionStudio_VB.exe --self-test .\\sample.jpg .\\out16.tif --16bit",
+    ".\\publish\\XuVisionStudio_VB.exe --lut-test .\\look.cube"
+  ],
+  "config_notes": [
+    "设置与最近文件：%APPDATA%\\XuMou Studio\\XuVisionStudio\\settings.json",
+    "用户预设：%APPDATA%\\XuMou Studio\\XuVisionStudio\\presets\\*.json（含 author=徐某）",
+    "日志：%USERPROFILE%\\XuVisionStudio\\logs\\xu_vision.log（未处理异常会追加记录）",
+    "内置 8 套主题与 8 个预设随程序编译；撤销层数、预览长边、线程数、窗口几何均可持久化。",
+    "胶片/相纸数据与共享 films.json 一致，编译时以嵌入资源形式打包，运行时零外部依赖。"
+  ],
+  "config_notes_en": [
+    "Settings and recent files: %APPDATA%\\XuMou Studio\\XuVisionStudio\\settings.json",
+    "User presets: %APPDATA%\\XuMou Studio\\XuVisionStudio\\presets\\*.json (with author=徐某)",
+    "Logs: %USERPROFILE%\\XuVisionStudio\\logs\\xu_vision.log (unhandled exceptions are appended)",
+    "Eight themes and eight built-in presets are compiled in; undo depth, preview edge, thread count and window geometry are persisted.",
+    "Film/paper data matches the shared films.json and is embedded at build time, so the runtime has zero external dependencies."
+  ],
+  "dirs": [
+    "v12_vb_winforms/",
+    "├─ XuVision.VB.vbproj        VB 工程文件（单文件发布配置、图标、嵌入资源）",
+    "├─ Program.vb                入口：GUI / --self-test / --lut-test",
+    "├─ XuMath.vb                 公共数学：钳制/插值/色彩空间/HSV/噪声",
+    "├─ XuParams.vb               参数表、曲线数学、JSON 序列化",
+    "├─ XuBitmap.vb               位图容器、缩放/旋转/裁剪/保存/混合",
+    "├─ XuRaw.vb                  RAW 内嵌最大 JPEG 预览提取",
+    "├─ XuImageOps.vb             全部手写像素算子 + 直方图",
+    "├─ XuFilm.vb                 15 款胶片 + 7 款相纸资料与渲染",
+    "├─ XuEngine.vb               渲染流水线、水印、人脸、LUT、16 位 TIFF",
+    "├─ XuPresets.vb              内置/用户预设的保存、删除、导入、导出",
+    "├─ XuWidgets.vb              直方图、曲线编辑器、查看器、胶片条、滑块行",
+    "├─ XuMainForm.vb             主窗口：10 页签、撤销、渲染调度、导入导出",
+    "├─ XuDialogs.vb              关于/设置/导出/批量 + 设置持久化",
+    "├─ docs/assets/              main.png 与 arch.png（文档配图）",
+    "├─ sample.jpg                自检用测试图（1600×1000）",
+    "├─ README*.md                七语 Markdown 文档",
+    "├─ README*.docx              七语 Word 文档",
+    "└─ README*.ppt(x)            七语 PPT 文档"
+  ],
+  "notes": "本版是 C# 参考实现的逐函数 VB.NET 翻译：10 个页签、全部参数、15 款胶片/7 款相纸、13 种特效、曲线、HSL 八色区、人脸定位、水印、批处理、预设、8 套主题、33³ .cube LUT 与 16 位 TIFF 全部保留。每行 VB 代码都带中文注释并署名徐某（小说口吻）。使用 .NET 10 自包含单文件发布，目标机器无需安装 .NET 运行时；界面全部由代码构建，像素算法全部手写，不依赖 OpenCV/ImageMagick。自检与 LUT 命令已在本机实际执行并通过（SELF_TEST_OK / LUT_TEST_OK）。",
+  "notes_en": "This edition is a function-by-function VB.NET translation of the C# reference: all ten tabs, every parameter, 15 films / 7 papers, 13 effects, curves, eight HSL bands, face detection, watermarking, batch, presets, eight themes, 33³ .cube LUT and 16-bit TIFF are retained. Every line of VB carries a Chinese comment signed by 徐某 (novel tone). It publishes as a .NET 10 self-contained single file, so no .NET runtime is required on the target machine; the UI is built entirely in code and all pixel algorithms are hand-written without OpenCV/ImageMagick. The self-test and LUT commands were actually executed and passed on this machine (SELF_TEST_OK / LUT_TEST_OK)."
+}

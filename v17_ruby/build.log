@@ -1,0 +1,9 @@
+﻿=== XuVision Studio Ruby build 2026-11-24T09:01:27 ===
+ruby root: C:\ruby33
+复制 Ruby 可执行文件…
+复制 Ruby 标准库与默认 gems…
+复制应用源码…
+csc: C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe
+EXE: C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\dist\XuVisionStudio_Ruby.exe  311,808 bytes  SHA256 14EF1B605E1998B1C0AFA181955FC3F2E09F07AE3E2DBCEA02EC5DFF089D5778
+release: C:\Users\Happy\Pictures\watermark\ImageProcessor-202611232146-rewrite\dist\XuVisionStudio_Ruby_release  39,371,590 bytes
+DONE

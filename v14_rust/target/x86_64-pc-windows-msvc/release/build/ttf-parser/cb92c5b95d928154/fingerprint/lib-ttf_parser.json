@@ -1,0 +1,30 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"apple-layout\", \"core_maths\", \"glyph-names\", \"gvar-alloc\", \"no-std-float\", \"opentype-layout\", \"std\", \"variable-fonts\"]",
+  "declared_features": "[\"apple-layout\", \"core_maths\", \"default\", \"glyph-names\", \"gvar-alloc\", \"no-std-float\", \"opentype-layout\", \"std\", \"variable-fonts\"]",
+  "target": 1684398895170894906,
+  "profile": 6746928394341769436,
+  "path": 10021925007039625372,
+  "deps": [
+    [
+      267113379533922296,
+      "core_maths",
+      false,
+      976284293051596120
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\release\\build\\ttf-parser/cb92c5b95d928154\\fingerprint\\dep-lib-ttf_parser",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

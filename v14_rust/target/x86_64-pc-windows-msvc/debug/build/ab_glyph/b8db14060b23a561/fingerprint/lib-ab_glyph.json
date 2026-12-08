@@ -1,0 +1,36 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"default\", \"gvar-alloc\", \"std\", \"variable-fonts\"]",
+  "declared_features": "[\"default\", \"gvar-alloc\", \"libm\", \"std\", \"variable-fonts\"]",
+  "target": 11794240345726188307,
+  "profile": 9807709284459815652,
+  "path": 14428263180490194359,
+  "deps": [
+    [
+      4945662571602681759,
+      "ab_glyph_rasterizer",
+      false,
+      2110581668369182773
+    ],
+    [
+      5327495677235252177,
+      "owned_ttf_parser",
+      false,
+      13150212848011806223
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\ab_glyph/b8db14060b23a561\\fingerprint\\dep-lib-ab_glyph",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

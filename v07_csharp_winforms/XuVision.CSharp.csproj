@@ -1,0 +1,49 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- 徐某说明：这一行声明工程使用 .NET SDK 的“Windows 桌面”项目格式；
+       写在这里，编译器才知道要把 WinForms 引用进来。 -->
+  <PropertyGroup>
+    <!-- 输出类型是可执行程序（WinExe 表示不弹控制台窗口，双击只出现主窗体）。 -->
+    <OutputType>WinExe</OutputType>
+    <!-- 目标框架：.NET 10 的 Windows 桌面运行时；本机已安装 10.0.6，所以能离线编译。 -->
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <!-- 打开 WinForms 支持，这一句等价于引用 System.Windows.Forms。 -->
+    <UseWindowsForms>true</UseWindowsForms>
+    <!-- 允许 unsafe，是为了用指针直接读写位图，速度快且省内存。 -->
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <!-- 程序集名字；EXE 文件名会跟它一致。 -->
+    <AssemblyName>XuVisionStudio_CSharp</AssemblyName>
+    <!-- 根命名空间统一成 XuVision，所有类都在这里。 -->
+    <RootNamespace>XuVision</RootNamespace>
+    <!-- 版本号，显示在“关于”里，也写进程序集元数据。 -->
+    <Version>1.0.0</Version>
+    <!-- 作者署名，徐某要求出现在程序集信息里。 -->
+    <Authors>徐某</Authors>
+    <!-- 产品名，用于任务管理器和文件属性。 -->
+    <Product>光影工坊 XuVision Studio（C# 版）</Product>
+    <!-- 程序图标，直接复用仓库根目录的 app.ico。 -->
+    <ApplicationIcon>..\..\app.ico</ApplicationIcon>
+    <!-- 关掉“隐式 using”，让每个文件都显式写 using，方便教学阅读。 -->
+    <ImplicitUsings>disable</ImplicitUsings>
+    <!-- 可空引用类型关闭，减少初学者的心智负担，也避免大量警告。 -->
+    <Nullable>disable</Nullable>
+    <!-- 生成唯一可执行文件时不要把调试符号塞进去。 -->
+    <DebugType>none</DebugType>
+    <!-- 关闭 ReadyToRun 以外的高级优化，保持单文件体积可控。 -->
+    <PublishReadyToRun>false</PublishReadyToRun>
+    <!-- 单文件发布时需要把原生库一起解压到临时目录，否则 GDI+ 初始化会失败。 -->
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <!-- 使用自包含发布，目标机器无需安装 .NET。 -->
+    <SelfContained>true</SelfContained>
+    <!-- 关闭 WinForms 设计器序列化分析器（本工程界面全部代码构建，不需要设计器序列化）。 -->
+    <NoWarn>$(NoWarn);WFO1000</NoWarn>
+  </PropertyGroup>
+
+  <!-- 这一节把共享数据作为“嵌入资源”打进 EXE，避免目标机器缺文件。 -->
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\shared\data\films.json" Link="data\films.json" />
+    <EmbeddedResource Include="..\..\shared\data\presets.json" Link="data\presets.json" />
+    <EmbeddedResource Include="..\..\app.ico" Link="app.ico" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,54 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"default\", \"std\"]",
+  "declared_features": "[\"default\", \"std\"]",
+  "target": 13201692854421378145,
+  "profile": 11815088025616732298,
+  "path": 6816525231473250237,
+  "deps": [
+    [
+      13564541089612973541,
+      "windows_implement",
+      false,
+      66388094168459847
+    ],
+    [
+      14322346790800707264,
+      "windows_targets",
+      false,
+      9546464696646451694
+    ],
+    [
+      15652157730281445983,
+      "windows_strings",
+      false,
+      1283774912299900493
+    ],
+    [
+      16394415265583070985,
+      "windows_interface",
+      false,
+      1605747811604550954
+    ],
+    [
+      17955432490466305871,
+      "windows_result",
+      false,
+      8935008090153525562
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\windows-core/951684791f40e928\\fingerprint\\dep-lib-windows_core",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

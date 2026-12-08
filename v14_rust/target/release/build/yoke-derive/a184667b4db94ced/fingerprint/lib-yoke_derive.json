@@ -1,0 +1,45 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[]",
+  "declared_features": "[]",
+  "target": 1654536213780382264,
+  "profile": 4548576241691550041,
+  "path": 13674584586174884249,
+  "deps": [
+    [
+      4454841898509787200,
+      "synstructure",
+      false,
+      16685486104744702059
+    ],
+    [
+      6130475437818347358,
+      "syn",
+      false,
+      6261886717654261556
+    ],
+    [
+      8949245912927223590,
+      "quote",
+      false,
+      1910642836954345921
+    ],
+    [
+      16346726298725429545,
+      "proc_macro2",
+      false,
+      13049887649414865897
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "release\\build\\yoke-derive/a184667b4db94ced\\fingerprint\\dep-lib-yoke_derive",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [],
+  "config": 9396254390672932401,
+  "compile_kind": 0
+}

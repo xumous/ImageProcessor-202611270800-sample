@@ -1,0 +1,42 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"std\"]",
+  "declared_features": "[\"debugger_visualizer\", \"default\", \"expose_internals\", \"serde\", \"std\"]",
+  "target": 7686100221094031937,
+  "profile": 9807709284459815652,
+  "path": 3599454308794643509,
+  "deps": [
+    [
+      2625093139924739178,
+      "form_urlencoded",
+      false,
+      3298746823252893942
+    ],
+    [
+      6159443412421938570,
+      "idna",
+      false,
+      6374778597835589234
+    ],
+    [
+      6803352382179706244,
+      "percent_encoding",
+      false,
+      14888638044938908035
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\url/5433bb1b029425e9\\fingerprint\\dep-lib-url",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

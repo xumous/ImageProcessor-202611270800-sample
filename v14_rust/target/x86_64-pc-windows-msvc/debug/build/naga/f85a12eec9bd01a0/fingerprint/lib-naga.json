@@ -1,0 +1,108 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"compact\", \"default\", \"glsl-out\", \"msl-out-if-target-apple\", \"spv-out\", \"wgsl-in\"]",
+  "declared_features": "[\"arbitrary\", \"compact\", \"default\", \"deserialize\", \"dot-out\", \"glsl-in\", \"glsl-out\", \"hlsl-out\", \"hlsl-out-if-target-windows\", \"msl-out\", \"msl-out-if-target-apple\", \"serialize\", \"spv-in\", \"spv-out\", \"wgsl-in\", \"wgsl-out\"]",
+  "target": 4515025569811112816,
+  "profile": 12717590301794316402,
+  "path": 5398654368284839345,
+  "deps": [
+    [
+      1957009224993739128,
+      "thiserror",
+      false,
+      11462770693277565962
+    ],
+    [
+      3302295501534065768,
+      "strum",
+      false,
+      14105828282777505122
+    ],
+    [
+      6511967590362104379,
+      "codespan_reporting",
+      false,
+      5645461041318441423
+    ],
+    [
+      7087646484460728752,
+      "spirv",
+      false,
+      9527749195522698985
+    ],
+    [
+      7264839661287455353,
+      "log",
+      false,
+      13812427884250682154
+    ],
+    [
+      9132473481688748731,
+      "build_script_build",
+      false,
+      11211910004933831875
+    ],
+    [
+      9519969280819313548,
+      "bit_set",
+      false,
+      3244819035590590476
+    ],
+    [
+      11741667666137467643,
+      "hexf_parse",
+      false,
+      16561257066591130865
+    ],
+    [
+      12567418643760272543,
+      "bitflags",
+      false,
+      4857407663567843600
+    ],
+    [
+      12902659978838094914,
+      "termcolor",
+      false,
+      8340428861841240938
+    ],
+    [
+      13762942353775062607,
+      "arrayvec",
+      false,
+      17180199332718240932
+    ],
+    [
+      16055916053474393816,
+      "rustc_hash",
+      false,
+      1178959682497507951
+    ],
+    [
+      16126285161989458480,
+      "unicode_xid",
+      false,
+      11092408754330210290
+    ],
+    [
+      17847581527163928910,
+      "indexmap",
+      false,
+      12238786885540043114
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\naga/f85a12eec9bd01a0\\fingerprint\\dep-lib-naga",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

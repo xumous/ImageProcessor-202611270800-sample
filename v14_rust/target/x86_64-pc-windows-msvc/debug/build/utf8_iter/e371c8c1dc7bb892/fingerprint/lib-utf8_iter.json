@@ -1,0 +1,30 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[]",
+  "declared_features": "[]",
+  "target": 11088562908186187729,
+  "profile": 9807709284459815652,
+  "path": 8060733710960443017,
+  "deps": [
+    [
+      15842043063202529499,
+      "utf_types",
+      false,
+      4260552107244588129
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\utf8_iter/e371c8c1dc7bb892\\fingerprint\\dep-lib-utf8_iter",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

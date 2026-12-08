@@ -1,0 +1,118 @@
+================================================================================
+XuVisionStudio_ASM v16 —— 构建与验证日志
+光影工坊 XuVision Studio · x86-64 纯汇编（MASM ml64）版 · 作者：徐某
+记录时间：2026-11-24（Asia/Shanghai）
+================================================================================
+
+【0】环境
+  Windows 10/11 x64；Visual Studio 18 Community 的 ml64.exe / link.exe / rc.exe
+  （build.bat 内部调用 vcvars64.bat 初始化环境）
+  无 C/C++ 运行库：link 使用 /NODEFAULTLIB，全部代码为手写汇编
+  屏幕 1920x1080（125% 缩放），程序启动时调用 SetProcessDPIAware，
+  因此窗口客户区为物理像素 1342x813
+
+【1】构建（真实输出）
+  命令：cd versions\v16_asm && build.bat
+  ------------------------------------------------------------------------------
+   Assembling: main.asm
+   Assembling: xu_ui.asm
+   Assembling: xu_engine.asm
+   Assembling: xu_params.asm
+   Assembling: xu_film.asm
+   Assembling: xu_ops_color.asm
+   Assembling: xu_ops.asm
+   Assembling: xu_image.asm
+   Assembling: xu_common.asm
+  BUILD_OK
+  ------------------------------------------------------------------------------
+  退出码：0
+  build.bat 实际执行的三步：
+    rc /nologo /fo build\xu.res resources.rc
+    ml64 /nologo /c /W3 /Zi xu_common.asm xu_image.asm xu_ops.asm
+         xu_ops_color.asm xu_film.asm xu_params.asm xu_engine.asm
+         xu_ui.asm main.asm
+    link /nologo /SUBSYSTEM:WINDOWS /ENTRY:XuMainEntry /NODEFAULTLIB /OPT:REF
+         /DEBUG /PDB:build\xu.pdb /MAP:build\xu.map
+         /OUT:build\XuVisionStudio_ASM.exe
+         build\xu.res src\*.obj
+         kernel32.lib user32.lib gdi32.lib gdiplus.lib comdlg32.lib
+         shell32.lib shlwapi.lib dwmapi.lib ole32.lib comctl32.lib
+         advapi32.lib msimg32.lib uxtheme.lib
+  产物：
+    build\XuVisionStudio_ASM.exe   1,027,072 字节
+    build\xu.map                     150,639 字节（符号表，调试用，可选）
+    build\xu.pdb                     （调试符号，可选）
+    dist\XuVisionStudio_ASM.exe    1,027,072 字节（build.bat 自动复制）
+
+【2】命令行自检（真实输出）
+  命令 1：
+    .\build\XuVisionStudio_ASM.exe --self-test sample.jpg out.jpg
+    输出：SELF_TEST_OK out.jpg x 800
+    退出码：0
+  命令 2：
+    .\build\XuVisionStudio_ASM.exe --self-test sample.jpg out16.tif --16bit
+    输出：SELF_TEST_OK out16.tif x 800
+    退出码：0
+  命令 3：
+    .\build\XuVisionStudio_ASM.exe --lut-test look.cube
+    输出：LUT_TEST_OK look.cube
+    退出码：0
+
+【3】产物二进制校验（Pillow / 文件系统实测）
+  out.jpg          29,083 字节   JPEG  RGB  800x600
+  out16.tif     2,880,152 字节   TIFF  RGB  800x600  BitsPerSample=(16,16,16)
+                                 Compression=1(无压缩)  Photometric=2(RGB)
+  look.cube     1,009,915 字节   33³ HALD CLUT 文本立方体
+  sample_export.jpg 32,894 字节  JPEG  RGB  800x600（GUI 导出动作实测产物）
+
+【4】GUI 实测（自动化消息驱动 + BitBlt 客户区截图）
+  启动：.\build\XuVisionStudio_ASM.exe sample.jpg（窗口客户区 1342x813）
+  1) 切页签：PostMessage WM_LBUTTONDOWN/UP (94,58) → 页签由“导入”切到“快速”，
+     左侧列表由 9 个动作按钮切换为“曝光EV/高光/饱和度/色温K/清晰度/亮度降噪/颗粒量”
+     七个滑块，数值分别为 0 / 0 / 0 / 6500 / 0 / 0 / 25。
+  2) 拖滑块：WM_LBUTTONDOWN (150,368) + WM_MOUSEMOVE (230,368)(300,368) + WM_LBUTTONUP
+     → “清晰度”数值由 0 变为 67，滑块蓝色填充同步变长，预览图重新渲染
+     （渲染耗时由 62ms 增至 250ms），直方图随之刷新。
+  3) 导出：WM_COMMAND(action=5) → 生成 sample_export.jpg（800x600 JPEG，32,894 字节）
+  4) 关闭：WM_CLOSE → 保存 settings.ini → DestroyWindow → WM_DESTROY → 消息循环退出，
+     进程退出码 0。
+  截图：docs\assets\main.png（1342x813，客户区 BitBlt；界面上可见工具栏按钮文字、
+     十个页签文字、滑块标签与数值、查看器照片、右栏直方图与曲线、信息行“800 x 600”、
+     胶片条“sample”与状态栏“就绪”）。
+
+【5】本轮修复摘要（均为真实改动，仅限 versions\v16_asm 与 dist）
+  1. 文字不显示（唯一阻塞项）
+     - ui_label 之前把 RECT 放在与出参槽重叠的区域，导致 DrawTextW 裁剪掉全部文字；
+       现改为 DrawTextW + 独立 RECT（[rsp+30h]），并在内部 SelectObject(g_font)，
+       cchText 传 -1（NUL 结尾）。
+     - 移除临时红色调试色与 P1..P8、g_dtcnt 等调试日志。
+     - 新增 ui_label_w（宽字符直出），状态栏不再把 UTF-16 当成 UTF-8 二次转换，
+       “就绪”等中文正常显示。
+  2. 布局与绘制
+     - ui_fill 恢复为 (left, top, right, bottom) 语义，修复所有调用点被放大成
+       全宽色块的问题（左栏滑块轨道、行底纹、右栏面板、状态栏等）。
+     - 重写 ui_paint_curve：曲线绘制到右栏固定区域（x=winW-282，y=190..390），
+       删除原先画到页签/工具栏上的杂线；曲线取主曲线 LUT 折线绘制。
+     - ui_paint_info：修正 xu_strcpy 源/目标颠倒导致尺寸串缺“800”；信息行现在为
+       “800 x 600”“62 ms”；帧大小改为 0xC0 并同步 XLEAVE，消除栈失衡崩溃。
+     - ui_paint_strip 帧扩到 0x120，UTF-8 缓冲落在帧内。
+  3. 滑块表字段偏移
+     - xu_slidetab.inc 的条目为 56 字节：label+0、min+8、max+16、step+24、
+       param+32、tab+36、type+40、action+48。原代码误用 +40/+48/+56/+64/+68/+72/+80，
+       导致页签过滤失效、数值全为 0、点击命中错位。
+     - 修正 ui_paint_page / ui_hit_slider / ui_set_slider / ui_wndproc 中全部偏移；
+       页签过滤改为与 g_page 比较；行高 y 仅对实际绘制的行递增，拖动可正确改参数。
+  4. 进程与输入
+     - RegisterClassExW 类名/标题等宽字符串加 align 8，修复 RegisterClassExW=0
+       (GetLastError=998) 导致的启动失败。
+     - WM_PAINT 分支直接 ui_paint 后返回，修复 edx 被破坏导致的消息误判。
+
+【6】已知限制（诚实说明）
+  - 参数页共 10 页、181 个控件条目；当前一次只绘制可视区域内的条目，无滚动条
+    拖动与滚轮翻页（g_scroll 仅保留字段，界面未接滚轮）。
+  - 曲线编辑器只做显示（主曲线折线），没有可拖动的控制点编辑交互。
+  - 批量处理按钮当前弹出提示框，未实现目录批量队列。
+  - 导出统一为 JPEG（质量 95），导出格式下拉与其他格式导出未接入 GUI。
+  - 直方图每通道 256 条竖线逐条 LineTo，属 GDI 逐像素风格，重在可运行与可读。
+  - 预览渲染在 UI 线程同步执行（约 60–250 ms），大图会有短暂卡顿。
+================================================================================

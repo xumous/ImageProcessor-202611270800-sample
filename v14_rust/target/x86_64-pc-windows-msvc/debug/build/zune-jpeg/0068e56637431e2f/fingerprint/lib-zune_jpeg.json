@@ -1,0 +1,30 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"default\", \"neon\", \"std\", \"x86\"]",
+  "declared_features": "[\"default\", \"log\", \"neon\", \"portable_simd\", \"std\", \"x86\"]",
+  "target": 15181827877683783474,
+  "profile": 11240024260922546312,
+  "path": 6247737322393997160,
+  "deps": [
+    [
+      2104269445578163193,
+      "zune_core",
+      false,
+      17942848277010409728
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\zune-jpeg/0068e56637431e2f\\fingerprint\\dep-lib-zune_jpeg",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

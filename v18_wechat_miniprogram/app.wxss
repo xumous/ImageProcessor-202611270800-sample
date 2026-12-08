@@ -1,0 +1,34 @@
+/* =============================================================================
+ * app.wxss —— 全局样式（作者：徐某）
+ * 说明：所有页面共用深色玻璃风格；颜色变量写在 page 上，
+ *       子元素用 var(--xxx) 引用，换主题只改这几行。
+ * ============================================================================= */
+page {
+    --bg: #10141d; /* 页面背景 */
+    --panel: #1a2230; /* 面板背景 */
+    --panel2: #222c3d; /* 次级面板 */
+    --text: #e8f0fa; /* 主文字 */
+    --muted: #93a4ba; /* 次要文字 */
+    --accent: #78beff; /* 强调色 */
+    --line: #2c3a4e; /* 分隔线 */
+    background: var(--bg); /* 页面背景 */
+    color: var(--text); /* 默认文字颜色 */
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    font-size: 26rpx; /* 基础字号 */
+}
+
+/* 通用卡片 */
+.card {
+    background: var(--panel); /* 卡片底色 */
+    border: 1rpx solid var(--line); /* 细边框 */
+    border-radius: 18rpx; /* 圆角 */
+    margin: 16rpx; /* 外边距 */
+    padding: 18rpx; /* 内边距 */
+}
+
+/* 小标题 */
+.h {
+    color: var(--accent); /* 强调色 */
+    font-weight: 600; /* 半粗 */
+    margin-bottom: 10rpx; /* 与内容留空 */
+}

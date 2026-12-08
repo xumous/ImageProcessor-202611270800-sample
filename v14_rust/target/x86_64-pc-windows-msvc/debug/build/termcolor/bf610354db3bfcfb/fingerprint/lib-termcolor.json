@@ -1,0 +1,30 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[]",
+  "declared_features": "[]",
+  "target": 386963995487357571,
+  "profile": 12717590301794316402,
+  "path": 6706599244855127580,
+  "deps": [
+    [
+      5785418864289862565,
+      "winapi_util",
+      false,
+      14136720128983534380
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\termcolor/bf610354db3bfcfb\\fingerprint\\dep-lib-termcolor",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

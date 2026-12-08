@@ -1,0 +1,54 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"compiled_data\"]",
+  "declared_features": "[\"compiled_data\", \"datagen\", \"default\", \"harfbuzz_traits\", \"icu_properties\", \"serde\", \"utf16_iter\", \"utf8_iter\", \"write16\"]",
+  "target": 13043685453004136336,
+  "profile": 5357752595742833493,
+  "path": 11541692861800020825,
+  "deps": [
+    [
+      2169573875583054191,
+      "icu_normalizer_data",
+      false,
+      4847174476445230130
+    ],
+    [
+      4046940445939834643,
+      "icu_collections",
+      false,
+      9240618906893889599
+    ],
+    [
+      6757593956307240604,
+      "icu_provider",
+      false,
+      12472958793704562019
+    ],
+    [
+      7165959572538889038,
+      "zerovec",
+      false,
+      7705498351716084035
+    ],
+    [
+      12709606592881891852,
+      "smallvec",
+      false,
+      12209454378072993519
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\icu_normalizer/10973a720ef56c1d\\fingerprint\\dep-lib-icu_normalizer",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

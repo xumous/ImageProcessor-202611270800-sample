@@ -1,0 +1,20 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[]",
+  "declared_features": "[\"check_suffix\", \"proc-macro2\", \"unicode-xid\"]",
+  "target": 16562482054466051373,
+  "profile": 16706159572256498396,
+  "path": 9447766416181187173,
+  "deps": [],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "release\\build\\litrs/0752f1128efe1e6a\\fingerprint\\dep-lib-litrs",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [],
+  "config": 9396254390672932401,
+  "compile_kind": 0
+}

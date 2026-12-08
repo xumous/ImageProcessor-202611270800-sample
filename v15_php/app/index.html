@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<!-- =============================================================================
+     index.html —— 光影工坊 XuVision Studio 的浏览器界面（PHP 8 + GD 版）
+     作者：徐某
+     说明：这是 php -S 内置服务器托管的单页应用。左侧 10 个参数页签、中央查看器与
+           胶片条、右侧直方图与曲线；上传、处理、导出、批处理、预设全部走 api.php。
+           徐某把结构写得很直白，方便对照 REWRITE_SPEC.md 一条条核对。
+     ============================================================================= -->
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8"/> <!-- UTF-8，中文注释与界面都靠它 -->
+    <meta content="width=device-width, initial-scale=1" name="viewport"/> <!-- 自适应视口 -->
+    <title>光影工坊 XuVision Studio · PHP 版</title> <!-- 标题 -->
+    <link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b2433'/%3E%3Ccircle cx='32' cy='32' r='15' fill='none' stroke='%2379b8ff' stroke-width='5'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23f4c678'/%3E%3C/svg%3E"
+          rel="icon"/>
+    <!-- 内联图标 -->
+    <link href="styles.css" rel="stylesheet"/> <!-- 样式表 -->
+</head>
+<body data-theme="glass-dark"> <!-- 默认午夜深玻璃主题 -->
+<div id="app"> <!-- 整个工作台 -->
+    <header class="titlebar"> <!-- 自绘标题栏 -->
+        <div class="brand"> <!-- 品牌 -->
+            <span class="logo">◉</span> <!-- 小标志 -->
+            <span class="brand-main">光影工坊</span> <!-- 中文名 -->
+            <span class="brand-sub">XuVision Studio · PHP</span> <!-- 英文名与版本 -->
+        </div>
+        <nav class="topmenu"> <!-- 顶部菜单（按钮） -->
+            <button class="menu-btn" id="menu-file">文件</button> <!-- 文件 -->
+            <button class="menu-btn" id="menu-edit">编辑</button> <!-- 编辑 -->
+            <button class="menu-btn" id="menu-view">视图</button> <!-- 视图 -->
+            <button class="menu-btn" id="menu-tools">工具</button> <!-- 工具 -->
+            <button class="menu-btn" id="menu-help">帮助</button> <!-- 帮助 -->
+        </nav>
+        <div class="win-note" title="本地 PHP 服务，不写系统目录">徐某 · 本地安全版</div> <!-- 说明 -->
+    </header>
+
+    <div class="toolbar"> <!-- 主工具栏 -->
+        <button class="tb primary" id="btn-open" title="Ctrl+O">打开图片</button> <!-- 打开 -->
+        <button class="tb" id="btn-save" title="Ctrl+S">保存参数</button> <!-- 保存 -->
+        <button class="tb" id="btn-export" title="Ctrl+E">导出</button> <!-- 导出 -->
+        <button class="tb" id="btn-batch" title="Ctrl+B">批处理</button> <!-- 批处理 -->
+        <span class="sep"></span> <!-- 分隔 -->
+        <button class="tb" id="btn-undo" title="Ctrl+Z">撤销</button> <!-- 撤销 -->
+        <button class="tb" id="btn-redo" title="Ctrl+Y">重做</button> <!-- 重做 -->
+        <span class="sep"></span> <!-- 分隔 -->
+        <button class="tb toggle" id="btn-compare" title="\">对比</button> <!-- 对比 -->
+        <button class="tb toggle" id="btn-eyedrop" title="W">吸管</button> <!-- 吸管 -->
+        <button class="tb" id="btn-fit" title="Ctrl+0">适应</button> <!-- 适应 -->
+        <button class="tb" id="btn-100" title="Ctrl+1">100%</button> <!-- 100% -->
+        <button class="tb" id="btn-zoomin" title="Ctrl++">＋</button> <!-- 放大 -->
+        <button class="tb" id="btn-zoomout" title="Ctrl+-">－</button> <!-- 缩小 -->
+        <span class="grow"></span> <!-- 弹簧 -->
+        <label class="theme-pick">主题
+            <select id="theme-select"></select> <!-- 8 套主题 -->
+        </label>
+        <button class="tb" id="btn-settings" title="Ctrl+,">设置</button> <!-- 设置 -->
+        <button class="tb" id="btn-about">关于</button> <!-- 关于 -->
+    </div>
+
+    <main class="workspace"> <!-- 工作区三栏 -->
+        <aside class="left glass"> <!-- 左侧暗房工作台 -->
+            <div class="tabs" id="tabs"></div> <!-- 10 个页签，由 JS 生成 -->
+            <div class="panels" id="panels"></div> <!-- 参数面板，由 JS 生成 -->
+        </aside>
+
+        <section class="center"> <!-- 中央查看器 -->
+            <div class="viewer" id="viewer"> <!-- 画布容器 -->
+                <canvas id="view"></canvas> <!-- 预览画布 -->
+                <div class="empty" id="empty"> <!-- 空状态 -->
+                    <div class="empty-ring">◎</div> <!-- 图标 -->
+                    <h2>把照片拖进来</h2> <!-- 提示 -->
+                    <p>支持 JPG / PNG / BMP / GIF / TIF / ICO / WEBP；RAW 自动提取内嵌 JPEG 预览。</p> <!-- 支持格式 -->
+                    <button class="tb primary" id="btn-open2">选择图片</button> <!-- 选择 -->
+                </div>
+                <div class="viewer-hud" id="viewer-hud"> <!-- 查看器角落信息 -->
+                    <span id="hud-zoom">100%</span> <!-- 缩放 -->
+                    <span id="hud-size">—</span> <!-- 尺寸 -->
+                    <span id="hud-hint">滚轮缩放 · 拖拽平移 · \ 对比 · W 吸管</span> <!-- 提示 -->
+                </div>
+                <canvas class="face-overlay" id="face-overlay"></canvas> <!-- 人脸框 -->
+            </div>
+            <div class="filmstrip" id="filmstrip"> <!-- 胶片条 -->
+                <div class="film-nav"> <!-- 上一张/下一张 -->
+                    <button id="btn-prev" title="←">‹</button> <!-- 上一张 -->
+                    <span id="film-count">0 张</span> <!-- 数量 -->
+                    <button id="btn-next" title="→">›</button> <!-- 下一张 -->
+                </div>
+                <div class="film-thumbs" id="film-thumbs"></div> <!-- 缩略图 -->
+            </div>
+        </section>
+
+        <aside class="right"> <!-- 右侧直方图与曲线 -->
+            <div class="card glass"> <!-- 直方图卡片 -->
+                <h3>直方图 <small>RGB + 亮度</small></h3> <!-- 标题 -->
+                <canvas height="150" id="hist" width="380"></canvas> <!-- 直方图画布 -->
+            </div>
+            <div class="card glass"> <!-- 曲线卡片 -->
+                <h3>曲线
+                    <span class="curve-channels" id="curve-channels"> <!-- 通道按钮 -->
+              <button class="on" data-ch="rgb">RGB</button> <!-- 主曲线 -->
+              <button data-ch="red">R</button> <!-- 红 -->
+              <button data-ch="green">G</button> <!-- 绿 -->
+              <button data-ch="blue">B</button> <!-- 蓝 -->
+            </span>
+                </h3>
+                <canvas height="300" id="curve" width="380"></canvas> <!-- 曲线画布 -->
+                <label class="check-line"><input id="curve-enabled" type="checkbox"/> 启用曲线（左键拖动 / 空白处新增 /
+                    右键删除）</label> <!-- 曲线开关 -->
+            </div>
+            <div class="card glass info" id="info"> <!-- 信息卡片 -->
+                <h3>信息</h3> <!-- 标题 -->
+                <div id="info-body">尚未打开图片。</div> <!-- 信息内容 -->
+            </div>
+        </aside>
+    </main>
+
+    <footer class="statusbar"> <!-- 状态栏 -->
+        <span id="st-dim">尺寸 —</span> <!-- 尺寸 -->
+        <span id="st-zoom">缩放 —</span> <!-- 缩放 -->
+        <span id="st-time">渲染 —</span> <!-- 渲染耗时 -->
+        <span id="st-thread">线程 1（PHP 内置服务器）</span> <!-- 线程信息 -->
+        <span class="grow"></span> <!-- 弹簧 -->
+        <span id="st-hint">就绪。徐某提醒：原图永远不会被修改。</span> <!-- 提示 -->
+    </footer>
+</div>
+
+<input accept="image/*,.tif,.tiff,.arw,.nef,.dng,.cr2,.cr3,.raf,.orf,.rw2,.pef" hidden id="file-input" multiple
+       type="file"/> <!-- 打开文件 -->
+<input directory hidden id="folder-input" multiple type="file" webkitdirectory/> <!-- 打开文件夹 -->
+<input accept="image/*" hidden id="wm-image-input" type="file"/> <!-- 水印图片 -->
+<input accept="application/json,.json" hidden id="preset-import-input" type="file"/> <!-- 预设导入 -->
+
+<div class="modal" id="modal-export"> <!-- 导出对话框 -->
+    <div class="modal-box glass"> <!-- 内容 -->
+        <h2>导出</h2> <!-- 标题 -->
+        <div class="form-grid"> <!-- 表单 -->
+            <label>格式
+                <select id="exp-format"> <!-- 格式 -->
+                    <option value="jpg">JPG</option> <!-- JPG -->
+                    <option value="png">PNG</option> <!-- PNG -->
+                    <option value="bmp">BMP（手写）</option> <!-- BMP -->
+                    <option value="tif">TIFF（手写）</option> <!-- TIFF -->
+                    <option value="ico">ICO</option> <!-- ICO -->
+                </select>
+            </label>
+            <label>质量 <input id="exp-quality" max="100" min="1" step="1" type="number" value="95"/></label>
+            <!-- 质量 -->
+            <label class="check-line"><input id="exp-16bit" type="checkbox"/> 16 位 TIFF</label> <!-- 16 位 -->
+            <label class="check-line"><input id="exp-lut" type="checkbox"/> 同时打包 33³ .cube LUT</label> <!-- LUT -->
+            <label class="wide">文件名模板 <input id="exp-pattern" type="text" value="%name%_%film%"/></label>
+            <!-- 模板 -->
+            <label>序号 <input id="exp-index" min="1" step="1" type="number" value="1"/></label> <!-- 序号 -->
+        </div>
+        <p class="hint">模板支持 %name% %film% %paper% %date% %time%
+            %index%。导出使用原图与当前参数，和预览同一条流水线。</p> <!-- 提示 -->
+        <div class="modal-actions"> <!-- 按钮 -->
+            <button class="tb" data-close="modal-export">取消</button> <!-- 取消 -->
+            <button class="tb primary" id="exp-go">开始导出</button> <!-- 导出 -->
+        </div>
+    </div>
+</div>
+
+<div class="modal" id="modal-batch"> <!-- 批处理对话框 -->
+    <div class="modal-box glass wide-box"> <!-- 内容 -->
+        <h2>批处理</h2> <!-- 标题 -->
+        <div class="form-grid"> <!-- 表单 -->
+            <label>套用预设
+                <select id="batch-preset">
+                    <option value="">不套用（用当前参数）</option>
+                </select> <!-- 预设 -->
+            </label>
+            <label>格式
+                <select id="batch-format"> <!-- 格式 -->
+                    <option value="jpg">JPG</option>
+                    <option value="png">PNG</option>
+                    <option value="bmp">BMP</option>
+                    <option value="tif">TIFF</option>
+                </select>
+            </label>
+            <label>质量 <input id="batch-quality" max="100" min="1" type="number" value="95"/></label> <!-- 质量 -->
+            <label class="check-line"><input id="batch-16bit" type="checkbox"/> 16 位 TIFF</label> <!-- 16 位 -->
+            <label class="wide">模板 <input id="batch-pattern" type="text" value="%name%_%film%"/></label> <!-- 模板 -->
+        </div>
+        <div class="batch-list" id="batch-list"></div> <!-- 文件列表 -->
+        <div class="progress">
+            <div id="batch-bar"></div>
+        </div> <!-- 进度条 -->
+        <pre class="batch-log" id="batch-log">等待开始…</pre> <!-- 日志 -->
+        <div class="modal-actions"> <!-- 按钮 -->
+            <button class="tb" data-close="modal-batch">关闭</button> <!-- 关闭 -->
+            <button class="tb primary" id="batch-go">开始批处理</button> <!-- 开始 -->
+            <button class="tb" disabled id="batch-zip">下载 ZIP</button> <!-- 下载 -->
+        </div>
+    </div>
+</div>
+
+<div class="modal" id="modal-settings"> <!-- 设置对话框 -->
+    <div class="modal-box glass"> <!-- 内容 -->
+        <h2>设置</h2> <!-- 标题 -->
+        <div class="form-grid"> <!-- 表单 -->
+            <label>预览长边 <input id="set-preview" max="3200" min="320" step="50" type="number" value="900"/></label>
+            <!-- 预览 -->
+            <label>撤销层数 <input id="set-undo" max="500" min="10" step="10" type="number" value="100"/></label>
+            <!-- 撤销 -->
+            <label>玻璃透明度 <input id="set-glass" max="100" min="0" step="1" type="range" value="70"/></label>
+            <!-- 透明度 -->
+            <label class="check-line"><input id="set-autowm" type="checkbox"/> 导出时保留当前水印（默认开启）</label>
+            <!-- 水印 -->
+        </div>
+        <p class="hint">设置只保存在浏览器 localStorage，不会写到系统目录。</p> <!-- 提示 -->
+        <div class="modal-actions"> <!-- 按钮 -->
+            <button class="tb" data-close="modal-settings">取消</button> <!-- 取消 -->
+            <button class="tb primary" id="set-save">保存设置</button> <!-- 保存 -->
+        </div>
+    </div>
+</div>
+
+<div class="modal" id="modal-about"> <!-- 关于对话框 -->
+    <div class="modal-box glass"> <!-- 内容 -->
+        <h2>光影工坊 XuVision Studio</h2> <!-- 标题 -->
+        <p>版本：v15_php（PHP 8 + GD，手写逐像素算法）</p> <!-- 版本 -->
+        <p>作者：徐某。参数化、非破坏性图像处理器；原图永不修改。</p> <!-- 作者 -->
+        <p>功能：15 款胶片 + 7 款相纸、明暗/颜色/细节/特效/几何/视觉/水印、曲线、直方图、预设、批量、JPG/PNG/BMP/TIFF（8/16
+            位）/ICO 与 33³ .cube LUT。</p> <!-- 功能 -->
+        <p>释放路线：EXE 同级 XuVisionStudio_PHP_runtime/ 文件夹，绝不写系统目录。</p> <!-- 路线 -->
+        <pre id="about-env">环境加载中…</pre> <!-- 环境 -->
+        <div class="modal-actions">
+            <button class="tb primary" data-close="modal-about">好的</button>
+        </div> <!-- 关闭 -->
+    </div>
+</div>
+
+<div class="toast" id="toast"></div> <!-- 轻提示 -->
+<script src="app.js"></script> <!-- 主脚本 -->
+</body>
+</html>

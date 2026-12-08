@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<!-- =============================================================================
+     光影工坊 XuVision Studio · Node/Electron 主界面（作者：徐某）
+     说明：顶部工具栏 + 左侧 10 页签 + 中央画布/胶片条 + 右侧直方图/曲线/信息
+           + 底部状态栏；导出、关于用模态层。所有参数控件由 app.js 动态生成。
+     ============================================================================= -->
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8"/>
+    <meta content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self';"
+          http-equiv="Content-Security-Policy"/>
+    <title>光影工坊 XuVision Studio · Node 版 · 徐某</title>
+    <link href="styles.css" rel="stylesheet"/>
+</head>
+<body data-theme="dark">
+<!-- 顶部工具栏 -->
+<header class="toolbar">
+    <div class="brand">光影工坊 <span>XuVision Studio</span></div>
+    <div class="tools">
+        <button id="btnOpen">打开</button>
+        <button id="btnFolder">文件夹</button>
+        <button id="btnSave">保存</button>
+        <button id="btnExport">导出</button>
+        <button id="btnBatch">批处理</button>
+        <span class="sep"></span>
+        <button id="btnUndo">撤销</button>
+        <button id="btnRedo">重做</button>
+        <span class="sep"></span>
+        <button id="btnCompare">对比</button>
+        <button id="btnFit">适应</button>
+        <button id="btn100">100%</button>
+        <button id="btnPick">吸管</button>
+        <button id="btnFace">人脸</button>
+        <span class="sep"></span>
+        <label class="themeLabel">主题
+            <select id="themeSelect">
+                <option value="light">透明浅玻璃</option>
+                <option selected value="dark">午夜深玻璃</option>
+                <option value="simple">简约浅玻璃</option>
+                <option value="rose">玫瑰晨光</option>
+                <option value="emerald">森林翡翠</option>
+                <option value="white">极简纯白</option>
+                <option value="space">极简深空</option>
+                <option value="neon">蓝紫霓虹</option>
+            </select>
+        </label>
+        <button id="btnAbout">关于</button>
+    </div>
+</header>
+
+<!-- 主区：左参数 / 中查看器 / 右直方图与曲线 -->
+<main class="main">
+    <aside class="left">
+        <nav class="tabs" id="tabs"></nav>
+        <div class="panel" id="panel"></div>
+    </aside>
+
+    <section class="center">
+        <div class="viewerWrap" id="viewerWrap">
+            <canvas id="viewer"></canvas>
+            <div class="emptyHint" id="emptyHint">把照片拖进来，或点“打开”</div>
+        </div>
+        <canvas class="filmstrip" id="filmstrip"></canvas>
+    </section>
+
+    <aside class="right">
+        <div class="sectionTitle">直方图</div>
+        <canvas class="hist" id="hist"></canvas>
+        <div class="sectionTitle">曲线</div>
+        <div class="channels" id="channels"></div>
+        <canvas class="curve" id="curve"></canvas>
+        <div class="sectionTitle">信息</div>
+        <div class="info" id="info">未打开图片</div>
+    </aside>
+</main>
+
+<!-- 状态栏 -->
+<footer class="status" id="status">就绪</footer>
+
+<!-- 隐藏的文件选择器 -->
+<input accept="image/*,.arw,.nef,.dng,.cr2,.cr3,.raf,.orf,.rw2,.pef" id="fileInput" multiple style="display:none"
+       type="file"/>
+
+<!-- 导出对话框 -->
+<div class="modal hidden" id="exportModal">
+    <div class="modalBox">
+        <h3>导出</h3>
+        <div class="formRow"><label>格式</label>
+            <select id="expFormat">
+                <option value="jpg">JPEG</option>
+                <option value="png">PNG</option>
+                <option value="bmp">BMP</option>
+                <option value="tif">TIFF</option>
+            </select>
+        </div>
+        <div class="formRow"><label>质量</label><input id="expQuality" max="100" min="1" type="range" value="95"/><span
+                id="expQualityVal">95</span></div>
+        <div class="formRow"><label>长边像素</label><input id="expEdge" max="20000" min="0" type="number"
+                                                           value="0"/><span class="hint">0 = 原始尺寸</span></div>
+        <div class="formRow"><label>16 位 TIFF</label><input id="exp16" type="checkbox"/></div>
+        <div class="formRow"><label>同时导出 LUT</label><input id="expLut" type="checkbox"/></div>
+        <div class="formRow"><label>文件名模板</label><input id="expPattern" type="text" value="%name%_%film%"/></div>
+        <div class="modalActions">
+            <button id="expCancel">取消</button>
+            <button class="primary" id="expOk">导出</button>
+        </div>
+    </div>
+</div>
+
+<!-- 关于对话框 -->
+<div class="modal hidden" id="aboutModal">
+    <div class="modalBox">
+        <h3>关于 光影工坊 XuVision Studio（Node 版）</h3>
+        <p>作者：<b>徐某</b> · 版本 1.0.0</p>
+        <p>参数化、非破坏性专业图像处理器：15 款胶片 + 7 款相纸、曲线、HSL 八色区、光晕/眩光/柔光镜/颗粒/暗角、13
+            种特效、人脸定位、水印、批处理、预设、8 套主题、33³ .cube LUT。</p>
+        <p>所有像素算法为手写实现，不依赖 OpenCV/ImageMagick。Electron 仅负责窗口与文件落盘。</p>
+        <p class="muted">快捷键：Ctrl+O/S/E/B/Z/Y，\\ 对比，W 吸管，F 人脸，F11 全屏，Ctrl+, 设置。</p>
+        <div class="modalActions">
+            <button class="primary" id="aboutClose">知道了</button>
+        </div>
+    </div>
+</div>
+
+<!-- 轻提示 -->
+<div class="toast hidden" id="toast"></div>
+
+<script src="../core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

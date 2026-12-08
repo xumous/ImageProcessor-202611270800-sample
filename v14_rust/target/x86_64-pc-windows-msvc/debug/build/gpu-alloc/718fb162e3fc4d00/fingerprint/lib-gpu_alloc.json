@@ -1,0 +1,36 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"default\", \"std\"]",
+  "declared_features": "[\"default\", \"serde\", \"std\", \"tracing\"]",
+  "target": 7283544417737731324,
+  "profile": 9807709284459815652,
+  "path": 2513996692335557084,
+  "deps": [
+    [
+      4843539517544897342,
+      "gpu_alloc_types",
+      false,
+      14625780329749683650
+    ],
+    [
+      12567418643760272543,
+      "bitflags",
+      false,
+      14573160795339381788
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\gpu-alloc/718fb162e3fc4d00\\fingerprint\\dep-lib-gpu_alloc",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

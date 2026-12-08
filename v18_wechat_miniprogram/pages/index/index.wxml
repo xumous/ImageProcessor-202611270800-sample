@@ -1,0 +1,140 @@
+<!-- =============================================================================
+     光影工坊 XuVision Studio · 主页面结构（作者：徐某）
+     说明：顶部工具栏、中央画布、直方图、横向页签、纵向参数面板、底部状态栏。
+           所有参数控件由 index.js 动态生成，WXML 只负责渲染，避免大量重复标签。
+     ============================================================================= -->
+<view class="page">
+    <!-- 顶部工具栏：选图、保存、对比、吸管、重置 -->
+    <view class="topbar">
+        <button class="btn primary" bindtap="chooseImage">选择图片</button>
+        <button class="btn" bindtap="saveImage">保存</button>
+        <button class="btn" bindtap="toggleCompare">{{compare ? '看效果' : '看原图'}}</button>
+        <button class="btn" bindtap="togglePick">{{pickMode ? '吸管开' : '吸管'}}</button>
+        <button class="btn" bindtap="resetAll">重置</button>
+    </view>
+
+    <!-- 中央画布：显示预览；未选图时显示提示 -->
+    <view class="canvasWrap">
+        <canvas type="2d" id="preview" class="preview" style="width:{{canvasCssW}}px;height:{{canvasCssH}}px;"
+                bindtap="onCanvasTap"></canvas>
+        <view wx:if="{{!hasImage}}" class="empty">选择一张照片开始修图</view>
+    </view>
+
+    <!-- 直方图：RGB 三条曲线 -->
+    <canvas type="2d" id="hist" class="hist"></canvas>
+
+    <!-- 横向页签：快速/胶片/明暗/颜色/细节/特效/几何/水印/导出 -->
+    <scroll-view scroll-x class="tabs" enhanced show-scrollbar="{{false}}">
+        <view wx:for="{{tabs}}" wx:key="*this" class="tab {{active === index ? 'on' : ''}}" data-index="{{index}}"
+              bindtap="onTab">{{item}}
+        </view>
+    </scroll-view>
+
+    <!-- 参数面板：可纵向滚动 -->
+    <scroll-view scroll-y class="panel" enhanced show-scrollbar="{{true}}">
+        <!-- 胶片页：胶片/相纸选择 -->
+        <block wx:if="{{active === 1}}">
+            <view class="row">
+                <text class="rowLabel">胶片</text>
+                <picker range="{{filmNames}}" value="{{filmIndex}}" bindchange="onFilm">
+                    <view class="picker">{{filmNames[filmIndex]}}</view>
+                </picker>
+            </view>
+            <view class="row">
+                <text class="rowLabel">相纸</text>
+                <picker range="{{printNames}}" value="{{printIndex}}" bindchange="onPrint">
+                    <view class="picker">{{printNames[printIndex]}}</view>
+                </picker>
+            </view>
+        </block>
+
+        <!-- 特效页：特效类型 -->
+        <block wx:if="{{active === 5}}">
+            <view class="row">
+                <text class="rowLabel">特效</text>
+                <picker range="{{effectNames}}" value="{{effectIndex}}" bindchange="onEffect">
+                    <view class="picker">{{effectNames[effectIndex]}}</view>
+                </picker>
+            </view>
+        </block>
+
+        <!-- 颜色页：HSL 色区与色调平衡 -->
+        <block wx:if="{{active === 3}}">
+            <view class="row">
+                <text class="rowLabel">HSL 色区</text>
+                <picker range="{{hslNames}}" value="{{hslBand}}" bindchange="onHslBand">
+                    <view class="picker">{{hslNames[hslBand]}}</view>
+                </picker>
+            </view>
+        </block>
+
+        <!-- 水印页：文字输入 + 位置 -->
+        <block wx:if="{{active === 7}}">
+            <view class="row">
+                <text class="rowLabel">水印文字</text>
+                <input class="input" value="{{params.wmText}}" bindinput="onWmText" placeholder="输入文字"/>
+            </view>
+            <view class="row">
+                <text class="rowLabel">位置</text>
+                <picker range="{{wmNames}}" value="{{wmIndex}}" bindchange="onWmPos">
+                    <view class="picker">{{wmNames[wmIndex]}}</view>
+                </picker>
+            </view>
+        </block>
+
+        <!-- 导出页：质量 + 预设 + 保存 -->
+        <block wx:if="{{active === 8}}">
+            <view class="row">
+                <text class="rowLabel">预设</text>
+                <picker range="{{presetNames}}" value="{{presetIndex}}" bindchange="onPreset">
+                    <view class="picker">{{presetNames[presetIndex]}}</view>
+                </picker>
+            </view>
+            <button class="btn wide" bindtap="saveImage">保存到相册</button>
+            <button class="btn wide" bindtap="applyPreset">套用所选预设</button>
+            <button class="btn wide" bindtap="resetAll">恢复默认参数</button>
+        </block>
+
+        <!-- 动态滑块：每项包含标签、当前值、范围 -->
+        <block wx:for="{{controls}}" wx:key="key">
+            <view class="ctl">
+                <view class="ctlTop">
+                    <text class="ctlLabel">{{item.label}}</text>
+                    <text class="ctlVal">{{item.display}}</text>
+                </view>
+                <slider class="slider" min="{{item.min}}" max="{{item.max}}" step="{{item.step}}"
+                        value="{{item.value}}" activeColor="#78beff" backgroundColor="#2c3a4e"
+                        block-size="20" data-key="{{item.key}}" bindchanging="onSlider" bindchange="onSlider"/>
+            </view>
+        </block>
+
+        <!-- 动态开关 -->
+        <block wx:for="{{toggles}}" wx:key="key">
+            <view class="row">
+                <text class="rowLabel">{{item.label}}</text>
+                <switch checked="{{item.value}}" color="#78beff" data-key="{{item.key}}" bindchange="onToggle"/>
+            </view>
+        </block>
+
+        <!-- 动态下拉（柔光类型等） -->
+        <block wx:for="{{combos}}" wx:key="key">
+            <view class="row">
+                <text class="rowLabel">{{item.label}}</text>
+                <picker range="{{item.options}}" value="{{item.index}}" data-key="{{item.key}}" bindchange="onCombo">
+                    <view class="picker">{{item.options[item.index]}}</view>
+                </picker>
+            </view>
+        </block>
+
+        <!-- 几何页：旋转按钮 -->
+        <block wx:if="{{active === 6}}">
+            <view class="row">
+                <button class="btn small" bindtap="rotateLeft">左转 90°</button>
+                <button class="btn small" bindtap="rotateRight">右转 90°</button>
+            </view>
+        </block>
+    </scroll-view>
+
+    <!-- 底部状态栏 -->
+    <view class="status">{{status}}</view>
+</view>

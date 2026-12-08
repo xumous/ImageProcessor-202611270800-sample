@@ -1,0 +1,30 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"serde\", \"serde_core\"]",
+  "declared_features": "[\"arbitrary\", \"bytemuck\", \"example_generated\", \"serde\", \"serde_core\", \"std\"]",
+  "target": 7691312148208718491,
+  "profile": 6746928394341769436,
+  "path": 477105316669933244,
+  "deps": [
+    [
+      11029742160753049355,
+      "serde_core",
+      false,
+      4258337988567868886
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\release\\build\\bitflags/8ce09492590651c7\\fingerprint\\dep-lib-bitflags",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

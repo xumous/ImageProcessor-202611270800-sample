@@ -1,0 +1,36 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[\"compiled_data\"]",
+  "declared_features": "[\"compiled_data\"]",
+  "target": 11527116880419813357,
+  "profile": 12717590301794316402,
+  "path": 11055126909361943093,
+  "deps": [
+    [
+      13585127249222096354,
+      "icu_normalizer",
+      false,
+      3060250861913385506
+    ],
+    [
+      14068428684796812670,
+      "icu_properties",
+      false,
+      11351262959599925990
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\idna_adapter/9c866c4d2f30c430\\fingerprint\\dep-lib-idna_adapter",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}

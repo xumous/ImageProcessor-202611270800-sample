@@ -1,0 +1,36 @@
+{
+  "rustc": 11991369547787020153,
+  "features": "[]",
+  "declared_features": "[\"ascii-only\", \"serde\", \"serialization\"]",
+  "target": 14044671979449211861,
+  "profile": 12717590301794316402,
+  "path": 11834012897629978063,
+  "deps": [
+    [
+      1322514204948454048,
+      "unicode_width",
+      false,
+      3173077344975344025
+    ],
+    [
+      12902659978838094914,
+      "termcolor",
+      false,
+      8340428861841240938
+    ]
+  ],
+  "local": [
+    {
+      "CheckDepInfo": {
+        "dep_info": "x86_64-pc-windows-msvc\\debug\\build\\codespan-reporting/406e2f0b994d8627\\fingerprint\\dep-lib-codespan_reporting",
+        "fingerprint": "mtime"
+      }
+    }
+  ],
+  "rustflags": [
+    "-C",
+    "target-feature=+crt-static"
+  ],
+  "config": 9396254390672932401,
+  "compile_kind": 9161124489350129226
+}
